@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a121c">
+<title>GEM Quest · رموز التجربة</title>
+<style>
+*{box-sizing:border-box}body{background:#09111b;color:#fcf8f0;font:16px/1.6 "Segoe UI",Tahoma,Arial,sans-serif;margin:0}
+main{max-width:1020px;width:93%;margin:0 auto;padding:18px 0 26px}
+header,.row,nav,.brand,.index button,.controls{display:flex;align-items:center}
+header,.row,.controls{justify-content:space-between;gap:12px}
+header{padding-bottom:16px;border-bottom:1px solid #ffffff24}
+.brand{gap:10px;font:600 25px Georgia,serif;letter-spacing:-.6px}
+.brand span,.number,.seq,h1 em{color:#efc378}
+svg{display:block}
+button,input{color:inherit;font:inherit;border:1px solid #ffffff29;background:#101c29;cursor:pointer}
+button:hover{border-color:#e9be73}
+:focus-visible{outline:3px solid #efd7aa;outline-offset:3px}
+button{border-radius:24px;padding:7px 16px;font-size:14px;font-weight:600;white-space:nowrap}
+h1{font-size:clamp(24px,3.6vw,34px);line-height:1.5;margin:16px 0 14px}
+h1 em{font-size:14px;font-style:normal;font-weight:500;display:inline-block;margin-inline-start:10px}
+nav{gap:9px;overflow-x:auto;padding:3px 0 12px;scrollbar-width:thin}
+nav button{flex:1;line-height:1.8}
+nav .seq{padding-inline-end:8px}
+button[aria-pressed=true]{background:#372f23;border-color:#cfaa6d;color:#ffda96}
+.grid{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);gap:18px}
+.card,.list{border:1px solid #ffffff17;background:#111e2d;border-radius:21px;padding:20px}
+.card{position:relative;text-align:center;background:radial-gradient(ellipse at top,#243449,#0e1926 75%);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.number{padding:0 8px 9px;font:600 14px/1.5 "Segoe UI",Arial,sans-serif;letter-spacing:.5px}
+#qr{width:min(100%,40vh,338px);height:auto;max-height:338px;background:white;border-radius:14px}
+h2{font-size:23px;line-height:1.4;margin:14px 0 2px}
+#alternate{font-size:16px;color:#ced5df;margin:0}
+.controls{width:100%;max-width:355px;margin-top:16px}
+.controls b{font-size:13px;color:#c4cdd9;font-variant-numeric:tabular-nums}
+.controls button{min-width:102px;border-color:#ebc57d77;font-size:15px}
+#next{color:#17130d;background:#efc378}
+input{cursor:text;width:100%;padding:10px 14px;background:#09121d;border-radius:11px;margin-bottom:10px}
+input::placeholder{color:#a6b3c5}
+.index{display:grid;gap:6px;max-height:474px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#58626e transparent}
+.index button{border-radius:12px;gap:13px;padding:7px 10px;text-align:start;width:100%;line-height:1.45;border-color:transparent;white-space:normal}
+.index button:hover{background:#243343}
+.index button[aria-current=true]{background:#2a2b29;border-color:#bd975b}
+.index .seq{display:grid;place-items:center;border-radius:50%;background:#080e1880;min-width:33px;height:33px;font-size:13px}
+.index b{display:block;font-size:15px;font-weight:600}
+.index small{display:block;font-size:12px;line-height:1.45;color:#aebbc9;text-align:start;font-weight:400}
+.help{text-align:center;color:#b3bfce;font-size:14px;margin:14px 0 0}
+#empty{color:#ecce97;text-align:center;font-size:15px}
+@media(max-width:730px){.grid{grid-template-columns:1fr;gap:14px}main{max-width:510px;padding-top:13px}
+ .brand{font-size:22px}header{padding-bottom:10px}.card,.list{padding:15px}
+ #qr{width:min(79vw,35vh,308px)}h2{font-size:21px}
+ h1{margin:10px 0 6px}.controls{margin-top:10px}.controls button{min-width:90px;font-size:14px;padding:8px 12px}
+ .help{margin:10px 0 0;font-size:12px}.number{padding-bottom:8px}
+ nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding-bottom:10px;overflow:visible;align-items:stretch}nav button{font-size:13px;padding:6px 4px;white-space:normal;line-height:1.45}nav .seq{padding-inline-end:4px}}
+@media(max-width:365px){.controls{gap:4px}.controls button{min-width:76px;padding:7px 9px}h1 em{font-size:12px}}
+</style>
+</head>
+<body><main>
+<header><div class="brand" dir="ltr"><svg viewBox="0 0 62 46" width="44" height="38" aria-hidden="true"><circle cx="40" cy="8" r="4.4" fill="#efc378"/><path stroke="#efc378" stroke-width="2" stroke-linejoin="round" fill="none" d="M2 39 26 3 49 39H2ZM14 39 29 17 44 39M26 3 29 17M34 16 38 11 60 39H49M7 32H19M22 39 32 24 38 39M43 19 55 39"/></svg><div>GEM <span>Quest</span></div></div><button id="lang">English</button></header>
+<h1><span id="title"></span><em id="total"></em></h1>
+<nav id="pages"></nav>
+<div class="grid"><div>
+<section class="card" aria-live="polite"><div class="number" id="number"></div>
+<svg id="qr" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img"><path id="modules" fill="#000"/></svg>
+<h2 id="mainName"></h2><p id="alternate" dir="auto"></p>
+<div class="controls"><button id="prev"></button><b id="count" dir="ltr"></b><button id="next"></button></div></section>
+<p class="help" id="help"></p></div>
+<section class="list"><input type="search" autocomplete="off" id="search"><div id="index" class="index"></div><p id="empty" hidden></p></section>
+</div>
+</main>
+<script>
+const {sheets,cards}=/*DATA*/null;
+const el=id=>document.getElementById(id);
+const num=n=>String(n).padStart(2,'0');
+const norm=s=>s.toLowerCase().normalize('NFKC').replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).trim();
+let lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'ar';
+const txt=(ar,en)=>lang==='ar'?ar:en;
+let selected=Math.max(0,cards.findIndex(c=>c.id===location.hash.slice(1)));
+function renderIndex(){
+ const list=el('index'),query=norm(el('search').value);
+ list.replaceChildren()
+ cards.forEach((card,i)=>{
+  if(query? !norm([num(i+1),card.name.en,card.name.ar,card.id].join(' ')).includes(query):card.page!==cards[selected].page)return;
+  const button=document.createElement('button')
+  button.setAttribute('aria-current',String(i===selected))
+  button.innerHTML='<span class="seq" dir="ltr"></span><span><b></b><small></small></span>'
+  button.querySelector('.seq').textContent=num(i+1)
+  button.querySelector('b').textContent=card.name[lang]
+  button.querySelector('small').textContent=card.location[lang]
+  button.onclick=()=>choose(i,true)
+  list.append(button)
+ })
+ el('empty').hidden=!!list.childElementCount
+}
+function choose(i,scroll=false){
+ selected=(i+cards.length)%cards.length
+ const card=cards[selected];el('search').value=''
+ el('mainName').textContent=card.name[lang]
+ el('alternate').textContent=card.name[txt('en','ar')]
+ el('count').textContent=num(selected+1)+' / '+cards.length
+ el('number').textContent=txt('بطاقة ','Card ')+num(selected+1)+'  ·  '+sheets[card.page-1].title[lang]
+ el('qr').setAttribute('viewBox','0 0 '+card.size+' '+card.size)
+ el('qr').setAttribute('aria-label','QR '+card.name[lang])
+ el('modules').setAttribute('d',card.path)
+ const pages=el('pages').children
+ for(let j=0;j<pages.length;j++)pages[j].setAttribute('aria-pressed',String(j===card.page-1))
+ const tab=pages[card.page-1]
+ if(tab.getBoundingClientRect().left<0||tab.getBoundingClientRect().right>innerWidth)tab.scrollIntoView({block:'nearest',inline:'center'})
+ renderIndex()
+ if(scroll&&innerWidth<=730)el('pages').scrollIntoView({block:'start'})
+ try{history.replaceState(null,'','#'+card.id)}catch{}
+}
+function init(){
+ document.documentElement.lang=lang;document.documentElement.dir=txt('rtl','ltr')
+ el('lang').textContent=txt('English','العربية')
+ el('title').textContent=txt('رموز التجربة','Demo markers')
+ el('total').textContent=cards.length+txt(' بطاقة',' cards')
+ el('search').placeholder=txt('بحث بالاسم أو رقم البطاقة','Search by name or card number')
+ el('search').setAttribute('aria-label',el('search').placeholder)
+ el('empty').textContent=txt('لم نجد بطاقة بهذا الاسم أو الرقم.','No matching cards.')
+ el('help').textContent=txt('افتح الماسح في تطبيق GEM Quest على جهاز آخر وامسح الرمز.','Use Scan in GEM Quest on another device to read this code.')
+ el('prev').textContent=txt('→ السابق','← Previous')
+ el('next').textContent=txt('التالي ←','Next →')
+ el('pages').replaceChildren()
+ sheets.forEach((sheet,i)=>{
+  const tab=document.createElement('button')
+  tab.innerHTML='<span class="seq">'+num(i+1)+'</span>'
+  tab.append(sheet.title[lang])
+  tab.onclick=()=>choose(cards.findIndex(c=>c.page===i+1))
+  el('pages').append(tab)
+ })
+ choose(selected)
+}
+el('next').onclick=()=>choose(selected+1)
+el('prev').onclick=()=>choose(selected-1)
+el('lang').onclick=()=>{lang=txt('en','ar');init()}
+el('search').oninput=renderIndex
+document.addEventListener('keydown',e=>{
+ if(e.target===el('search')){if(e.key==='Enter')el('index').querySelector('button')?.click();return}
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();choose(selected+(e.key==='ArrowRight'?1:-1)*(lang==='ar'?-1:1))}
+})
+init();
+</script></body></html>

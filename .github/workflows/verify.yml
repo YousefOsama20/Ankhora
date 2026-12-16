@@ -1,0 +1,27 @@
+name: Verify GEM Quest
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Build mobile web client
+        working-directory: web
+        run: npm ci && npm run build
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          miniforge-version: latest
+          activate-environment: gem-quest
+          environment-file: environment.yml
+      - name: Test API, planner and guide
+        shell: bash -el {0}
+        env:
+          PYTHON_DOTENV_DISABLED: '1'
+        run: python -m pytest -q

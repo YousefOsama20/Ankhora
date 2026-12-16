@@ -1,0 +1,5341 @@
+[
+  {
+    "id": "obelisk",
+    "topics": [
+      "pharaohs",
+      "symbols",
+      "archaeology"
+    ],
+    "name": {
+      "en": "Hanging Obelisk",
+      "ar": "المسلة المعلّقة"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 19",
+      "ar": "الدولة الحديثة · الأسرة ١٩"
+    },
+    "location": {
+      "en": "Entrance plaza",
+      "ar": "ساحة المدخل"
+    },
+    "directions": {
+      "en": "Look for the tall granite monument on four pillars in the plaza outside the main entrance. Its catalogue number is GEM 21331.",
+      "ar": "ابحث في الساحة أمام المدخل الرئيسي عن مسلة جرانيتية ترتفع فوق أربعة أعمدة. رقمها في سجل المتحف ٢١٣٣١."
+    },
+    "story": {
+      "en": "Imagine hiding a signature under 87 tonnes of granite. The base of this obelisk bears the names of Ramesses II. Today, four pillars lift the monument high enough for visitors to see the carvings underneath.",
+      "ar": "تخيّل توقيعًا مخفيًا تحت ٨٧ طنًا من الجرانيت. نقش الفنّانون أسماء رمسيس الثاني أسفل هذه المسلة. واليوم ترفعها أربعة أعمدة تتيح للزائر أن يرى النقوش من تحتها."
+    },
+    "detail": {
+      "en": "A cartouche is an oval frame around a royal name in hieroglyphs. Look for these frames on the underside. The four sides of the obelisk from Tanis also record the king’s Horus name, throne name and birth name.",
+      "ar": "الخرطوش إطار بيضاوي يحيط باسم الملك المكتوب بالهيروغليفية. ابحث عن هذه الخراطيش أسفل المسلة القادمة من تانيس، المعروفة اليوم بصان الحجر. وتحمل جوانبها الأربعة اسم حورس واسم التتويج واسم الميلاد للملك."
+    },
+    "kids": {
+      "en": "Can a stone hide a name? This one did. The king’s names are carved underneath. The museum lifted the whole obelisk so you can spot them.",
+      "ar": "هل يخبّئ الحجر اسمًا؟ هذا ما حدث هنا. نُقشت أسماء الملك أسفل المسلة، ورفعها المتحف حتى تتمكن من رؤيتها."
+    },
+    "clue": {
+      "en": "Royal names under granite",
+      "ar": "أسماء ملكية تحت الجرانيت"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Obelisk of King Ramesses II",
+        "url": "https://gem.eg/en/collection/artefacts/obelisk-of-king-ramesses-ii"
+      },
+      {
+        "title": "British Museum · Symbols of the pharaoh",
+        "url": "https://www.britishmuseum.org/sites/default/files/2025-05/Ancient-Egypt-Symbols-Visit-Resource-Ages-7-11.pdf#page=5"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "Where are the carvings you can see by looking up from below?",
+          "ar": "أين توجد النقوش التي يمكنك رؤيتها الآن إذا نظرت من أسفل؟"
+        },
+        "options": [
+          {
+            "en": "At the tip",
+            "ar": "عند القمة"
+          },
+          {
+            "en": "Under the base",
+            "ar": "أسفل القاعدة"
+          },
+          {
+            "en": "Inside a pillar",
+            "ar": "داخل أحد الأعمدة"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think about what would touch the ground if the obelisk stood on its own.",
+          "ar": "فكّر في الجزء الذي يلامس الأرض إذا وقفت المسلة بلا أعمدة."
+        },
+        "explanation": {
+          "en": "The raised platform reveals royal names on the underside of the stone.",
+          "ar": "تكشف المنصة المرتفعة أسماء الملك على السطح السفلي للحجر."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which sign would you look for to spot a royal name?",
+          "ar": "ما الشكل الذي تبحث عنه لتحديد موضع اسم ملكي؟"
+        },
+        "options": [
+          {
+            "en": "A winged sun",
+            "ar": "قرص شمس مجنّح"
+          },
+          {
+            "en": "A bird with long legs",
+            "ar": "طائر طويل الساقين"
+          },
+          {
+            "en": "An oval around hieroglyphs",
+            "ar": "إطار بيضاوي حول علامات هيروغليفية"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "The outline surrounds several signs.",
+          "ar": "يحيط الإطار بعدة علامات."
+        },
+        "explanation": {
+          "en": "The cartouche groups the hieroglyphs of a royal name inside an oval frame.",
+          "ar": "يجمع الخرطوش علامات الاسم الملكي داخل إطار بيضاوي."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "Three names appear on the sides. Whose monument was this?",
+          "ar": "ظهرت ثلاثة أسماء على جوانب المسلة. فلمن كانت؟"
+        },
+        "options": [
+          {
+            "en": "One king with several names",
+            "ar": "ملك واحد له عدة أسماء"
+          },
+          {
+            "en": "Three kings sharing power",
+            "ar": "ثلاثة ملوك يتقاسمون الحكم"
+          },
+          {
+            "en": "A king and his parents",
+            "ar": "ملك ووالداه"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Think about what might change when a prince takes the throne.",
+          "ar": "فكّر في الأسماء التي قد يكتسبها الأمير عند تولّيه العرش."
+        },
+        "explanation": {
+          "en": "The Horus name, throne name and birth name all identify Ramesses II.",
+          "ar": "اسم حورس واسم التتويج واسم الميلاد تخص جميعها رمسيس الثاني."
+        },
+        "level": "hard"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "How many pillars hold up the platform under the obelisk?",
+          "ar": "كم عمودًا يحمل المنصّة أسفل المسلة؟"
+        },
+        "options": [
+          {
+            "en": "Two",
+            "ar": "عمودان"
+          },
+          {
+            "en": "Three",
+            "ar": "ثلاثة"
+          },
+          {
+            "en": "Four",
+            "ar": "أربعة"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Count a support for each side of a square.",
+          "ar": "عُدّ جوانب المربّع وتخيّل عمودًا لكل جانب."
+        },
+        "explanation": {
+          "en": "Four pillars support the platform that lifts the obelisk off the ground.",
+          "ar": "ترتكز المنصّة التي ترفع المسلة عن الأرض على أربعة أعمدة."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "boolean",
+        "question": {
+          "en": "The carving underneath the obelisk names Ramesses II.",
+          "ar": "تذكر نقوش أسفل المسلة اسم رمسيس الثاني."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صواب"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "The same king stands in the Grand Hall.",
+          "ar": "ستجد تمثالًا للملك نفسه في البهو العظيم."
+        },
+        "explanation": {
+          "en": "The carved cartouches identify Ramesses II. You can see them because the platform is raised.",
+          "ar": "تُعرّفنا الخراطيش المنقوشة برمسيس الثاني، وقد أتاح رفع المنصة رؤيتها."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "Choose the correct catalogue label for this monument.",
+          "ar": "اختر بطاقة الفهرسة الصحيحة لهذه المسلة."
+        },
+        "options": [
+          {
+            "en": "Tanis · granite · 78 tonnes",
+            "ar": "تانيس · جرانيت · ٧٨ طنًا"
+          },
+          {
+            "en": "Tanis · granite · 87 tonnes",
+            "ar": "تانيس · جرانيت · ٨٧ طنًا"
+          },
+          {
+            "en": "Giza · limestone · 87 tonnes",
+            "ar": "الجيزة · حجر جيري · ٨٧ طنًا"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Look for the former location and a weight just under 90 tonnes.",
+          "ar": "ابحث عن الموقع السابق ووزن يقلّ بقليل عن ٩٠ طنًا."
+        },
+        "explanation": {
+          "en": "The granite monument stood at Tanis and weighs 87 tonnes.",
+          "ar": "كانت مسلة الجرانيت قائمة في تانيس ويبلغ وزنها ٨٧ طنًا."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "ramesses",
+    "topics": [
+      "pharaohs",
+      "life",
+      "mythology"
+    ],
+    "name": {
+      "en": "Ramesses II",
+      "ar": "رمسيس الثاني"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 19",
+      "ar": "الدولة الحديثة · الأسرة ١٩"
+    },
+    "location": {
+      "en": "Grand Hall",
+      "ar": "البهو العظيم"
+    },
+    "directions": {
+      "en": "Enter the Grand Hall and find the standing king. Look near his legs for two much smaller figures. The statue is GEM 1.",
+      "ar": "ادخل البهو العظيم وابحث عن تمثال الملك الواقف. تأمّل ساقيه بحثًا عن شخصيتين أصغر بكثير. يحمل التمثال الرقم ١ في سجل المتحف."
+    },
+    "story": {
+      "en": "The granite colossus of Ramesses II towers 11.35 metres above the ground. The sculptors saved a surprise for anyone who looks down. Behind his legs they carved two of his children, Prince Khaemwaset and Princess Bintanath.",
+      "ar": "يبلغ ارتفاع تمثال رمسيس الثاني الجرانيتي ١١٫٣٥ مترًا. وترك النحّاتون مفاجأة لمن يوجّه نظره إلى أسفل، إذ نقشوا خلف ساقَي الملك اثنين من أبنائه، الأمير خع إم واست والأميرة بنت عنات."
+    },
+    "detail": {
+      "en": "This statue once stood outside the main temple of Ptah in Memphis. It guarded the sacred space, and worshippers brought offerings in the belief that it could hear their prayers. The colossus reached the museum’s Grand Hall in 2018.",
+      "ar": "كان هذا التمثال يحرس مدخل معبد بتاح الرئيسي في مدينة منف. وقدّم إليه المتعبّدون القرابين لاعتقادهم أنه يسمع دعاءهم. ووصل التمثال إلى البهو العظيم بالمتحف عام ٢٠١٨."
+    },
+    "kids": {
+      "en": "This stone king is over eleven metres tall. Look low down, behind his legs. Can you find a prince and a princess? They are two of his children.",
+      "ar": "يزيد ارتفاع هذا الملك الحجري على أحد عشر مترًا. انظر خلف ساقيه. هل ترى أميرًا وأميرة؟ إنهما من أبناء الملك."
+    },
+    "clue": {
+      "en": "Two children behind a giant",
+      "ar": "طفلان خلف العملاق"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Colossal Statue of Ramesses II",
+        "url": "https://gem.eg/en/collection/artefacts/colossal-statue-of-ramesses-ii"
+      },
+      {
+        "title": "GEM · Museum Story",
+        "url": "https://gem.eg/en/about/museum-story"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "How many of the king’s children appear behind his legs?",
+          "ar": "كم من أبناء الملك نُقشوا خلف ساقيه؟"
+        },
+        "options": [
+          {
+            "en": "One",
+            "ar": "واحد"
+          },
+          {
+            "en": "Two",
+            "ar": "اثنان"
+          },
+          {
+            "en": "Four",
+            "ar": "أربعة"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Count one prince and one princess.",
+          "ar": "احسب أميرًا وأميرة."
+        },
+        "explanation": {
+          "en": "The small carvings show Prince Khaemwaset and Princess Bintanath.",
+          "ar": "تظهر في النقشين صورتا الأمير خع إم واست والأميرة بنت عنات."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "boolean",
+        "question": {
+          "en": "This statue once stood outside the temple of Ptah in Memphis.",
+          "ar": "كان هذا التمثال قائمًا أمام معبد بتاح في منف."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صواب"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "The temple belonged to the city where the statue originally guarded a sacred space.",
+          "ar": "كان التمثال يحرس معبدًا في عاصمة مصر القديمة."
+        },
+        "explanation": {
+          "en": "The colossus stood guard at the main temple of Ptah before it came to the Grand Hall.",
+          "ar": "حرس التمثال معبد بتاح الرئيسي في منف قبل أن يستقر في البهو العظيم."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "A visitor in ancient Memphis brings this statue an offering. What might they hope for?",
+          "ar": "قدّم زائر في منف القديمة قربانًا لهذا التمثال. ما الذي كان يرجوه على الأرجح؟"
+        },
+        "options": [
+          {
+            "en": "A place in the royal family",
+            "ar": "مكانًا في الأسرة المالكة"
+          },
+          {
+            "en": "A lesson from the sculptors",
+            "ar": "درسًا من النحّاتين"
+          },
+          {
+            "en": "For their prayer to be heard",
+            "ar": "أن يُسمع دعاؤه"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Think about the statue’s role at a temple entrance.",
+          "ar": "فكّر في دور التمثال عند مدخل المعبد."
+        },
+        "explanation": {
+          "en": "Some worshippers believed the statue could hear prayers and receive offerings.",
+          "ar": "اعتقد بعض المتعبّدين أن التمثال يسمع الدعاء ويتلقّى القرابين."
+        },
+        "level": "hard"
+      },
+      {
+        "type": "identify",
+        "question": {
+          "en": "What is the giant statue made of?",
+          "ar": "ممَّ صُنع تمثال الملك العملاق؟"
+        },
+        "options": [
+          {
+            "en": "Granite",
+            "ar": "الجرانيت"
+          },
+          {
+            "en": "Wood",
+            "ar": "الخشب"
+          },
+          {
+            "en": "Clay",
+            "ar": "الطين"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "The sculptors carved it from hard stone.",
+          "ar": "نحته الفنّانون من حجر صلب."
+        },
+        "explanation": {
+          "en": "Ramesses II and the little figures behind his legs are carved in granite.",
+          "ar": "نُحت تمثال رمسيس الثاني والشخصيتان الصغيرتان خلف ساقيه في الجرانيت."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "Imagine stacking one-metre rulers vertically. How many whole rulers fit within the statue’s height?",
+          "ar": "تخيّل رصّ مساطر طول كل منها متر واحد رأسيًا. كم مسطرة كاملة يتّسع لها ارتفاع التمثال؟"
+        },
+        "options": [
+          {
+            "en": "9",
+            "ar": "٩"
+          },
+          {
+            "en": "11",
+            "ar": "١١"
+          },
+          {
+            "en": "13",
+            "ar": "١٣"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Drop the part of the measurement after the decimal point.",
+          "ar": "خذ العدد الصحيح قبل العلامة العشرية."
+        },
+        "explanation": {
+          "en": "The statue is 11.35 metres tall. Eleven rulers would leave 35 centimetres to the top.",
+          "ar": "يبلغ ارتفاع التمثال ١١٫٣٥ مترًا. وبعد ١١ مسطرة يتبقّى ٣٥ سنتيمترًا حتى القمة."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Match the statue’s original setting to its present home.",
+          "ar": "اختر مكان التمثال الأصلي ومكانه الحالي بالترتيب."
+        },
+        "options": [
+          {
+            "en": "Tanis, then the Grand Hall",
+            "ar": "تانيس ثم البهو العظيم"
+          },
+          {
+            "en": "Memphis, then the Grand Stairs",
+            "ar": "منف ثم الدرج العظيم"
+          },
+          {
+            "en": "Memphis, then the Grand Hall",
+            "ar": "منف ثم البهو العظيم"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Begin in Ptah’s city and end where visitors first enter the museum.",
+          "ar": "ابدأ بمدينة بتاح وانتهِ حيث يدخل الزوّار إلى المتحف."
+        },
+        "explanation": {
+          "en": "The statue once guarded a temple in Memphis and reached the Grand Hall in 2018.",
+          "ar": "كان التمثال يحرس معبدًا في منف، ووصل إلى البهو العظيم سنة ٢٠١٨."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "ankh",
+    "topics": [
+      "symbols",
+      "mythology",
+      "archaeology"
+    ],
+    "name": {
+      "en": "The Ankh",
+      "ar": "علامة عنخ"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 19",
+      "ar": "الدولة الحديثة · الأسرة ١٩"
+    },
+    "location": {
+      "en": "Grand Stairs",
+      "ar": "الدرج العظيم"
+    },
+    "directions": {
+      "en": "On the Grand Stairs look for Djehutymose’s stone coffin, GEM 2192. Focus on the crossed hands on its lid. You can also study the sign on screen.",
+      "ar": "ابحث على الدرج العظيم عن تابوت جحوتي مس الحجري، رقم ٢١٩٢. ركّز على اليدين المتقاطعتين على الغطاء. يمكنك أيضًا تأمّل العلامة على الشاشة."
+    },
+    "story": {
+      "en": "Follow the crossed arms on Djehutymose’s granite coffin to his hands. He holds two signs. The one with a loop at the top is the ankh, the hieroglyph for life. Its partner, the djed pillar, stands for stability.",
+      "ar": "تتبّع ذراعي جحوتي مس المتقاطعتين على غطاء تابوته الجرانيتي حتى تصل إلى يديه. يحمل علامتين، إحداهما تعلوها حلقة وهي «عنخ» وتعني الحياة بالهيروغليفية، والأخرى عمود «دجد» الذي يرمز إلى الاستقرار."
+    },
+    "detail": {
+      "en": "Archaeologists found this sarcophagus, or stone coffin, at Tuna el-Gebel in 1915. The signs continue down the lid. Below the hands, the goddess Nut kneels on the sign for gold. Near the feet, another sign, the shen, means eternity.",
+      "ar": "عثر الأثريون على هذا التابوت الحجري في تونا الجبل عام ١٩١٥. وتستمر العلامات على الغطاء أسفل اليدين، حيث تركع المعبودة نوت على علامة الذهب. وبالقرب من القدمين تظهر علامة «شن» التي تعني الأبدية."
+    },
+    "kids": {
+      "en": "Trace the loop at the top of the ankh in the air with your finger. It means life. On this stone coffin, a man holds it close to his heart.",
+      "ar": "ارسم بإصبعك في الهواء الحلقة التي تعلو علامة «عنخ». معناها الحياة. وعلى غطاء هذا التابوت الحجري يمسك بها رجل قرب قلبه."
+    },
+    "clue": {
+      "en": "The loop of life",
+      "ar": "حلقة الحياة"
+    },
+    "symbol": "𓋹",
+    "sources": [
+      {
+        "title": "GEM · Sarcophagus of Djehutymose",
+        "url": "https://gem.eg/en/collection/artefacts/sarcophagus-of-djehutymose"
+      },
+      {
+        "title": "The Met · Ka-Arms Presenting an Ankh-Sign",
+        "url": "https://www.metmuseum.org/art/collection/search/543866"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "symbol",
+        "question": {
+          "en": "What does the loop-topped ankh mean?",
+          "ar": "ماذا تعني علامة «عنخ» التي تعلوها حلقة؟"
+        },
+        "options": [
+          {
+            "en": "Gold",
+            "ar": "الذهب"
+          },
+          {
+            "en": "Water",
+            "ar": "الماء"
+          },
+          {
+            "en": "Life",
+            "ar": "الحياة"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Plants, animals and people all share it.",
+          "ar": "تشترك فيه النباتات والحيوانات والبشر."
+        },
+        "explanation": {
+          "en": "The ankh is a hieroglyph for life. You can recognise it by its loop.",
+          "ar": "«عنخ» علامة هيروغليفية تعني الحياة، ويمكنك تمييزها من حلقتها."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Match each sign in Djehutymose’s hands with its meaning.",
+          "ar": "أي اختيار يربط كل علامة في يدَي جحوتي مس بمعناها؟"
+        },
+        "options": [
+          {
+            "en": "Ankh = life, djed = stability",
+            "ar": "عنخ = الحياة، دجد = الاستقرار"
+          },
+          {
+            "en": "Ankh = stability, djed = life",
+            "ar": "عنخ = الاستقرار، دجد = الحياة"
+          },
+          {
+            "en": "Ankh = gold, djed = eternity",
+            "ar": "عنخ = الذهب، دجد = الأبدية"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Think of a sturdy pillar that stands firm.",
+          "ar": "تخيّل عمودًا راسخًا في مكانه."
+        },
+        "explanation": {
+          "en": "The djed pillar expresses stability. The looped ankh expresses life.",
+          "ar": "يدل عمود «دجد» على الاستقرار، وترمز علامة «عنخ» ذات الحلقة إلى الحياة."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "Read the lid from the hands to the feet. Which order fits the symbols?",
+          "ar": "اقرأ الغطاء من اليدين حتى القدمين. ما الترتيب الصحيح لمعاني العلامات؟"
+        },
+        "options": [
+          {
+            "en": "Gold, eternity, life",
+            "ar": "الذهب، الأبدية، الحياة"
+          },
+          {
+            "en": "Life, gold, eternity",
+            "ar": "الحياة، الذهب، الأبدية"
+          },
+          {
+            "en": "Eternity, life, gold",
+            "ar": "الأبدية، الحياة، الذهب"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Begin with the ankh and finish with the shen.",
+          "ar": "ابدأ بعلامة «عنخ» وانتهِ بعلامة «شن»."
+        },
+        "explanation": {
+          "en": "Follow the ankh in the hand, the gold sign beneath Nut and the shen near the feet.",
+          "ar": "ابدأ بعلامة «عنخ» في اليد، تليها علامة الذهب تحت نوت ثم علامة «شن» قرب القدمين."
+        },
+        "level": "hard"
+      },
+      {
+        "type": "observe",
+        "question": {
+          "en": "What shape sits at the top of an ankh?",
+          "ar": "ما الشكل الذي يعلو علامة «عنخ»؟"
+        },
+        "options": [
+          {
+            "en": "A loop",
+            "ar": "حلقة"
+          },
+          {
+            "en": "A star",
+            "ar": "نجمة"
+          },
+          {
+            "en": "A triangle",
+            "ar": "مثلث"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Trace the top of the sign with your finger in the air.",
+          "ar": "ارسم بإصبعك في الهواء الجزء العلوي من العلامة."
+        },
+        "explanation": {
+          "en": "The loop helps you recognise the sign for life.",
+          "ar": "تساعدك الحلقة في التعرّف على علامة الحياة."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which sign shares the figure’s hands with the ankh?",
+          "ar": "ما العلامة الأخرى التي يمسك بها جحوتي مس إلى جانب «عنخ»؟"
+        },
+        "options": [
+          {
+            "en": "The shen ring",
+            "ar": "حلقة شن"
+          },
+          {
+            "en": "The djed pillar",
+            "ar": "عمود دجد"
+          },
+          {
+            "en": "A scarab",
+            "ar": "جعران"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of the sign that means stability.",
+          "ar": "فكّر في علامة الاستقرار."
+        },
+        "explanation": {
+          "en": "The figure holds the djed pillar and the ankh with his arms crossed.",
+          "ar": "يمسك جحوتي مس بعمود «دجد» وعلامة «عنخ» وذراعاه متقاطعتان."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "You find a scene of Nut kneeling on a sign. Which message belongs to the sign beneath her?",
+          "ar": "تأمّل منظر نوت راكعة فوق علامة. ما معنى العلامة التي تحتها؟"
+        },
+        "options": [
+          {
+            "en": "Life",
+            "ar": "الحياة"
+          },
+          {
+            "en": "Eternity",
+            "ar": "الأبدية"
+          },
+          {
+            "en": "Gold",
+            "ar": "الذهب"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "The other two signs appear near the hands and feet.",
+          "ar": "تظهر العلامتان الأخريان عند اليدين والقدمين."
+        },
+        "explanation": {
+          "en": "On this coffin, Nut kneels on the sign for gold. The shen near the feet stands for eternity.",
+          "ar": "تركع نوت على علامة الذهب على هذا التابوت، في حين ترمز علامة «شن» قرب القدمين إلى الأبدية."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "mask",
+    "topics": [
+      "pharaohs",
+      "mythology",
+      "archaeology"
+    ],
+    "name": {
+      "en": "Tutankhamun’s Mask",
+      "ar": "قناع توت عنخ آمون"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "Follow signs for the Tutankhamun Galleries. Look for the gold burial mask with blue stripes, GEM 8. Use the on-screen view where cameras are restricted.",
+      "ar": "اتبع لافتات قاعات توت عنخ آمون. ابحث عن قناع الدفن الذهبي ذي الخطوط الزرقاء، رقم ٨. استخدم العرض على الشاشة حيث يُمنع التصوير."
+    },
+    "story": {
+      "en": "Howard Carter’s team discovered Tutankhamun’s tomb in 1922. A golden mask covered the king’s head and shoulders. Its colours evoke Re, the sun god, whom Egyptians imagined with a body of gold and hair of deep blue lapis lazuli.",
+      "ar": "اكتشف فريق هوارد كارتر مقبرة توت عنخ آمون عام ١٩٢٢. وغطّى قناع ذهبي رأس الملك وكتفيه. تذكّرنا ألوانه برع، معبود الشمس الذي تصوّر المصريون أن جسده من الذهب وشعره من حجر اللازورد الأزرق الداكن."
+    },
+    "detail": {
+      "en": "The mask also links the king with Osiris, ruler of the underworld. A protective inscription on the back connects the forehead to Anubis. It compares the right eye to Re’s night boat and the left to his day boat.",
+      "ar": "يربط القناع الملك أيضًا بأوزير، حاكم العالم الآخر. ويربط نقش للحماية على ظهر القناع الجبهة بأنوبيس، ويشبّه العين اليمنى بمركب رع الليلي والعين اليسرى بمركبه النهاري."
+    },
+    "kids": {
+      "en": "This golden face covered the head and shoulders of King Tutankhamun. Look at the blue stripes. The Egyptians pictured the sun god with hair the colour of a deep blue stone.",
+      "ar": "غطّى هذا الوجه الذهبي رأس الملك توت عنخ آمون وكتفيه. تأمّل الخطوط الزرقاء. تخيّل المصريون معبود الشمس بشعر بلون حجر أزرق داكن."
+    },
+    "clue": {
+      "en": "Gold and blue for the sun god",
+      "ar": "ذهب وأزرق لمعبود الشمس"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · The Golden Burial Mask of Tutankhamun",
+        "url": "https://gem.eg/en/collection/artefacts/the-golden-burial-mask-of-tutankhamun"
+      },
+      {
+        "title": "GEM · Tutankhamun Galleries",
+        "url": "https://gem.eg/collection/tutankhamun-galleries/"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "Which colour pairs with gold in the stripes on the mask?",
+          "ar": "أي لون يتناوب مع الذهبي في خطوط القناع؟"
+        },
+        "options": [
+          {
+            "en": "Deep blue",
+            "ar": "الأزرق الداكن"
+          },
+          {
+            "en": "Bright green",
+            "ar": "الأخضر الزاهي"
+          },
+          {
+            "en": "Orange",
+            "ar": "البرتقالي"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Picture the sky just after sunset.",
+          "ar": "تخيّل لون السماء بعد غروب الشمس بقليل."
+        },
+        "explanation": {
+          "en": "The deep blue recalls lapis lazuli, the stone Egyptians associated with the hair of the sun god.",
+          "ar": "يذكّرنا الأزرق الداكن بحجر اللازورد الذي ربطه المصريون بشعر معبود الشمس."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which god did the gold body and blue hair bring to mind?",
+          "ar": "مَن المعبود الذي يذكّرنا به الجسد الذهبي والشعر الأزرق؟"
+        },
+        "options": [
+          {
+            "en": "Ptah",
+            "ar": "بتاح"
+          },
+          {
+            "en": "Anubis",
+            "ar": "أنوبيس"
+          },
+          {
+            "en": "Re",
+            "ar": "رع"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "His boat crossed the sky by day.",
+          "ar": "كان مركبه يعبر السماء نهارًا."
+        },
+        "explanation": {
+          "en": "The Egyptians imagined Re, the sun god, with golden flesh and hair of lapis lazuli.",
+          "ar": "تصوّر المصريون رع، معبود الشمس، بجسد من الذهب وشعر من اللازورد."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "In the protective text, how do the two eyes match Re’s boats?",
+          "ar": "كيف يربط نقش الحماية بين العينين ومركبَي رع؟"
+        },
+        "options": [
+          {
+            "en": "Right = day, left = night",
+            "ar": "اليمنى = النهار، اليسرى = الليل"
+          },
+          {
+            "en": "Right = night, left = day",
+            "ar": "اليمنى = الليل، اليسرى = النهار"
+          },
+          {
+            "en": "Both = night",
+            "ar": "كلتاهما = الليل"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Picture the king’s left eye opening at dawn.",
+          "ar": "تخيّل أن عين الملك اليسرى تنفتح مع الفجر."
+        },
+        "explanation": {
+          "en": "The inscription on the back links the right eye to the night journey and the left to the day journey.",
+          "ar": "يربط النقش الخلفي العين اليمنى برحلة الليل واليسرى برحلة النهار."
+        },
+        "level": "hard"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "Which parts of the king’s body did the mask cover?",
+          "ar": "أي أجزاء من جسم الملك غطّاها القناع؟"
+        },
+        "options": [
+          {
+            "en": "Hands and arms",
+            "ar": "اليدان والذراعان"
+          },
+          {
+            "en": "Head and shoulders",
+            "ar": "الرأس والكتفان"
+          },
+          {
+            "en": "Knees and feet",
+            "ar": "الركبتان والقدمان"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Imagine wearing a mask that comes down past your chin.",
+          "ar": "تخيّل ارتداء قناع يمتدّ إلى ما تحت ذقنك."
+        },
+        "explanation": {
+          "en": "The mask rested over Tutankhamun’s head and shoulders.",
+          "ar": "استقرّ القناع فوق رأس توت عنخ آمون وكتفيه."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "boolean",
+        "question": {
+          "en": "Howard Carter’s team discovered the tomb in 1954.",
+          "ar": "اكتشف فريق هوارد كارتر المقبرة عام ١٩٥٤."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صواب"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "The discovery took place in the 1920s.",
+          "ar": "جرى الاكتشاف في عشرينيات القرن العشرين."
+        },
+        "explanation": {
+          "en": "Carter and his team discovered Tutankhamun’s tomb in 1922.",
+          "ar": "اكتشف كارتر وفريقه مقبرة توت عنخ آمون عام ١٩٢٢."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "A conservator reads the name Anubis on the back. Which feature of the face does this part of the inscription protect?",
+          "ar": "قرأ مرمّم اسم أنوبيس على ظهر القناع. أي جزء من الوجه يخصّه هذا المقطع من نقش الحماية؟"
+        },
+        "options": [
+          {
+            "en": "The forehead",
+            "ar": "الجبهة"
+          },
+          {
+            "en": "The right eye",
+            "ar": "العين اليمنى"
+          },
+          {
+            "en": "The left eye",
+            "ar": "العين اليسرى"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "The text connects each eye to a different boat.",
+          "ar": "يربط النص كل عين بمركب مختلف."
+        },
+        "explanation": {
+          "en": "The inscription connects the forehead to Anubis and the eyes to the two boats of Re.",
+          "ar": "يربط النقش الجبهة بأنوبيس والعينين بمركبَي رع."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "throne",
+    "topics": [
+      "life",
+      "pharaohs",
+      "symbols"
+    ],
+    "name": {
+      "en": "Golden Throne",
+      "ar": "العرش الذهبي"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "In the Tutankhamun Galleries, find the gilded chair with two royal figures on the backrest, GEM 4573. Where cameras are restricted, use the on-screen view.",
+      "ar": "ابحث في قاعات توت عنخ آمون عن كرسي مُذهّب تظهر على مسنده شخصيتان ملكيتان، رقم ٤٥٧٣. استخدم العرض على الشاشة حيث يُمنع التصوير."
+    },
+    "story": {
+      "en": "On the back of Tutankhamun’s throne, rays from the sun disk Aten reach through a canopy of flowers towards the king and queen. Follow the scene around to the sides. Winged cobras hold the king’s name inside an oval cartouche.",
+      "ar": "على مسند عرش توت عنخ آمون تخترق أشعة قرص الشمس آتون مظلّة من الزهور لتصل إلى الملك والملكة. انتقل بنظرك إلى الجانبين حيث تحمل حيّات كوبرا مجنّحة اسم الملك داخل خرطوش بيضاوي."
+    },
+    "detail": {
+      "en": "Under the gold lies a wooden chair. Craftspeople pressed patterns into sheets of gold and set in pieces of glass, faience and semiprecious stones. Archaeologists found the chair wrapped in linen in the antechamber, an outer room of the tomb.",
+      "ar": "تحت الذهب كرسي خشبي. ضغط الحرفيون على صفائح الذهب لتشكيل الزخارف، ثم طعّموها بالزجاج والفاينس والأحجار شبه الكريمة. ووجد الأثريون الكرسي ملفوفًا بالكتان في الحجرة الأمامية للمقبرة."
+    },
+    "kids": {
+      "en": "Can you spot the sunshine on this chair? The rays reach a king and queen. Under its shiny gold covering, the chair is made of wood.",
+      "ar": "هل تلمح أشعة الشمس على الكرسي؟ تمتد الأشعة نحو ملك وملكة. وتحت الغطاء الذهبي اللامع ستجد كرسيًا من الخشب."
+    },
+    "clue": {
+      "en": "Sunbeams over a royal couple",
+      "ar": "أشعة الشمس فوق الملك والملكة"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Golden Throne",
+        "url": "https://gem.eg/en/collection/artefacts/golden-throne"
+      },
+      {
+        "title": "British Museum · Symbols of the pharaoh",
+        "url": "https://www.britishmuseum.org/sites/default/files/2025-05/Ancient-Egypt-Symbols-Visit-Resource-Ages-7-11.pdf#page=5"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "boolean",
+        "question": {
+          "en": "The chair under the gold covering is made of stone.",
+          "ar": "صُنع الكرسي تحت غطائه الذهبي من الحجر."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صواب"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of the material carpenters work with.",
+          "ar": "فكّر في المادة التي يستخدمها النجّار."
+        },
+        "explanation": {
+          "en": "Craftspeople covered a wooden frame with thin sheets of gold.",
+          "ar": "غطّى الحرفيون هيكلًا من الخشب بصفائح رقيقة من الذهب."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "observe",
+        "question": {
+          "en": "What reaches through the flowers towards the royal couple?",
+          "ar": "ما الذي يخترق مظلة الزهور ويمتد نحو الملك والملكة؟"
+        },
+        "options": [
+          {
+            "en": "Rays from the Aten",
+            "ar": "أشعة آتون"
+          },
+          {
+            "en": "The wings of a falcon",
+            "ar": "جناحا صقر"
+          },
+          {
+            "en": "A pair of cobras",
+            "ar": "حيّتا كوبرا"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Follow the lines back to a disk above the couple.",
+          "ar": "تتبّع الخطوط حتى تصل إلى قرص فوق الملك والملكة."
+        },
+        "explanation": {
+          "en": "The rays come from the Aten, the sun disk. The winged cobras appear on the side panels.",
+          "ar": "تصدر الأشعة من قرص الشمس آتون. أما الكوبرا المجنّحة فتظهر على الجانبين."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "A loose fragment shows a winged cobra holding a royal name. Where on this throne would you place it?",
+          "ar": "تحمل قطعة منفصلة صورة كوبرا مجنّحة تمسك باسم ملكي. أين تضعها على هذا العرش؟"
+        },
+        "options": [
+          {
+            "en": "Above the sun disk",
+            "ar": "فوق قرص الشمس"
+          },
+          {
+            "en": "Inside the floral canopy",
+            "ar": "داخل مظلّة الزهور"
+          },
+          {
+            "en": "On a side panel",
+            "ar": "على أحد الجانبين"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Separate the scene behind the sitter from the decorations beside them.",
+          "ar": "ميّز بين المشهد خلف الجالس والزخارف التي تحيط به من الجانبين."
+        },
+        "explanation": {
+          "en": "Winged cobras frame the sides of the throne. They carry the king’s cartouche.",
+          "ar": "تزيّن الكوبرا المجنّحة جانبي العرش وتحمل خرطوش الملك."
+        },
+        "level": "hard"
+      },
+      {
+        "type": "identify",
+        "question": {
+          "en": "Who appears together on the back of the chair?",
+          "ar": "مَن يظهران معًا على مسند الكرسي؟"
+        },
+        "options": [
+          {
+            "en": "Two scribes",
+            "ar": "كاتبان"
+          },
+          {
+            "en": "Two princes",
+            "ar": "أميران"
+          },
+          {
+            "en": "A king and queen",
+            "ar": "ملك وملكة"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Imagine a royal couple sitting in the sunshine.",
+          "ar": "تخيّل ملكًا مع زوجته تحت أشعة الشمس."
+        },
+        "explanation": {
+          "en": "The craftspeople showed Tutankhamun and his queen beneath the sun’s rays.",
+          "ar": "صوّر الحرفيون توت عنخ آمون وملكته تحت أشعة الشمس."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "What was wrapped around the throne when it was found?",
+          "ar": "في أي مادة كان العرش ملفوفًا عند اكتشافه؟"
+        },
+        "options": [
+          {
+            "en": "Leather",
+            "ar": "الجلد"
+          },
+          {
+            "en": "Linen",
+            "ar": "الكتان"
+          },
+          {
+            "en": "Papyrus",
+            "ar": "البردي"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "It was a woven fabric.",
+          "ar": "كانت المادة قماشًا منسوجًا."
+        },
+        "explanation": {
+          "en": "The chair was wrapped in linen in the tomb’s outer room, the antechamber.",
+          "ar": "كان الكرسي ملفوفًا بالكتان في الحجرة الأمامية للمقبرة."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "Work from the inside out. Which combination describes the throne’s construction?",
+          "ar": "ابدأ من الداخل واتّجه للخارج. ما الترتيب الذي يصف صناعة العرش؟"
+        },
+        "options": [
+          {
+            "en": "Wood, gold sheets, inlaid glass",
+            "ar": "خشب، صفائح ذهبية، تطعيم بالزجاج"
+          },
+          {
+            "en": "Gold, glass sheets, inlaid wood",
+            "ar": "ذهب، ألواح زجاجية، تطعيم بالخشب"
+          },
+          {
+            "en": "Glass, wood panels, inlaid gold",
+            "ar": "زجاج، ألواح خشبية، تطعيم بالذهب"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Start with the carpenter’s work and finish with the coloured details.",
+          "ar": "ابدأ بعمل النجّار واختم بالتفاصيل الملوّنة."
+        },
+        "explanation": {
+          "en": "Gold sheets cover a wooden frame. Glass, faience and stones fill details in the gold.",
+          "ar": "تغطي صفائح الذهب هيكلًا خشبيًا، وتملأ قطع الزجاج والفاينس والأحجار تفاصيل الزخارف الذهبية."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "anubis",
+    "topics": [
+      "mythology",
+      "archaeology",
+      "life"
+    ],
+    "name": {
+      "en": "Anubis Shrine",
+      "ar": "مقصورة أنوبيس"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "In the Tutankhamun Galleries, look for a black jackal lying on a gilded chest, GEM 6. Where cameras are restricted, use the on-screen view.",
+      "ar": "ابحث في قاعات توت عنخ آمون عن ابن آوى أسود يرقد فوق صندوق مُذهّب، رقم ٦. استخدم العرض على الشاشة حيث يُمنع التصوير."
+    },
+    "story": {
+      "en": "Just inside the treasury of Tutankhamun’s tomb, a black and gold jackal lay on a chest. His tail hung over the back. This figure represents Anubis, the god of mummification and guardian of the necropolis, the burial ground.",
+      "ar": "عند مدخل حجرة الخزانة في مقبرة توت عنخ آمون رقد تمثال لابن آوى باللونين الأسود والذهبي فوق صندوق، وتدلّى ذيله خلفه. يمثّل التمثال أنوبيس، رب التحنيط وحارس الجبّانة، أي منطقة الدفن."
+    },
+    "detail": {
+      "en": "The chest echoes the shape of a temple gateway. Four small compartments held ritual objects wrapped in linen. A larger one held jewellery. The chest rests on a gilded wooden sledge fitted with long poles for carrying it.",
+      "ar": "يحاكي شكل الصندوق صرح المعبد عند المدخل. احتوت أربع حجرات صغيرة على أدوات طقسية ملفوفة بالكتان، وحفظت حجرة أكبر الحلي. وثُبّت الصندوق على محفة خشبية مُذهّبة لها أعمدة طويلة لحملها."
+    },
+    "kids": {
+      "en": "Look at the black animal resting on the box. It is a jackal. The ancient Egyptians pictured Anubis this way and believed he watched over the tombs.",
+      "ar": "انظر إلى الحيوان الأسود الراقد فوق الصندوق. إنه ابن آوى. هكذا صوّر المصريون القدماء أنوبيس، وكانوا يعتقدون أنه يحرس المقابر."
+    },
+    "clue": {
+      "en": "A jackal guards the treasury",
+      "ar": "ابن آوى يحرس الخزانة"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Anubis on a Chest",
+        "url": "https://gem.eg/en/collection/artefacts/anubis-on-a-chest"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which animal represents Anubis on the chest?",
+          "ar": "ما الحيوان الذي اتخذ أنوبيس هيئته فوق الصندوق؟"
+        },
+        "options": [
+          {
+            "en": "A falcon",
+            "ar": "صقر"
+          },
+          {
+            "en": "A cat",
+            "ar": "قط"
+          },
+          {
+            "en": "A jackal",
+            "ar": "ابن آوى"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "It belongs to the dog family.",
+          "ar": "ينتمي إلى فصيلة الكلاب."
+        },
+        "explanation": {
+          "en": "The black and gold jackal represents Anubis, the guardian of burial grounds.",
+          "ar": "يمثّل ابن آوى الأسود والذهبي أنوبيس حارس الجبّانات."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "Count the four small spaces for ritual objects and the larger one for jewellery. How many are there in all?",
+          "ar": "عُدَّ الحجرات الأربع الصغيرة للأدوات الطقسية والحجرة الأكبر للحُلي. كم حجرة في الصندوق؟"
+        },
+        "options": [
+          {
+            "en": "Four",
+            "ar": "أربع"
+          },
+          {
+            "en": "Five",
+            "ar": "خمس"
+          },
+          {
+            "en": "Six",
+            "ar": "ست"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Add the jewellery compartment to the four small ones.",
+          "ar": "أضف حجرة الحلي إلى الحجرات الأربع الصغيرة."
+        },
+        "explanation": {
+          "en": "All five compartments had a purpose. The largest held jewellery and the others held ritual objects.",
+          "ar": "لكل حجرة من الحجرات الخمس وظيفة. احتوت أكبرها على الحلي، والبقية على أدوات طقسية."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "What is the best evidence that people could carry this shrine?",
+          "ar": "ما أقوى دليل على أن الناس استطاعوا حمل هذه المقصورة؟"
+        },
+        "options": [
+          {
+            "en": "Long poles attached to its base",
+            "ar": "أعمدة طويلة مثبّتة بقاعدتها"
+          },
+          {
+            "en": "The shape of a temple gateway",
+            "ar": "شكل صرح المعبد"
+          },
+          {
+            "en": "The linen around its contents",
+            "ar": "الكتان المحيط بمحتوياتها"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Look below the compartments for something that bearers could grip.",
+          "ar": "ابحث أسفل الحجرات عمّا يستطيع الحَمَلة الإمساك به."
+        },
+        "explanation": {
+          "en": "The gilded wooden sledge has long poles that let a team lift the shrine.",
+          "ar": "للمحفة الخشبية المُذهّبة أعمدة طويلة تمكّن مجموعة من الأشخاص من رفع المقصورة."
+        },
+        "level": "hard"
+      },
+      {
+        "type": "observe",
+        "question": {
+          "en": "Where does the jackal’s tail hang?",
+          "ar": "أين يتدلّى ذيل ابن آوى؟"
+        },
+        "options": [
+          {
+            "en": "At the back of the chest",
+            "ar": "خلف الصندوق"
+          },
+          {
+            "en": "Over its nose",
+            "ar": "فوق أنفه"
+          },
+          {
+            "en": "Inside the box",
+            "ar": "داخل الصندوق"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Follow the jackal’s body away from its head.",
+          "ar": "تتبّع جسم ابن آوى بدءًا من الرأس إلى الجانب الآخر."
+        },
+        "explanation": {
+          "en": "The jackal rests on top of the chest with its tail hanging down the back.",
+          "ar": "يرقد ابن آوى فوق الصندوق، ويتدلّى ذيله من الخلف."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Which pair of duties did Egyptians associate with Anubis?",
+          "ar": "أي وظيفتين ربطهما المصريون بأنوبيس؟"
+        },
+        "options": [
+          {
+            "en": "Writing and counting",
+            "ar": "الكتابة والحساب"
+          },
+          {
+            "en": "Sailing and fishing",
+            "ar": "الملاحة والصيد"
+          },
+          {
+            "en": "Mummification and guarding burial grounds",
+            "ar": "التحنيط وحراسة الجبّانات"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Think of the place where the chest was discovered.",
+          "ar": "تذكّر المكان الذي اكتُشف فيه الصندوق."
+        },
+        "explanation": {
+          "en": "Anubis was the god of mummification and a guardian of the necropolis.",
+          "ar": "كان أنوبيس رب التحنيط وحارس الجبّانة."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which architectural feature inspired the shape of the chest beneath Anubis?",
+          "ar": "أي عنصر معماري ألهم صانع الصندوق الذي يرقد عليه أنوبيس؟"
+        },
+        "options": [
+          {
+            "en": "A column capital",
+            "ar": "تاج عمود"
+          },
+          {
+            "en": "A temple gateway",
+            "ar": "صرح معبد"
+          },
+          {
+            "en": "A pyramid peak",
+            "ar": "قمة هرم"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Picture the entrance between the two massive walls of an Egyptian temple.",
+          "ar": "تخيّل المدخل المحصور بين جدارين ضخمين عند واجهة معبد مصري."
+        },
+        "explanation": {
+          "en": "The chest takes its shape from the walls of a pylon, the monumental gateway of a temple.",
+          "ar": "يحاكي الصندوق شكل جدارَي الصرح، وهو المدخل الضخم للمعبد."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "scarab",
+    "topics": [
+      "mythology",
+      "symbols",
+      "life"
+    ],
+    "name": {
+      "en": "The Scarab",
+      "ar": "الجعران"
+    },
+    "period": {
+      "en": "Ancient Egypt",
+      "ar": "مصر القديمة"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "Explore this sign on screen near the Rebirth displays in the Tutankhamun Galleries, or anywhere. This is a symbol lesson with no specific display case.",
+      "ar": "تأمّل العلامة على الشاشة قرب معروضات البعث في قاعات توت عنخ آمون، أو من أي مكان. هذا درس عن رمز ولا يتطلب العثور على خزانة عرض بعينها."
+    },
+    "story": {
+      "en": "A small beetle rolls a ball of dung across the ground. Ancient Egyptians saw a parallel in the sun’s climb above the horizon. They associated the scarab beetle with Khepri, the form of the sun god at dawn.",
+      "ar": "تدحرج خنفساء صغيرة كرة من الروث على الأرض. رأى المصريون القدماء في حركتها شبهًا بصعود الشمس فوق الأفق، وربطوا الجعران بخِبري، صورة معبود الشمس عند الفجر."
+    },
+    "detail": {
+      "en": "The beetle hieroglyph could write kheper, meaning ‘to become’. That link to beginnings made the scarab a symbol of renewal. Egyptians sometimes sewed winged scarab amulets onto mummy wrappings in the hope of rebirth.",
+      "ar": "استُخدمت علامة الجعران في كتابة كلمة «خِبِر» بمعنى «يصير» أو «ينشأ». وصار الجعران رمزًا للتجدد. وكان المصريون أحيانًا يخيطون تمائم على هيئة جعارين مجنّحة على لفائف المومياوات أملًا في البعث."
+    },
+    "kids": {
+      "en": "Picture a beetle pushing a ball. It reminded the ancient Egyptians of the sun rising each morning. To them the scarab meant a new beginning.",
+      "ar": "تخيّل خنفساء تدفع كرة. ذكّر هذا المشهد المصريين القدماء بالشمس وهي تشرق كل صباح. وكان الجعران عندهم رمزًا لبداية جديدة."
+    },
+    "clue": {
+      "en": "A beetle at dawn",
+      "ar": "جعران عند الفجر"
+    },
+    "symbol": "𓆣",
+    "sources": [
+      {
+        "title": "The Met · Scarab",
+        "url": "https://www.metmuseum.org/art/collection/search/549275"
+      },
+      {
+        "title": "The Met · Scarab from mummy wrappings",
+        "url": "https://www.metmuseum.org/art/collection/search/553736"
+      },
+      {
+        "title": "GEM · Rebirth",
+        "url": "https://gem.eg/collection/tutankhamun-galleries/"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "symbol",
+        "question": {
+          "en": "Which creature inspired the scarab sign?",
+          "ar": "ما الكائن الذي استوحى منه المصريون علامة الجعران؟"
+        },
+        "options": [
+          {
+            "en": "A beetle",
+            "ar": "خنفساء"
+          },
+          {
+            "en": "A frog",
+            "ar": "ضفدع"
+          },
+          {
+            "en": "A bee",
+            "ar": "نحلة"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "It rolls a ball along the ground.",
+          "ar": "يدحرج كرة على الأرض."
+        },
+        "explanation": {
+          "en": "The shape comes from the dung beetle. Egyptians associated it with a new beginning.",
+          "ar": "تأخذ العلامة شكل خنفساء الروث. وربطها المصريون بالبدايات الجديدة."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "Which daily event did the rolling beetle bring to mind?",
+          "ar": "أي حدث يومي ذكّرت به الخنفساء وهي تدحرج كرتها؟"
+        },
+        "options": [
+          {
+            "en": "The first star appearing",
+            "ar": "ظهور أول نجم"
+          },
+          {
+            "en": "The moon setting",
+            "ar": "غروب القمر"
+          },
+          {
+            "en": "The sun rising",
+            "ar": "شروق الشمس"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Khepri represents the sun at dawn.",
+          "ar": "يمثّل خِبري الشمس عند الفجر."
+        },
+        "explanation": {
+          "en": "The round ball and the sun climbing into the sky suggested a similar motion.",
+          "ar": "رأى المصريون شبهًا بين تدحرج الكرة وصعود قرص الشمس في السماء."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "Why might someone sew a winged scarab onto mummy wrappings?",
+          "ar": "لماذا قد يخيط شخص تميمة جعران مجنّح على لفائف مومياء؟"
+        },
+        "options": [
+          {
+            "en": "To mark the hour of death",
+            "ar": "لتحديد ساعة الوفاة"
+          },
+          {
+            "en": "To express hope for rebirth",
+            "ar": "للتعبير عن الأمل في البعث"
+          },
+          {
+            "en": "To list the tomb’s contents",
+            "ar": "لتسجيل محتويات المقبرة"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think about what happens to the sun after each night.",
+          "ar": "فكّر فيما يحدث للشمس بعد كل ليلة."
+        },
+        "explanation": {
+          "en": "Each sunrise suggested renewal. The amulet connected the deceased with that cycle.",
+          "ar": "كان الشروق اليومي يوحي بالتجدد، وربطت التميمة المتوفى بهذه الدورة."
+        },
+        "level": "hard"
+      },
+      {
+        "type": "boolean",
+        "question": {
+          "en": "The scarab could stand for a new beginning.",
+          "ar": "كان الجعران يرمز أحيانًا إلى بداية جديدة."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صواب"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Think of the first light of a new day.",
+          "ar": "فكّر في أول ضوء ليوم جديد."
+        },
+        "explanation": {
+          "en": "Ancient Egyptians linked the beetle with sunrise and renewal.",
+          "ar": "ربط المصريون القدماء الجعران بالشروق والتجدّد."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which name did Egyptians give to the sun god at dawn?",
+          "ar": "بأي اسم عُرف معبود الشمس عند الفجر؟"
+        },
+        "options": [
+          {
+            "en": "Anubis",
+            "ar": "أنوبيس"
+          },
+          {
+            "en": "Khepri",
+            "ar": "خِبري"
+          },
+          {
+            "en": "Osiris",
+            "ar": "أوزير"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Its first sound is the same as in kheper, meaning ‘to become’.",
+          "ar": "يبدأ اسمه بالحرف الأول من كلمة «خِبِر» التي تعني «يصير»."
+        },
+        "explanation": {
+          "en": "Khepri represented the sun as it rose at the start of each day.",
+          "ar": "مثّل خِبري الشمس وهي تشرق في بداية كل يوم."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "symbol",
+        "question": {
+          "en": "A scribe uses the beetle sign to write the verb kheper. Which translation fits?",
+          "ar": "استخدم كاتب علامة الجعران لكتابة الفعل «خِبِر». أي ترجمة تناسبه؟"
+        },
+        "options": [
+          {
+            "en": "To sail",
+            "ar": "يبحر"
+          },
+          {
+            "en": "To guard",
+            "ar": "يحرس"
+          },
+          {
+            "en": "To become",
+            "ar": "يصير"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "The same image conveyed the idea of a new beginning.",
+          "ar": "عبّرت الصورة نفسها عن فكرة البداية الجديدة."
+        },
+        "explanation": {
+          "en": "The sign could write kheper, ‘to become’ or ‘to come into being’. Its meaning depends on the surrounding signs.",
+          "ar": "يمكن أن تكتب علامة الجعران الفعل «خِبِر» بمعنى «يصير» أو «ينشأ». ويتوقف معناها على العلامات المحيطة بها."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "boat",
+    "topics": [
+      "archaeology",
+      "life",
+      "mythology"
+    ],
+    "name": {
+      "en": "Khufu’s Boat",
+      "ar": "مركب خوفو"
+    },
+    "period": {
+      "en": "Old Kingdom · Dynasty 4",
+      "ar": "الدولة القديمة · الأسرة ٤"
+    },
+    "location": {
+      "en": "Khufu’s Boats Museum",
+      "ar": "متحف مراكب خوفو"
+    },
+    "directions": {
+      "en": "Follow the complex signs to Khufu’s Boats Museum, a separate building on the museum grounds. Look for the first boat, already reassembled.",
+      "ar": "اتبع لافتات متحف مراكب خوفو، وهو مبنى مستقل داخل مجمّع المتحف. ابحث عن المركب الأول الذي اكتمل تجميعه."
+    },
+    "story": {
+      "en": "In 1954, workers clearing sand south of Khufu’s Great Pyramid at Giza found two sealed pits. Inside lay the wooden parts of two boats. Reassembling the first took over a decade. It measures 42.32 metres from end to end.",
+      "ar": "في عام ١٩٥٤ عثر عمّال يزيلون الرمال جنوب هرم خوفو الأكبر في الجيزة على حفرتين مغلقتين. احتوتا على أجزاء خشبية لمركبين. واستغرق تجميع المركب الأول أكثر من عشر سنوات، ويبلغ طوله ٤٢٫٣٢ مترًا."
+    },
+    "detail": {
+      "en": "Why bury boats beside a pyramid? Scholars still debate their purpose. They may have carried the king during his funeral, or they may have been intended for a journey with the sun god Re in the afterlife. The first boat reached GEM intact in 2021.",
+      "ar": "لماذا دُفنت المراكب بجوار هرم؟ ما زال الباحثون يناقشون الغرض منها. ربما نُقل الملك على متنها أثناء جنازته، أو ربما أُعدّت لرحلته مع معبود الشمس رع في العالم الآخر. ووصل المركب الأول إلى المتحف كاملًا عام ٢٠٢١."
+    },
+    "kids": {
+      "en": "Imagine a wooden puzzle as long as a big boat. Workers found the pieces beside a pyramid. It took a team more than ten years to put the first boat back together.",
+      "ar": "تخيّل لعبة تركيب خشبية بحجم مركب كبير. عثر العمّال على القطع بجوار هرم، واستغرق الفريق أكثر من عشر سنوات لإعادة تجميع المركب الأول."
+    },
+    "clue": {
+      "en": "Two pits beside a pyramid",
+      "ar": "حفرتان بجوار الهرم"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Khufu’s Boats Museum",
+        "url": "https://gem.eg/collection/khufus-boats-museum/"
+      },
+      {
+        "title": "Egyptian Ministry of Tourism and Antiquities · Giza Plateau",
+        "url": "https://egymonuments.gov.eg/archaeological-sites/giza-plateau"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "choice",
+        "question": {
+          "en": "Where did workers find the boat pieces?",
+          "ar": "أين عثر العمّال على أجزاء المركبين؟"
+        },
+        "options": [
+          {
+            "en": "At the bottom of the Nile",
+            "ar": "في قاع النيل"
+          },
+          {
+            "en": "Beside the Great Pyramid",
+            "ar": "بجوار الهرم الأكبر"
+          },
+          {
+            "en": "Inside a temple",
+            "ar": "داخل معبد"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of the huge monument built for Khufu at Giza.",
+          "ar": "فكّر في الأثر الضخم الذي بُني لخوفو في الجيزة."
+        },
+        "explanation": {
+          "en": "Workers found the wood in two sealed pits south of the Great Pyramid.",
+          "ar": "عثر العمّال على الخشب في حفرتين مغلقتين جنوب الهرم الأكبر."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "Put the first boat’s modern journey in order.",
+          "ar": "رتّب مراحل رحلة المركب الأول في العصر الحديث."
+        },
+        "options": [
+          {
+            "en": "Discovery, move to GEM, reassembly",
+            "ar": "الاكتشاف، النقل للمتحف، التجميع"
+          },
+          {
+            "en": "Reassembly, discovery, move to GEM",
+            "ar": "التجميع، الاكتشاف، النقل للمتحف"
+          },
+          {
+            "en": "Discovery, reassembly, move to GEM",
+            "ar": "الاكتشاف، التجميع، النقل للمتحف"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "The boat arrived at the museum in one piece.",
+          "ar": "وصل المركب إلى المتحف كاملًا."
+        },
+        "explanation": {
+          "en": "Workers found pieces in 1954. The team reassembled the boat before moving it intact in 2021.",
+          "ar": "اكتشف العمّال القطع عام ١٩٥٤. وجمعها الفريق قبل نقل المركب كاملًا في ٢٠٢١."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "Which statement could a curator confidently put on a label?",
+          "ar": "أي عبارة يمكن لأمين المتحف أن يكتبها بثقة على بطاقة العرض؟"
+        },
+        "options": [
+          {
+            "en": "The wood came from two sealed pits",
+            "ar": "عُثر على الخشب في حفرتين مغلقتين"
+          },
+          {
+            "en": "Both boats carried the king at his funeral",
+            "ar": "نقل المركبان الملك في جنازته"
+          },
+          {
+            "en": "Both boats were meant only for the afterlife",
+            "ar": "صُنع المركبان للعالم الآخر وحده"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Separate what the excavators saw from what historians infer.",
+          "ar": "ميّز بين ما رآه المنقّبون وما يستنتجه المؤرّخون."
+        },
+        "explanation": {
+          "en": "Excavation confirmed the pits and their contents. The funeral voyage and the journey with Re remain possible explanations.",
+          "ar": "أكّدت الحفائر وجود الحفرتين ومحتوياتهما. أما الرحلة الجنائزية والرحلة مع رع فكلتاهما تفسير محتمل."
+        },
+        "level": "hard"
+      },
+      {
+        "type": "boolean",
+        "question": {
+          "en": "The workers found Khufu’s first boat already in one piece.",
+          "ar": "عثر العمّال على مركب خوفو الأول كاملًا من قطعة واحدة."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صواب"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Remember the puzzle that took more than ten years to put together.",
+          "ar": "تذكّر لعبة التركيب التي استغرق تجميعها أكثر من عشر سنوات."
+        },
+        "explanation": {
+          "en": "They found separate wooden parts. Reassembly took over a decade.",
+          "ar": "عثروا على أجزاء خشبية منفصلة، واستغرق تجميعها أكثر من عشر سنوات."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "How long would a model be at one tenth of the boat’s length, to the nearest metre?",
+          "ar": "كم يبلغ طول نموذج يعادل عُشر طول المركب، لأقرب متر؟"
+        },
+        "options": [
+          {
+            "en": "About 4 metres",
+            "ar": "نحو ٤ أمتار"
+          },
+          {
+            "en": "About 12 metres",
+            "ar": "نحو ١٢ مترًا"
+          },
+          {
+            "en": "About 42 metres",
+            "ar": "نحو ٤٢ مترًا"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Divide 42.32 metres by ten before rounding.",
+          "ar": "اقسم ٤٢٫٣٢ مترًا على عشرة ثم قرّب الناتج."
+        },
+        "explanation": {
+          "en": "One tenth of 42.32 metres is 4.232 metres, which rounds to 4 metres.",
+          "ar": "عُشر ٤٢٫٣٢ مترًا يساوي ٤٫٢٣٢ مترًا، أي نحو ٤ أمتار."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Match the date to the evidence in this boat’s history.",
+          "ar": "أي خيار يربط التاريخ الصحيح بالحدث في قصة المركب؟"
+        },
+        "options": [
+          {
+            "en": "1954 · First boat moved to GEM",
+            "ar": "١٩٥٤ · نقل المركب الأول إلى المتحف"
+          },
+          {
+            "en": "2021 · First boat moved intact",
+            "ar": "٢٠٢١ · نقل المركب الأول كاملًا"
+          },
+          {
+            "en": "2021 · Two sealed pits discovered",
+            "ar": "٢٠٢١ · اكتشاف حفرتين مغلقتين"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "The discovery came decades before the relocation.",
+          "ar": "سبق الاكتشاف عملية النقل بعقود."
+        },
+        "explanation": {
+          "en": "Workers located the pits in 1954. The first boat reached the museum intact in 2021.",
+          "ar": "حدّد العمّال موقع الحفرتين عام ١٩٥٤. ووصل المركب الأول إلى المتحف كاملًا في ٢٠٢١."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "senet",
+    "topics": [
+      "life",
+      "archaeology",
+      "pharaohs"
+    ],
+    "name": {
+      "en": "Senet Game Box",
+      "ar": "صندوق لعبة السِّنت"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Virtual stop · Tutankhamun",
+      "ar": "محطة افتراضية · توت عنخ آمون"
+    },
+    "directions": {
+      "en": "Use this virtual stop to explore the king’s game box, GEM 392. Compare the squares on the two playing surfaces.",
+      "ar": "استكشف في هذه المحطة الافتراضية صندوق ألعاب الملك، رقم ٣٩٢. قارن بين عدد الخانات على وجهي اللوح."
+    },
+    "story": {
+      "en": "Which side would you play on? Tutankhamun’s box has 30 squares for senet on top. Turn it over in your imagination and you’ll find a second game with just 20 squares.",
+      "ar": "أيّ الوجهين تختار للعب؟ يضم الوجه العلوي لصندوق توت عنخ آمون ٣٠ خانة للعبة السِّنت. تخيّل أنك تقلب الصندوق لتكتشف على الوجه الآخر لعبة ثانية من ٢٠ خانة فقط."
+    },
+    "detail": {
+      "en": "Ivory covers both playing surfaces. A drawer holds the pieces and casting sticks. The stand has legs shaped like those of an animal and rests on a pair of runners, just like a sled.",
+      "ar": "يكسو العاج وجهي اللوح. ويضمّ الصندوق درجًا لحفظ قطع اللعب وعصيّ الرمي. أمّا الحامل فأرجله تشبه أرجل حيوان، وترتكز على قاعدتين طويلتين مثل الزلّاجة."
+    },
+    "kids": {
+      "en": "One box hides two games! Senet has 30 squares. The other side has 20. When you finish, the pieces go in a drawer.",
+      "ar": "في صندوق واحد لعبتان! للسِّنت ٣٠ خانة، وعلى الوجه الآخر ٢٠ خانة. وعندما تنتهي من اللعب تضع القطع في الدرج."
+    },
+    "clue": {
+      "en": "Two games and a hidden drawer",
+      "ar": "لعبتان ودرج مخفي"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "Global Egyptian Museum · Senet game of Tutankhamun",
+        "url": "https://globalegyptianmuseum.org/detail.aspx?id=15033"
+      },
+      {
+        "title": "Oxford · Tutankhamun Spatial Archive, games box 345",
+        "url": "https://tutankhamun.griffith.ox.ac.uk/object-records/345"
+      },
+      {
+        "title": "Oxford · Tutankhamun Spatial Archive, group 46.x",
+        "url": "https://tutankhamun.griffith.ox.ac.uk/object-records/46x"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "Where could a player put the loose pieces after a game?",
+          "ar": "أين يمكن للاعب أن يضع القطع الصغيرة بعد انتهاء اللعب؟"
+        },
+        "options": [
+          {
+            "en": "In the drawer",
+            "ar": "في الدرج"
+          },
+          {
+            "en": "Under the legs",
+            "ar": "تحت الأرجل"
+          },
+          {
+            "en": "On the runners",
+            "ar": "فوق قاعدتي الزلّاجة"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Look for a part that slides out.",
+          "ar": "ابحث عن جزء يمكن سحبه للخارج."
+        },
+        "explanation": {
+          "en": "Players could keep the pieces and casting sticks in the box’s drawer.",
+          "ar": "كان درج الصندوق يتّسع لقطع اللعب وعصيّ الرمي."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "How many more squares does the senet side have than the other side?",
+          "ar": "بكم خانة يزيد وجه السِّنت على الوجه الآخر؟"
+        },
+        "options": [
+          {
+            "en": "Five",
+            "ar": "خمس خانات"
+          },
+          {
+            "en": "Ten",
+            "ar": "عشر خانات"
+          },
+          {
+            "en": "Twenty",
+            "ar": "عشرون خانة"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Subtract the smaller board’s count from 30.",
+          "ar": "اطرح عدد خانات الوجه الأصغر من ٣٠."
+        },
+        "explanation": {
+          "en": "With 30 squares on one side and 20 on the other, the difference is ten.",
+          "ar": "على أحد الوجهين ٣٠ خانة وعلى الآخر ٢٠، فالفرق عشر خانات."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "A loose ivory panel has 20 playing squares. Where on this box would it fit?",
+          "ar": "وجدت لوحًا عاجيًا منفصلًا به ٢٠ خانة للعب. أين مكانه في هذا الصندوق؟"
+        },
+        "options": [
+          {
+            "en": "On the drawer front",
+            "ar": "على واجهة الدرج"
+          },
+          {
+            "en": "On top for senet",
+            "ar": "على وجه السِّنت العلوي"
+          },
+          {
+            "en": "On the reverse for a second game",
+            "ar": "على الوجه الآخر للعبة ثانية"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Both sides are faced with ivory. The number of squares is the better clue.",
+          "ar": "العاج يكسو الوجهين، فاستعن بعدد الخانات للتمييز بينهما."
+        },
+        "explanation": {
+          "en": "The upper senet board has 30 squares. The 20-square face belongs underneath.",
+          "ar": "يضم لوح السِّنت العلوي ٣٠ خانة، أما الوجه ذو العشرين خانة فمكانه في الأسفل."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "cup",
+    "topics": [
+      "symbols",
+      "mythology",
+      "pharaohs"
+    ],
+    "name": {
+      "en": "Lotus Cup",
+      "ar": "كأس اللوتس"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "In the Tutankhamun Galleries, look for a pale stone cup with a kneeling figure over each handle, GEM 36.",
+      "ar": "ابحث في قاعات توت عنخ آمون عن كأس حجرية فاتحة اللون تعلو كلًّا من مقبضيها هيئة جاثية، رقم ٣٦."
+    },
+    "story": {
+      "en": "An artist carved this alabaster cup to look like a white lotus opening on its stem. The handles borrow their shapes from blue lotus blossoms and buds. Each supports a little kneeling figure of Heh, the god of eternity.",
+      "ar": "نحت فنّان هذه الكأس من الألباستر على هيئة زهرة لوتس بيضاء متفتحة على ساقها. واستوحى شكل المقبضين من أزهار اللوتس الأزرق وبراعمه. وفوق كل مقبض هيئة صغيرة للإله حِح، إله الأبدية، جاثيًا على ركبتيه."
+    },
+    "detail": {
+      "en": "Heh holds ankh signs for life and palm branches for years. A tadpole stands for 100,000 and a shen ring suggests infinity. Together they express the wish on the rim that the king might live for millions of years.",
+      "ar": "يحمل حِح علامات العنخ للحياة وجريد النخل للسنوات. ويرمز أبو ذنيبة إلى العدد ١٠٠ ألف، وحلقة شِن إلى اللانهاية. وتجسّد هذه الرموز أمنية نُقشت على الحافة بأن يحيا الملك ملايين السنين."
+    },
+    "kids": {
+      "en": "Imagine sipping from a flower! This stone cup looks like a white lotus. Look for the two little figures on the handles. They wish the king a very long life.",
+      "ar": "تخيّل أنك تشرب من زهرة! تشبه هذه الكأس الحجرية زهرة لوتس بيضاء. تأمّل الشخصيتين الصغيرتين فوق المقبضين، فهما تتمنّيان للملك عمرًا طويلًا جدًا."
+    },
+    "clue": {
+      "en": "A flower wishing for eternity",
+      "ar": "زهرة تتمنّى الخلود"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Lotus Cup",
+        "url": "https://gem.eg/en/collection/artefacts/lotus-cup"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which flower inspired the bowl of this cup?",
+          "ar": "أيّ زهرة ألهمت الفنّان شكل بدن الكأس؟"
+        },
+        "options": [
+          {
+            "en": "A rose",
+            "ar": "وردة"
+          },
+          {
+            "en": "A white lotus",
+            "ar": "زهرة لوتس بيضاء"
+          },
+          {
+            "en": "A sunflower",
+            "ar": "زهرة دوّار الشمس"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Picture a water flower on a long stem.",
+          "ar": "تخيّل زهرة مائية تتفتّح فوق ساق طويلة."
+        },
+        "explanation": {
+          "en": "The cup opens out like the petals of a white lotus.",
+          "ar": "تتّسع فوهة الكأس مثل بتلات اللوتس الأبيض المتفتّحة."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "Who kneels above both handles?",
+          "ar": "من يجثو فوق كل مقبض؟"
+        },
+        "options": [
+          {
+            "en": "Shu, god of air",
+            "ar": "شو، إله الهواء"
+          },
+          {
+            "en": "Anubis, guardian of the dead",
+            "ar": "أنوبيس، حارس الموتى"
+          },
+          {
+            "en": "Heh, god of eternity",
+            "ar": "حِح، إله الأبدية"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "The figures promise the king a life without end.",
+          "ar": "تتمنّى هاتان الهيئتان للملك حياة لا تنتهي."
+        },
+        "explanation": {
+          "en": "Both handles carry Heh, whose presence reinforces the wish for eternal life.",
+          "ar": "يحمل كل مقبض هيئة حِح ليؤكّد معنى التمنّي للملك بحياة أبدية."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Which pairing helps explain the wish carved on the rim?",
+          "ar": "أيّ اقتران يفسّر الأمنية المنقوشة على حافة الكأس؟"
+        },
+        "options": [
+          {
+            "en": "Ankh for life, palm branch for years",
+            "ar": "العنخ للحياة وجريدة النخل للسنوات"
+          },
+          {
+            "en": "Ankh for years, shen for water",
+            "ar": "العنخ للسنوات وحلقة شِن للماء"
+          },
+          {
+            "en": "Tadpole for infinity, palm branch for life",
+            "ar": "أبو ذنيبة للانهاية وجريدة النخل للحياة"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "The two signs held by Heh combine the idea of being alive with a measure of time.",
+          "ar": "اجمع بين رمز الحياة ووحدة الزمن في يدي حِح."
+        },
+        "explanation": {
+          "en": "Life and years together echo the inscription wishing the king millions of years.",
+          "ar": "ترمز علامة العنخ إلى الحياة، والجريدة إلى السنوات، فتردّدان أمنية العيش ملايين السنين."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "sandals",
+    "topics": [
+      "life",
+      "archaeology",
+      "pharaohs"
+    ],
+    "name": {
+      "en": "Golden Sandals",
+      "ar": "الصندلان الذهبيان"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Virtual stop · Tutankhamun",
+      "ar": "محطة افتراضية · توت عنخ آمون"
+    },
+    "directions": {
+      "en": "At this virtual stop, compare the gold sandals with a pair you might wear. The Met source includes an excavation photograph.",
+      "ar": "في هذه المحطة الافتراضية قارن الصندلين الذهبيين بما قد ترتديه اليوم. ستجد صورة من الحفائر في رابط متحف المتروبوليتان."
+    },
+    "story": {
+      "en": "Could a king walk in gold shoes? These sandals copied the shape of everyday footwear made from plant fibres. Craftspeople made this pair from sheets of gold for Tutankhamun’s burial. They would have been impossible to walk in.",
+      "ar": "هل يستطيع الملك أن يمشي في حذاء من ذهب؟ حاكى الصانع شكل الصنادل اليومية المصنوعة من ألياف النباتات، لكنه صنع هذين الصندلين من صفائح الذهب لدفن توت عنخ آمون. وكان السير بهما مستحيلًا."
+    },
+    "detail": {
+      "en": "The embalmers put the sandals on the king’s feet before wrapping him. In 1925 the excavation team removed them with small gold covers for the fingers and toes. The tomb also held footwear made for use in life.",
+      "ar": "ألبس المحنّطون الملك الصندلين قبل لفّه بالكتّان. وفي عام ١٩٢٥ أزالهما فريق الحفائر مع أغطية ذهبية صغيرة لأصابع اليدين والقدمين. وضمّت المقبرة أيضًا أحذية صُنعت للاستعمال في الحياة."
+    },
+    "kids": {
+      "en": "These shiny sandals look like ones you could wear, but the gold sheets were made for a burial. The king could not walk in them.",
+      "ar": "يبدو الصندلان اللامعان كأنك تستطيع ارتداءهما، لكنهما صُنعا من صفائح ذهبية للدفن. ولم يكن بوسع الملك أن يمشي بهما."
+    },
+    "clue": {
+      "en": "Footwear for burial",
+      "ar": "صندلان لمراسم الدفن"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "The Met · Harry Burton, Sandals and Finger and Toe Stalls",
+        "url": "https://www.metmuseum.org/art/collection/search/893195"
+      },
+      {
+        "title": "Oxford · Tutankhamun Spatial Archive, group 256.ll",
+        "url": "https://tutankhamun.griffith.ox.ac.uk/object-records/256ll"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "boolean",
+        "question": {
+          "en": "The king wore these gold sandals for his daily walks.",
+          "ar": "كان الملك يرتدي هذين الصندلين الذهبيين للمشي كل يوم."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صح"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of the occasion for which they were made.",
+          "ar": "فكّر في المناسبة التي صُنعا لها."
+        },
+        "explanation": {
+          "en": "The gold pair was made for the king’s burial. Walking in it would have been impossible.",
+          "ar": "صُنِع الصندلان لدفن الملك، وكان المشي بهما مستحيلًا."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "observe",
+        "question": {
+          "en": "What did the goldworker copy from everyday sandals?",
+          "ar": "ماذا اقتبس صانع الذهب من الصنادل اليومية؟"
+        },
+        "options": [
+          {
+            "en": "Their shape",
+            "ar": "شكلها"
+          },
+          {
+            "en": "Their plant fibres",
+            "ar": "أليافها النباتية"
+          },
+          {
+            "en": "Their worn soles",
+            "ar": "نعالها البالية"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Two objects can share an outline even if their materials differ.",
+          "ar": "قد يتشابه شكل قطعتين رغم اختلاف مادّتيهما."
+        },
+        "explanation": {
+          "en": "The design follows plant-fibre sandals, but the burial pair is made of gold sheet.",
+          "ar": "استوحى الصانع الشكل من صنادل الألياف النباتية، واستخدم صفائح الذهب لصندلي الدفن."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "What does finding the gold sandals beneath the wrappings tell us?",
+          "ar": "ماذا نفهم من العثور على الصندلين تحت اللفائف؟"
+        },
+        "options": [
+          {
+            "en": "They fell into the tomb later",
+            "ar": "سقطا في المقبرة لاحقًا"
+          },
+          {
+            "en": "They were tied onto the outer coffin",
+            "ar": "رُبطا على التابوت الخارجي"
+          },
+          {
+            "en": "They went on the feet before wrapping",
+            "ar": "أُلبِسا للملك قبل لفّ جسده"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Think about which layer had to be put in place first.",
+          "ar": "فكّر في الطبقة التي كان لا بد من وضعها أولًا."
+        },
+        "explanation": {
+          "en": "The sandals were on the feet when the embalmers wrapped the king.",
+          "ar": "كان الصندلان في قدمي الملك عندما وضع المحنّطون اللفائف."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "headrest",
+    "topics": [
+      "mythology",
+      "symbols",
+      "life"
+    ],
+    "name": {
+      "en": "Lions Headrest",
+      "ar": "مسند الرأس بالأسدين"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "Find the ivory headrest in the Tutankhamun Galleries, GEM 270. Look below the curve for two lions.",
+      "ar": "ابحث في قاعات توت عنخ آمون عن مسند الرأس العاجي، رقم ٢٧٠. تأمّل ما تحت القوس لتجد أسدين."
+    },
+    "story": {
+      "en": "Where might a king rest his head? On this ivory curve, the god Shu does the lifting. The god of air kneels with his arms raised. A crouching lion on each side of him guards the horizon.",
+      "ar": "أين يضع الملك رأسه لينام؟ هنا يرفع شو، إله الهواء، القوس العاجي الذي يستند إليه الرأس. يجثو شو رافعًا ذراعيه، وعن يمينه ويساره أسدان رابضان يحرسان الأفق."
+    },
+    "detail": {
+      "en": "The two lions frame a sunrise. In Egyptian belief, Shu raised the sun from the underworld. The king’s head in the curve took the place of the rising sun. His names and titles run down Shu’s back.",
+      "ar": "يؤطّر الأسدان مشهد شروق. فبحسب المعتقد المصري القديم كان شو يرفع الشمس من العالم السفلي. وعندما يستند رأس الملك إلى القوس يحلّ محلّ قرص الشمس المشرق. وتظهر أسماء الملك وألقابه على ظهر شو."
+    },
+    "kids": {
+      "en": "Two lions guard this headrest. Between them, Shu holds up the curve. Imagine the king’s head as the sun rising between the lions.",
+      "ar": "يحرس أسدان هذا المسند. ويرفع شو القوس بينهما. تخيّل رأس الملك مثل شمس تشرق بين الأسدين."
+    },
+    "clue": {
+      "en": "Sunrise between two lions",
+      "ar": "شروق بين أسدين"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Lions Headrest",
+        "url": "https://gem.eg/en/collection/artefacts/lions-headrest"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "Which animals sit on either side of Shu?",
+          "ar": "أيّ حيوانين يرقدان على جانبي شو؟"
+        },
+        "options": [
+          {
+            "en": "Two falcons",
+            "ar": "صقران"
+          },
+          {
+            "en": "Two cats",
+            "ar": "قطّتان"
+          },
+          {
+            "en": "Two lions",
+            "ar": "أسدان"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "These large cats guard the horizon.",
+          "ar": "يحرس الأفق حيوانان كبيران من فصيلة السنّوريات."
+        },
+        "explanation": {
+          "en": "A lion crouches on each side of the kneeling god.",
+          "ar": "يربض أسد على كل جانب من جانبي الإله الجاثي."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which figure actually holds up the curved support?",
+          "ar": "أيّ هيئة تحمل القوس الذي يستند إليه الرأس؟"
+        },
+        "options": [
+          {
+            "en": "Shu with arms raised",
+            "ar": "شو رافعًا ذراعيه"
+          },
+          {
+            "en": "Heh with palm branches",
+            "ar": "حِح حاملًا جريد النخل"
+          },
+          {
+            "en": "A lion standing on its hind legs",
+            "ar": "أسد يقف على رجليه الخلفيتين"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Look halfway between the two guardians.",
+          "ar": "انظر في منتصف المسافة بين الحارسين."
+        },
+        "explanation": {
+          "en": "The raised arms of Shu, god of air, support the curve.",
+          "ar": "تحمل ذراعا شو، إله الهواء، الجزء المقوّس من المسند."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "symbol",
+        "question": {
+          "en": "What would the king’s head represent in the scene between the lions?",
+          "ar": "إلى ماذا يرمز رأس الملك في المشهد بين الأسدين؟"
+        },
+        "options": [
+          {
+            "en": "A moon setting in the west",
+            "ar": "قمر يغيب في الغرب"
+          },
+          {
+            "en": "The sun rising above the horizon",
+            "ar": "شمس تشرق فوق الأفق"
+          },
+          {
+            "en": "A star reflected in water",
+            "ar": "نجم ينعكس في الماء"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Recall what Shu was believed to lift out of the underworld.",
+          "ar": "تذكّر ما اعتقد المصريون أن شو يرفعه من العالم السفلي."
+        },
+        "explanation": {
+          "en": "Above the guardians of the horizon, the king’s head takes the place of the rising sun.",
+          "ar": "فوق حارسَي الأفق، يحل رأس الملك محلّ قرص الشمس المشرق."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "fan",
+    "topics": [
+      "life",
+      "archaeology"
+    ],
+    "name": {
+      "en": "Ostrich Fan",
+      "ar": "مروحة ريش النعام"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "Look for the golden fan in the Tutankhamun Galleries, GEM 284. Imagine how far the feathers once extended above its rim.",
+      "ar": "ابحث عن المروحة الذهبية في قاعات توت عنخ آمون، رقم ٢٨٤. تخيّل إلى أي مدى امتد الريش فوق حافتها."
+    },
+    "story": {
+      "en": "The gold survived, but where are the feathers? Insects had eaten away most of the ostrich feathers by the time excavators found this fan in the burial chamber. The fragments revealed alternating bands of brown and white.",
+      "ar": "بقي الذهب، فأين الريش؟ عندما وجد المنقّبون هذه المروحة في حجرة الدفن، كانت الحشرات قد أكلت معظم ريش النعام. وكشفت البقايا أن الريش كان يتناوب بين البنّي والأبيض."
+    },
+    "detail": {
+      "en": "Two kinds of evidence tell the story. The fragments reveal the colours. Inscriptions on both the head and handle trace the feathers to the desert east of Iwnw, the city also known as Heliopolis.",
+      "ar": "يروي نوعان من الأدلة قصة المروحة. كشفت البقايا لونَي الريش، ودلّت النقوش على رأس المروحة ومقبضها على مصدر الريش في الصحراء شرقي مدينة إيون، المعروفة أيضًا بهليوبوليس."
+    },
+    "kids": {
+      "en": "This gold fan once had brown and white ostrich feathers. Insects ate most of them, but tiny pieces still showed the two colours.",
+      "ar": "كان للمروحة الذهبية ريش نعام بنّي وأبيض. أكلت الحشرات معظم الريش، وبقيت قطع صغيرة أظهرت اللونين."
+    },
+    "clue": {
+      "en": "Brown and white feathers",
+      "ar": "ريش بنّي وأبيض"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Ostrich Hunt Fan",
+        "url": "https://gem.eg/en/collection/artefacts/ostrich-hunt-fan"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which bird supplied the feathers for this fan?",
+          "ar": "من أي طائر جاء ريش هذه المروحة؟"
+        },
+        "options": [
+          {
+            "en": "An ostrich",
+            "ar": "النعامة"
+          },
+          {
+            "en": "A duck",
+            "ar": "البطّة"
+          },
+          {
+            "en": "A falcon",
+            "ar": "الصقر"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "This very large bird runs instead of flying.",
+          "ar": "طائر ضخم يجري ولا يطير."
+        },
+        "explanation": {
+          "en": "The fan once carried rows of ostrich feathers.",
+          "ar": "حملت المروحة يومًا ريش النعام."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "Rebuild the pattern. What comes after brown, white, brown?",
+          "ar": "أكمل النمط. ما اللون التالي بعد البنّي، ثم الأبيض، ثم البنّي؟"
+        },
+        "options": [
+          {
+            "en": "Blue",
+            "ar": "الأزرق"
+          },
+          {
+            "en": "White",
+            "ar": "الأبيض"
+          },
+          {
+            "en": "Brown",
+            "ar": "البنّي"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Each feather changes the colour in the sequence.",
+          "ar": "يتغيّر اللون مع كل ريشة في التسلسل."
+        },
+        "explanation": {
+          "en": "The feathers alternated between brown and white, so white comes next.",
+          "ar": "تناوب اللونان البنّي والأبيض، لذا يأتي الأبيض بعد البنّي."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Which evidence reveals the origin of the feathers and which reveals their colours?",
+          "ar": "ما الدليل على مصدر الريش وما الدليل على لونَيه؟"
+        },
+        "options": [
+          {
+            "en": "The handle’s shape and the gold",
+            "ar": "شكل المقبض والذهب"
+          },
+          {
+            "en": "The gold and the burial chamber",
+            "ar": "الذهب وحجرة الدفن"
+          },
+          {
+            "en": "The inscriptions and the feather fragments",
+            "ar": "النقوش وبقايا الريش"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "One clue is written. The other is part of the original material.",
+          "ar": "أحد الدليلين مكتوب والآخر جزء من المادة الأصلية."
+        },
+        "explanation": {
+          "en": "Inscriptions point to the desert east of Heliopolis. Surviving pieces reveal brown and white.",
+          "ar": "تدل النقوش على الصحراء شرقي هليوبوليس، وتكشف بقايا الريش عن اللونين البنّي والأبيض."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "canopic",
+    "topics": [
+      "mythology",
+      "archaeology",
+      "symbols"
+    ],
+    "name": {
+      "en": "Canopic Shrine",
+      "ar": "مقصورة الأواني الكانوبية"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "In the Tutankhamun Galleries, look for a shrine under a canopy with rows of cobras and four guardian figures, GEM 9.",
+      "ar": "ابحث في قاعات توت عنخ آمون عن مقصورة تعلوها مظلّة وصفوف من الكوبرا وتحرسها أربع هيئات، رقم ٩."
+    },
+    "story": {
+      "en": "Four goddesses stretch their arms around this gilded wooden shrine. Isis, Nephthys, Selket and Neith guard the chest inside. A row of cobras with red, blue and green glass runs across the top of the canopy.",
+      "ar": "تمدّ أربع إلهات أذرعهن حول هذه المقصورة الخشبية المذهّبة. تحرس إيزيس ونفتيس وسرقت ونيت الصندوق بداخلها. وعلى حافة المظلّة من أعلى صفّ من حيّات الكوبرا المطعّمة بزجاج أحمر وأزرق وأخضر."
+    },
+    "detail": {
+      "en": "Inside the shrine sat a stone chest with four round cavities. Each held a tiny gold coffin for an organ preserved during mummification. The complete assembly stood on a sledge.",
+      "ar": "داخل المقصورة صندوق حجري فيه أربعة تجاويف مستديرة. وفي كل تجويف تابوت ذهبي صغير لحفظ عضو من أعضاء الملك أثناء التحنيط. واستقرّت المجموعة بأكملها على زلّاجة."
+    },
+    "kids": {
+      "en": "Count the four goddesses! They spread out their arms to guard a chest. Inside the chest were four tiny gold coffins.",
+      "ar": "عُدّ الإلهات الأربع! يفتحن أذرعهن لحماية صندوق كان يضمّ أربعة توابيت ذهبية صغيرة."
+    },
+    "clue": {
+      "en": "Four guardians with open arms",
+      "ar": "أربع حارسات باسطات الأذرع"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Canopic shrine on a sledge",
+        "url": "https://gem.eg/en/collection/artefacts/canopic-shrine-on-a-sledge"
+      },
+      {
+        "title": "GEM · Canopic chest",
+        "url": "https://gem.eg/en/collection/artefacts/canopic-chest"
+      },
+      {
+        "title": "GEM · Canopic coffinette",
+        "url": "https://gem.eg/en/collection/artefacts/canopic-coffinette-3"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "How many goddesses spread their arms around the shrine?",
+          "ar": "كم إلهة تبسط ذراعيها حول المقصورة؟"
+        },
+        "options": [
+          {
+            "en": "Two",
+            "ar": "اثنتان"
+          },
+          {
+            "en": "Four",
+            "ar": "أربع"
+          },
+          {
+            "en": "Six",
+            "ar": "ستّ"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "There is one goddess for each tiny coffin.",
+          "ar": "عددهن يساوي عدد التوابيت الصغيرة."
+        },
+        "explanation": {
+          "en": "Four goddesses guard the chest and its contents.",
+          "ar": "تحرس أربع إلهات الصندوق وما بداخله."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "What gives the cobras on the canopy their red, blue and green details?",
+          "ar": "ما الذي يمنح حيّات الكوبرا على المظلّة تفاصيلها الحمراء والزرقاء والخضراء؟"
+        },
+        "options": [
+          {
+            "en": "Painted linen",
+            "ar": "كتّان ملوّن"
+          },
+          {
+            "en": "Flower petals",
+            "ar": "بتلات زهور"
+          },
+          {
+            "en": "Coloured glass",
+            "ar": "زجاج ملوّن"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "The craftspeople set pieces of this material into the cobras.",
+          "ar": "طعّم الفنّانون أجسام الحيّات بقطع من هذه المادّة."
+        },
+        "explanation": {
+          "en": "The canopy’s cobras are inlaid with glass in three colours.",
+          "ar": "طُعّمت حيّات المظلّة بزجاج من ثلاثة ألوان."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "Which order takes you from the outside to the smallest container?",
+          "ar": "أيّ ترتيب يأخذك من الخارج إلى أصغر وعاء؟"
+        },
+        "options": [
+          {
+            "en": "Shrine → chest → miniature coffin",
+            "ar": "المقصورة ثم الصندوق ثم التابوت الصغير"
+          },
+          {
+            "en": "Chest → shrine → miniature coffin",
+            "ar": "الصندوق ثم المقصورة ثم التابوت الصغير"
+          },
+          {
+            "en": "Shrine → miniature coffin → chest",
+            "ar": "المقصورة ثم التابوت الصغير ثم الصندوق"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "The stone chest had four spaces cut into it.",
+          "ar": "تذكّر التجاويف الأربعة داخل الصندوق الحجري."
+        },
+        "explanation": {
+          "en": "The shrine surrounded a chest. A small gold coffin fitted inside each of its four cavities.",
+          "ar": "أحاطت المقصورة بالصندوق، واحتوى كل تجويف من تجاويفه الأربعة على تابوت ذهبي صغير."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "coffin",
+    "topics": [
+      "pharaohs",
+      "archaeology"
+    ],
+    "name": {
+      "en": "Outer Coffin",
+      "ar": "التابوت الخارجي"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "In the Tutankhamun Galleries, find the largest of the king’s three coffins, GEM 7590. Look for the crossed hands.",
+      "ar": "ابحث في قاعات توت عنخ آمون عن أكبر توابيت الملك الثلاثة، رقم ٧٥٩٠. تأمّل اليدين المتقاطعتين."
+    },
+    "story": {
+      "en": "Three coffins lay inside Tutankhamun’s stone sarcophagus. This outer one, the largest, measures more than two metres. Its lid takes the shape of a human figure with the king’s hands crossed over his chest.",
+      "ar": "داخل تابوت توت عنخ آمون الحجري كانت هناك ثلاثة توابيت. هذا التابوت الخارجي أكبرها، ويزيد طوله على مترين. وشُكّل غطاؤه على هيئة الملك ويداه متقاطعتان فوق صدره."
+    },
+    "detail": {
+      "en": "A wooden body lies beneath layers of plaster, linen and thin gold foil. The goldsmiths hammered thicker sheets over the king’s face, ears, neck and hands. The changing thickness is a clue to how the surface was made.",
+      "ar": "تختفي تحت طبقات الجص والكتّان ورقائق الذهب بنية خشبية. وطرق الصاغة صفائح ذهبية أكثر سُمكًا لتكسية وجه الملك وأذنيه وعنقه ويديه. ويكشف اختلاف السُّمك جانبًا من طريقة صنع السطح."
+    },
+    "kids": {
+      "en": "Three coffins fitted one inside another. This is the biggest. Look at the king’s crossed hands. Under all that shiny gold is wood!",
+      "ar": "ثلاثة توابيت، واحد بداخل الآخر، وهذا أكبرها. انظر إلى يدَي الملك المتقاطعتين. تحت كل هذا الذهب اللامع خشب!"
+    },
+    "clue": {
+      "en": "Crossed hands over gilded wood",
+      "ar": "يدان متقاطعتان فوق خشب مذهّب"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Outer Coffin",
+        "url": "https://gem.eg/en/collection/artefacts/outer-coffin"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "How are the king’s hands arranged on the lid?",
+          "ar": "كيف تظهر يدا الملك على الغطاء؟"
+        },
+        "options": [
+          {
+            "en": "Hanging at his sides",
+            "ar": "تتدلّيان على جانبيه"
+          },
+          {
+            "en": "Raised over his head",
+            "ar": "مرفوعتان فوق رأسه"
+          },
+          {
+            "en": "Crossed over his chest",
+            "ar": "متقاطعتان فوق صدره"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Look where the two forearms meet.",
+          "ar": "انظر إلى موضع التقاء الساعدين."
+        },
+        "explanation": {
+          "en": "The lid shows both hands crossed over the king’s chest.",
+          "ar": "تظهر يدا الملك متقاطعتين فوق صدره."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "boolean",
+        "question": {
+          "en": "The outer coffin has a wooden core beneath its gold surface.",
+          "ar": "تحت السطح الذهبي للتابوت الخارجي بنية خشبية."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صح"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Imagine looking under the gold, linen and plaster.",
+          "ar": "تخيّل ما تحت الذهب والكتّان والجص."
+        },
+        "explanation": {
+          "en": "The wood forms the body of the coffin. Layers of other materials cover it.",
+          "ar": "يشكّل الخشب جسم التابوت وتغطّيه طبقات من مواد أخرى."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "A conservator compares the crossed hands with the covering over most of the body. What difference should stand out?",
+          "ar": "يقارن مرمّم بين اليدين المتقاطعتين والكسوة التي تغطّي معظم الجسم. أي فرق يتوقّع أن يجده؟"
+        },
+        "options": [
+          {
+            "en": "The hands have no gold",
+            "ar": "اليدان بلا ذهب"
+          },
+          {
+            "en": "The hands have thicker gold sheets",
+            "ar": "صفائح الذهب على اليدين أكثر سُمكًا"
+          },
+          {
+            "en": "The hands have thinner gold foil",
+            "ar": "رقائق الذهب على اليدين أرقّ"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "The hands received the same special treatment as the face and ears.",
+          "ar": "عالج الصاغة اليدين بالطريقة نفسها التي عالجوا بها الوجه والأذنين."
+        },
+        "explanation": {
+          "en": "Goldsmiths shaped thicker gold over the hands, while thin foil covers much of the coffin.",
+          "ar": "شكّل الصاغة صفائح أكثر سُمكًا على اليدين، بينما تغطّي رقائق رفيعة جزءًا كبيرًا من التابوت."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "bed",
+    "topics": [
+      "mythology",
+      "pharaohs",
+      "archaeology"
+    ],
+    "name": {
+      "en": "Funerary Bed Model",
+      "ar": "نموذج سرير جنائزي"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "location": {
+      "en": "Tutankhamun Galleries",
+      "ar": "قاعات توت عنخ آمون"
+    },
+    "directions": {
+      "en": "In the Tutankhamun Galleries, look for a small wooden model of a bed with lion heads, GEM 3150. It is just 48 centimetres long.",
+      "ar": "ابحث في قاعات توت عنخ آمون عن نموذج خشبي صغير لسرير برؤوس أسود، رقم ٣١٥٠. طوله ٤٨ سنتيمترًا فقط."
+    },
+    "story": {
+      "en": "Two birds lean over the king on this miniature lion-headed bed. At each elbow a bird stretches a wing around him. One has a human head and represents the king’s ba, an aspect of his spirit. The other is a falcon.",
+      "ar": "ينحني طائران فوق الملك على هذا السرير الصغير ذي الرؤوس الأسدية. عند كل مرفق يبسط طائر جناحه حول الملك. لأحدهما رأس إنسان، وهو يمثّل «البا»، أحد جوانب روح الملك، والآخر صقر."
+    },
+    "detail": {
+      "en": "The falcon may show the king taking the form of Horus. The donor’s identity is more certain. An inscription names Maya, the official who supervised work in the Valley of the Kings, as the giver of this model.",
+      "ar": "ربما يمثّل الصقر الملك في هيئة حورس. أما صاحب الهدية فهويته أوضح. يذكر النقش أن مايا، المسؤول عن الإشراف على الأعمال في وادي الملوك، أهدى هذا النموذج للملك."
+    },
+    "kids": {
+      "en": "Two birds spread their wings around the king on a tiny bed. One is a falcon. Can you picture a bird with a human head? It stands for part of the king’s spirit.",
+      "ar": "يبسط طائران جناحيهما حول الملك على سرير صغير. أحدهما صقر. هل تتخيّل طائرًا برأس إنسان؟ هذا الطائر يمثّل جانبًا من روح الملك."
+    },
+    "clue": {
+      "en": "Two wings beside a tiny bed",
+      "ar": "جناحان بجوار سرير صغير"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Model of Tutankhamun on a Funerary Bed",
+        "url": "https://gem.eg/en/collection/artefacts/model-of-tutankhamun-on-a-funerary-bed"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "question": {
+          "en": "Which pair of birds watches over the king on the bed?",
+          "ar": "أيّ طائرين يحرسان الملك على السرير؟"
+        },
+        "options": [
+          {
+            "en": "A falcon and a human-headed bird",
+            "ar": "صقر وطائر برأس إنسان"
+          },
+          {
+            "en": "Two ducks",
+            "ar": "بطّتان"
+          },
+          {
+            "en": "An ostrich and a goose",
+            "ar": "نعامة وإوزّة"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "One bird has a face like yours.",
+          "ar": "لأحد الطائرين وجه يشبه وجهك."
+        },
+        "explanation": {
+          "en": "A falcon and a bird with a human head each stretch a wing around the king.",
+          "ar": "يبسط كل من الصقر والطائر ذي الرأس البشري جناحًا حول الملك."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "symbol",
+        "question": {
+          "en": "What does the human-headed bird represent?",
+          "ar": "إلى ماذا يرمز الطائر ذو الرأس البشري؟"
+        },
+        "options": [
+          {
+            "en": "The official Maya",
+            "ar": "المسؤول مايا"
+          },
+          {
+            "en": "The king’s ba",
+            "ar": "البا الخاصة بالملك"
+          },
+          {
+            "en": "The god of air",
+            "ar": "إله الهواء"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of a part of the king’s spirit.",
+          "ar": "فكّر في أحد جوانب روح الملك."
+        },
+        "explanation": {
+          "en": "The human-headed bird represents the ba, an aspect of the king’s spirit.",
+          "ar": "يرمز الطائر ذو الرأس البشري إلى «البا»، وهي أحد جوانب روح الملك."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "Which claim can a historian support directly with the bed’s inscription?",
+          "ar": "أيّ استنتاج يستطيع المؤرّخ إثباته مباشرة من نقش السرير؟"
+        },
+        "options": [
+          {
+            "en": "The falcon is definitely Horus",
+            "ar": "الصقر هو حورس بكل تأكيد"
+          },
+          {
+            "en": "The king carved the model himself",
+            "ar": "نحت الملك النموذج بنفسه"
+          },
+          {
+            "en": "Maya gave the king this model",
+            "ar": "أهدى مايا هذا النموذج للملك"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Separate the recorded name from the possible meaning of the falcon.",
+          "ar": "ميّز بين الاسم المكتوب والتفسير المحتمل لهيئة الصقر."
+        },
+        "explanation": {
+          "en": "The inscription identifies Maya as the donor. Interpreting the falcon as Horus remains a possibility.",
+          "ar": "يحدّد النقش مايا بوصفه صاحب الهدية، أما تفسير الصقر على أنه حورس فيظلّ احتمالًا."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "hatshepsut",
+    "name": {
+      "en": "Queen Hatshepsut",
+      "ar": "الملكة حتشبسوت"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "topics": [
+      "pharaohs",
+      "symbols"
+    ],
+    "location": {
+      "en": "Grand Stairs",
+      "ar": "الدرج العظيم"
+    },
+    "directions": {
+      "en": "On the Grand Stairs, find the standing queen with her hands resting on her kilt. Look for GEM 2205.",
+      "ar": "على الدرج العظيم، ابحث عن تمثال الملكة الواقفة ويداها على نقبتها الملكية. رقم الأثر ٢٢٠٥."
+    },
+    "story": {
+      "en": "Start at the chin. The sculptor gave Hatshepsut a false beard, a sign of kingship. In this red granite statue she also wears the royal kilt and a folded headcloth called the nemes.",
+      "ar": "ابدأ من الذقن. نحت الفنان لحتشبسوت لحية مستعارة، وهي من شارات المُلك. وفي هذا التمثال المصنوع من الجرانيت الأحمر ترتدي أيضًا النقبة الملكية وغطاء الرأس المعروف بالنمس."
+    },
+    "detail": {
+      "en": "Hatshepsut first governed on behalf of the young Thutmose III, then took the title of king herself. She traced her right to rule to her parents, Thutmose I and Queen Ahmose. Archaeologists found the statue at her temple at Deir el-Bahari in 1928.",
+      "ar": "تولّت حتشبسوت الوصاية على تحتمس الثالث وهو صغير، ثم اتخذت لنفسها لقب الملك. واستندت في حقها في الحكم إلى نسبها من أبيها تحتمس الأول وأمها الملكة أحمس. وعثر الأثريون على التمثال في معبدها بالدير البحري سنة ١٩٢٨."
+    },
+    "kids": {
+      "en": "Can you spot the beard on the queen’s chin? It was a way to show that Hatshepsut ruled as king.",
+      "ar": "هل ترى اللحية على ذقن الملكة؟ اختارها النحّات ليُظهر أن حتشبسوت حكمت بلقب الملك."
+    },
+    "clue": {
+      "en": "A queen’s royal beard",
+      "ar": "لحية ملكية على ذقن الملكة"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Queen Hatshepsut",
+        "url": "https://gem.eg/en/collection/artefacts/statue-of-queen-hatshepsut"
+      },
+      {
+        "title": "المتحف المصري الكبير · الملكة حتشبسوت",
+        "url": "https://gem.eg/ar/collection/artefacts/statue-of-queen-hatshepsut"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "level": "easy",
+        "question": {
+          "en": "What did the sculptor put on the queen’s chin?",
+          "ar": "ماذا نحت الفنان على ذقن الملكة؟"
+        },
+        "options": [
+          {
+            "en": "A necklace",
+            "ar": "قلادة"
+          },
+          {
+            "en": "A false beard",
+            "ar": "لحية مستعارة"
+          },
+          {
+            "en": "A crown",
+            "ar": "تاجًا"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Look just below her mouth.",
+          "ar": "انظر أسفل فمها مباشرة."
+        },
+        "explanation": {
+          "en": "The carved beard tells us Hatshepsut held royal power.",
+          "ar": "اللحية المنحوتة إحدى شارات سلطة حتشبسوت الملكية."
+        }
+      },
+      {
+        "type": "match",
+        "level": "medium",
+        "question": {
+          "en": "Which item belongs with the word nemes?",
+          "ar": "أيّ قطعة يُطلق عليها اسم النمس؟"
+        },
+        "options": [
+          {
+            "en": "The headcloth",
+            "ar": "غطاء الرأس"
+          },
+          {
+            "en": "The kilt",
+            "ar": "النقبة"
+          },
+          {
+            "en": "The beard",
+            "ar": "اللحية"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "This part of the costume frames the face from above.",
+          "ar": "هذا الجزء من الزيّ يحيط بالوجه من أعلى."
+        },
+        "explanation": {
+          "en": "The nemes is the folded cloth on the ruler’s head.",
+          "ar": "النمس هو غطاء الرأس الملكي ذو الطيّات."
+        }
+      },
+      {
+        "type": "puzzle",
+        "level": "hard",
+        "question": {
+          "en": "Which sequence describes Hatshepsut’s rise to power?",
+          "ar": "أي ترتيب يصف وصول حتشبسوت إلى الحكم؟"
+        },
+        "options": [
+          {
+            "en": "She ruled as king, then became regent.",
+            "ar": "حكمت بلقب الملك ثم تولّت الوصاية."
+          },
+          {
+            "en": "She acted as regent for her father, then for her mother.",
+            "ar": "تولّت الوصاية على أبيها ثم على أمها."
+          },
+          {
+            "en": "She served as regent for Thutmose III, then ruled as king.",
+            "ar": "تولّت الوصاية على تحتمس الثالث ثم حكمت بلقب الملك."
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "A regent governs on another ruler’s behalf.",
+          "ar": "يحكم الوصيّ نيابة عن حاكم آخر."
+        },
+        "explanation": {
+          "en": "She first governed for the young Thutmose III. Later she claimed kingship in her own right.",
+          "ar": "أدارت شؤون البلاد أولًا نيابة عن تحتمس الثالث الصغير، ثم تولّت المُلك استنادًا إلى نسبها الملكي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "sphinx",
+    "name": {
+      "en": "Amenemhat III’s Sphinx",
+      "ar": "أبو الهول لأمنمحات الثالث"
+    },
+    "period": {
+      "en": "Middle Kingdom",
+      "ar": "الدولة الوسطى"
+    },
+    "topics": [
+      "archaeology",
+      "pharaohs",
+      "mythology"
+    ],
+    "location": {
+      "en": "Grand Stairs",
+      "ar": "الدرج العظيم"
+    },
+    "directions": {
+      "en": "Look among the sphinxes on the Grand Stairs for a human face framed by a lion’s mane in dark granite. Look for GEM 1381.",
+      "ar": "بين تماثيل أبي الهول على الدرج العظيم، ابحث عن وجه بشري تحيط به لبدة أسد من الجرانيت الداكن. رقم الأثر ١٣٨١."
+    },
+    "story": {
+      "en": "How much of this dark granite sphinx is human? The sculptor kept the lion’s body and mane, giving it only the king’s face. This was a distinctive way of portraying rulers during the Middle Kingdom.",
+      "ar": "أيّ جزء من أبي الهول هذا يبدو بشريًا؟ أبقى النحّات على جسم الأسد ولبدته، ومنحه وجه الملك وحده. اشتهرت هذه الطريقة في تصوير الملوك في عصر الدولة الوسطى، ومن أمثلتها هذا التمثال من الجرانيت الداكن."
+    },
+    "detail": {
+      "en": "A Hyksos ruler, Ramesses II and Merenptah all reused this older statue. Later Psusennes I moved it to Tanis in the eastern Nile Delta. That is where it came to light in 1861.",
+      "ar": "أعاد أحد حكّام الهكسوس ثم رمسيس الثاني ومرنبتاح استخدام التمثال القديم. وبعدهم نقله بسوسينس الأول إلى تانيس، صان الحجر حاليًا، في شرق الدلتا. وهناك عُثر عليه سنة ١٨٦١."
+    },
+    "kids": {
+      "en": "Follow the lion’s mane until you reach a surprise. The face inside it belongs to a king!",
+      "ar": "تتبّع لبدة الأسد وستجد مفاجأة. الوجه الذي تحيط به هو وجه ملك!"
+    },
+    "clue": {
+      "en": "A king inside a lion’s mane",
+      "ar": "وجه ملك وسط لبدة أسد"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Amenemhat III’s Sphinx",
+        "url": "https://gem.eg/en/collection/artefacts/sphinx-of-king-amenemhat-iii"
+      },
+      {
+        "title": "المتحف المصري الكبير · أبو الهول لأمنمحات الثالث",
+        "url": "https://gem.eg/ar/collection/artefacts/sphinx-of-king-amenemhat-iii"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "level": "easy",
+        "question": {
+          "en": "Whose face is inside the lion’s mane?",
+          "ar": "لمن الوجه الذي تحيط به لبدة الأسد؟"
+        },
+        "options": [
+          {
+            "en": "A falcon’s",
+            "ar": "لصقر"
+          },
+          {
+            "en": "A lion cub’s",
+            "ar": "لشبل"
+          },
+          {
+            "en": "A human king’s",
+            "ar": "لملك من البشر"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Imagine the face without the mane.",
+          "ar": "تخيّل الوجه من دون اللبدة."
+        },
+        "explanation": {
+          "en": "The face represents Amenemhat III. The body belongs to a lion.",
+          "ar": "الوجه لأمنمحات الثالث، أما الجسد فأسد."
+        }
+      },
+      {
+        "type": "boolean",
+        "level": "medium",
+        "question": {
+          "en": "The sculptor replaced the lion’s entire head with a human head.",
+          "ar": "استبدل النحّات رأس الأسد كله برأس إنسان."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صح"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Study the area around the face.",
+          "ar": "تأمّل ما يحيط بالوجه."
+        },
+        "explanation": {
+          "en": "Only the face is human. The lion’s mane remains.",
+          "ar": "الوجه وحده بشري. ما زالت لبدة الأسد تحيط به."
+        }
+      },
+      {
+        "type": "mystery",
+        "level": "hard",
+        "question": {
+          "en": "A researcher finds the statue at Tanis. What makes that clue insufficient to identify its original home?",
+          "ar": "يعثر باحث على التمثال في تانيس. لماذا لا يكفي ذلك لتحديد موقعه الأصلي؟"
+        },
+        "options": [
+          {
+            "en": "A later king moved it there.",
+            "ar": "نقله إليها ملك لاحق."
+          },
+          {
+            "en": "The statue was carved in 1861.",
+            "ar": "نُحت التمثال سنة ١٨٦١."
+          },
+          {
+            "en": "The original statue was wooden.",
+            "ar": "كان التمثال الأصلي خشبيًا."
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Compare the king whose face you see with the king who brought the statue to Tanis.",
+          "ar": "قارن بين الملك الذي ترى وجهه والملك الذي نقل التمثال إلى تانيس."
+        },
+        "explanation": {
+          "en": "Psusennes I took the much older sphinx to Tanis. Its discovery there documents one stage of its journey.",
+          "ar": "نقل بسوسينس الأول تمثال أبي الهول الأقدم منه إلى تانيس. والعثور عليه هناك يوثّق مرحلة من رحلته."
+        }
+      }
+    ]
+  },
+  {
+    "id": "doorway",
+    "name": {
+      "en": "Amenemhat I’s Doorway",
+      "ar": "بوابة أمنمحات الأول"
+    },
+    "period": {
+      "en": "Middle Kingdom · Dynasty 12",
+      "ar": "الدولة الوسطى · الأسرة ١٢"
+    },
+    "topics": [
+      "archaeology",
+      "symbols",
+      "pharaohs"
+    ],
+    "location": {
+      "en": "Grand Stairs",
+      "ar": "الدرج العظيم"
+    },
+    "directions": {
+      "en": "On the Grand Stairs, look for a tall rectangular opening framed by three pieces of granite. Look for GEM 9590.",
+      "ar": "على الدرج العظيم، ابحث عن فتحة مستطيلة عالية يحيط بها إطار من ثلاث قطع من الجرانيت. رقم الأثر ٩٥٩٠."
+    },
+    "story": {
+      "en": "Read this granite doorway like a page. On each face the writing starts on the horizontal stone above the opening, the lintel, and runs down the two upright stones, the jambs.",
+      "ar": "اقرأ هذه البوابة الجرانيتية كأنها صفحة. يبدأ النص على كل وجه من الحجر الأفقي أعلى الفتحة، وهو العتب، ثم يمتد إلى أسفل على الحجرين القائمين، وهما العضادتان."
+    },
+    "detail": {
+      "en": "One side credits Amenemhat I with building a monument. The other records its renewal by Senwosret III almost a century later. The blocks were found at Ezbet Helmi in 1883. They may once have framed a palace entrance.",
+      "ar": "ينسب أحد الوجهين بناء أثر إلى أمنمحات الأول، ويسجّل الآخر تجديد سنوسرت الثالث له بعد قرابة مئة عام. عُثر على الأحجار في عزبة حلمي سنة ١٨٨٣، وربما كانت تشكّل مدخل قصر."
+    },
+    "kids": {
+      "en": "Draw the doorway in the air with your finger. One stone goes across the top and two stand at the sides. Can you count all three?",
+      "ar": "ارسم البوابة في الهواء بإصبعك. حجر في الأعلى وحجر قائم على كل جانب. هل عَدَدت الأحجار الثلاثة؟"
+    },
+    "clue": {
+      "en": "Two kings on one doorway",
+      "ar": "ملكان على بوابة واحدة"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Amenemhat I’s Doorway",
+        "url": "https://gem.eg/en/collection/artefacts/doorway-of-king-amenemhat-i"
+      },
+      {
+        "title": "المتحف المصري الكبير · بوابة أمنمحات الأول",
+        "url": "https://gem.eg/ar/collection/artefacts/doorway-of-king-amenemhat-i"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "level": "easy",
+        "question": {
+          "en": "How many upright stones frame the opening?",
+          "ar": "كم حجرًا قائمًا يحيط بفتحة البوابة؟"
+        },
+        "options": [
+          {
+            "en": "Two",
+            "ar": "حجران"
+          },
+          {
+            "en": "Three",
+            "ar": "ثلاثة أحجار"
+          },
+          {
+            "en": "One",
+            "ar": "حجر واحد"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Count only the sides of the doorway.",
+          "ar": "عُدّ جانبي البوابة فقط."
+        },
+        "explanation": {
+          "en": "The two side stones are the jambs. A third stone bridges the top.",
+          "ar": "الحجران القائمان هما العضادتان، ويعلوهما حجر ثالث."
+        }
+      },
+      {
+        "type": "puzzle",
+        "level": "medium",
+        "question": {
+          "en": "How could you trace the inscriptions in their original sequence?",
+          "ar": "كيف تتتبّع النقوش بالترتيب الذي وضعه الكاتب؟"
+        },
+        "options": [
+          {
+            "en": "Up one side and across the floor",
+            "ar": "صعودًا على جانب ثم عبر الأرضية"
+          },
+          {
+            "en": "Across the lintel, then down the jambs",
+            "ar": "على العتب ثم نزولًا على العضادتين"
+          },
+          {
+            "en": "From the foot of each jamb towards the lintel",
+            "ar": "من أسفل كل عضادة نحو العتب"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Start above the open space.",
+          "ar": "ابدأ من فوق الفتحة."
+        },
+        "explanation": {
+          "en": "Both faces begin at the top. The text then descends along the sides.",
+          "ar": "يبدأ النص في أعلى كل وجه ثم ينحدر على الجانبين."
+        }
+      },
+      {
+        "type": "match",
+        "level": "hard",
+        "question": {
+          "en": "Which note should a curator put beside this doorway?",
+          "ar": "أيّ ملاحظة تليق ببطاقة هذه البوابة؟"
+        },
+        "options": [
+          {
+            "en": "Senwosret III built it and Amenemhat I restored it.",
+            "ar": "بناها سنوسرت الثالث وجدّدها أمنمحات الأول."
+          },
+          {
+            "en": "The two kings worked on the same monument in the same year.",
+            "ar": "عمل الملكان في الأثر نفسه في عام واحد."
+          },
+          {
+            "en": "Amenemhat I built a monument. Senwosret III renewed it much later.",
+            "ar": "شيّد أمنمحات الأول أثرًا وجدّده سنوسرت الثالث بعد زمن طويل."
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "The second inscription describes work done almost a century after the first king’s reign.",
+          "ar": "يصف النقش الثاني عملًا جرى بعد نحو قرن من عهد الملك الأول."
+        },
+        "explanation": {
+          "en": "The two faces preserve separate accounts of construction and later restoration.",
+          "ar": "يحفظ الوجهان روايتين منفصلتين عن البناء والتجديد اللاحق."
+        }
+      }
+    ]
+  },
+  {
+    "id": "sekhmet",
+    "name": {
+      "en": "Seated Sekhmet",
+      "ar": "سخمت الجالسة"
+    },
+    "period": {
+      "en": "New Kingdom · Dynasty 18",
+      "ar": "الدولة الحديثة · الأسرة ١٨"
+    },
+    "topics": [
+      "mythology",
+      "symbols"
+    ],
+    "location": {
+      "en": "Grand Stairs",
+      "ar": "الدرج العظيم"
+    },
+    "directions": {
+      "en": "Among the seated figures on the Grand Stairs, look for the goddess with a lioness’s head. Look for GEM 45251.",
+      "ar": "بين التماثيل الجالسة على الدرج العظيم، ابحث عن المعبودة ذات رأس اللبؤة. رقم الأثر ٤٥٢٥١."
+    },
+    "story": {
+      "en": "The lioness-headed goddess in this granite statue is Sekhmet. Her name means ‘the powerful one’. Egyptians associated her with fire and destruction, yet they also trusted her to protect the king.",
+      "ar": "المعبودة ذات رأس اللبؤة في هذا التمثال الجرانيتي هي سخمت، ومعنى اسمها «القوية». ربط المصريون بينها وبين النار والدمار، وآمنوا أيضًا بقدرتها على حماية الملك."
+    },
+    "detail": {
+      "en": "Amenhotep III placed statues of Sekhmet in his temple on the west bank at Thebes. Around 300 years later, some crossed the Nile to the temple of Mut at Karnak on the east bank.",
+      "ar": "أقام أمنحتب الثالث تماثيل لسخمت في معبده على الضفة الغربية للنيل بطيبة. وبعد نحو ٣٠٠ سنة انتقل بعضها عبر النيل إلى معبد موت في الكرنك على الضفة الشرقية."
+    },
+    "kids": {
+      "en": "Which animal do you see? Sekhmet has a lioness’s head. The Egyptians believed she could keep their king safe.",
+      "ar": "أي حيوان ترى؟ لسخمت رأس لبؤة. اعتقد المصريون أنها قادرة على حماية ملكهم."
+    },
+    "clue": {
+      "en": "A lioness protecting the king",
+      "ar": "لبؤة تحمي الملك"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Seated Sekhmet",
+        "url": "https://gem.eg/en/collection/artefacts/seated-statue-of-goddess-sekhmet"
+      },
+      {
+        "title": "المتحف المصري الكبير · سخمت الجالسة",
+        "url": "https://gem.eg/ar/collection/artefacts/seated-statue-of-goddess-sekhmet"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "level": "easy",
+        "question": {
+          "en": "Which animal’s head does Sekhmet have?",
+          "ar": "رأس أيّ حيوان تحمله سخمت؟"
+        },
+        "options": [
+          {
+            "en": "A cow",
+            "ar": "بقرة"
+          },
+          {
+            "en": "A lioness",
+            "ar": "لبؤة"
+          },
+          {
+            "en": "A jackal",
+            "ar": "ابن آوى"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of a large wild cat.",
+          "ar": "فكّر في حيوان كبير من فصيلة القطط."
+        },
+        "explanation": {
+          "en": "The lioness’s head helps identify this seated goddess as Sekhmet.",
+          "ar": "يدلّ رأس اللبؤة هنا على أن المعبودة الجالسة هي سخمت."
+        }
+      },
+      {
+        "type": "choice",
+        "level": "medium",
+        "question": {
+          "en": "What did Egyptians ask of this goddess associated with fire?",
+          "ar": "ماذا طلب المصريون من هذه المعبودة المرتبطة بالنار؟"
+        },
+        "options": [
+          {
+            "en": "Protection for the king",
+            "ar": "حماية الملك"
+          },
+          {
+            "en": "A count of the harvest",
+            "ar": "إحصاء المحصول"
+          },
+          {
+            "en": "A record of river levels",
+            "ar": "تسجيل منسوب النهر"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Her name expresses power. Whom could that power keep safe?",
+          "ar": "يدلّ اسمها على القوّة. من الذي قد تحميه بهذه القوّة؟"
+        },
+        "explanation": {
+          "en": "Sekhmet’s power could be destructive, but Egyptians also saw her as a guardian of the ruler.",
+          "ar": "قد تكون قوة سخمت مدمّرة، ورأى المصريون فيها أيضًا حامية للحاكم."
+        }
+      },
+      {
+        "type": "puzzle",
+        "level": "hard",
+        "question": {
+          "en": "Which journey did some statues of Sekhmet make about three centuries later?",
+          "ar": "أيّ رحلة قطعتها بعض تماثيل سخمت بعد نحو ثلاثة قرون؟"
+        },
+        "options": [
+          {
+            "en": "From Karnak to the Giza plateau",
+            "ar": "من الكرنك إلى هضبة الجيزة"
+          },
+          {
+            "en": "From the east bank to Amenhotep III’s temple",
+            "ar": "من الضفة الشرقية إلى معبد أمنحتب الثالث"
+          },
+          {
+            "en": "From the west bank to Mut’s temple at Karnak",
+            "ar": "من الضفة الغربية إلى معبد موت بالكرنك"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "The journey began at the king’s temple in western Thebes.",
+          "ar": "بدأت الرحلة في معبد الملك بغرب طيبة."
+        },
+        "explanation": {
+          "en": "Some statues crossed to the east bank, where the temple of Mut stood at Karnak.",
+          "ar": "عبرت بعض التماثيل إلى الضفة الشرقية حيث يقع معبد موت في الكرنك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "beaker",
+    "name": {
+      "en": "Nile Scene Beaker",
+      "ar": "إناء بمنظر نيلي"
+    },
+    "period": {
+      "en": "Predynastic Egypt",
+      "ar": "عصر ما قبل الأسرات"
+    },
+    "topics": [
+      "life",
+      "archaeology"
+    ],
+    "location": {
+      "en": "Main Galleries",
+      "ar": "قاعات العرض الرئيسة"
+    },
+    "directions": {
+      "en": "In the Main Galleries, look for a small painted vessel from Naga el-Deir with animal and plant designs. Look for GEM 5500.",
+      "ar": "في قاعات العرض الرئيسة، ابحث عن إناء صغير من نجع الدير تزيّنه رسوم للحيوانات والنباتات. رقم الأثر ٥٥٠٠."
+    },
+    "story": {
+      "en": "A whole river scene fits on this pottery cup, just 18 centimetres tall. The painter worked fish, crocodiles and hippos into a pattern of plants and geometric shapes. Which animal would you spot first?",
+      "ar": "على إناء فخاري لا يزيد ارتفاعه على ١٨ سنتيمترًا يتّسع المشهد لنهر كامل. رسم الفنان أسماكًا وتماسيح وأفراس نهر بين نباتات وأشكال هندسية. أيّ حيوان تلمح أولًا؟"
+    },
+    "detail": {
+      "en": "The beaker comes from Naga el-Deir in Sohag. People used the site for burials over thousands of years, from before Egypt’s first dynasties into Byzantine times. This cup belongs to the early end of that long history.",
+      "ar": "جاء الإناء من نجع الدير في سوهاج. استخدم الناس الموقع للدفن على مدى آلاف السنين، منذ ما قبل الأسرات حتى العصر البيزنطي. وينتمي هذا الإناء إلى بداية ذلك التاريخ الطويل."
+    },
+    "kids": {
+      "en": "Imagine a tiny river wrapped around a cup. A fish, a crocodile and a hippo all fit on the pottery.",
+      "ar": "تخيّل نهرًا صغيرًا يلتف حول إناء. على سطحه الفخاري مكان لسمكة وتمساح وفرس نهر."
+    },
+    "clue": {
+      "en": "A river painted on pottery",
+      "ar": "نهر مرسوم على الفخار"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Nile Scene Beaker",
+        "url": "https://gem.eg/en/collection/artefacts/beaker-with-river-nile-scene"
+      },
+      {
+        "title": "المتحف المصري الكبير · إناء بمنظر نيلي",
+        "url": "https://gem.eg/ar/collection/artefacts/beaker-with-river-nile-scene"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "level": "easy",
+        "question": {
+          "en": "Which animal shares the painted river with fish and hippos?",
+          "ar": "أيّ حيوان يشارك الأسماك وأفراس النهر في المشهد المرسوم؟"
+        },
+        "options": [
+          {
+            "en": "A horse",
+            "ar": "حصان"
+          },
+          {
+            "en": "A lion",
+            "ar": "أسد"
+          },
+          {
+            "en": "A crocodile",
+            "ar": "تمساح"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "It swims with a long tail and has powerful jaws.",
+          "ar": "يسبح بذيل طويل وله فكّان قويّان."
+        },
+        "explanation": {
+          "en": "The artist included crocodiles among the animals of the Nile.",
+          "ar": "رسم الفنان التماسيح مع حيوانات النيل الأخرى."
+        }
+      },
+      {
+        "type": "choice",
+        "level": "medium",
+        "question": {
+          "en": "Which detail offers the strongest clue that this scene shows a river environment?",
+          "ar": "أيّ تفصيل يرجّح أكثر أن المشهد يمثّل بيئة نهرية؟"
+        },
+        "options": [
+          {
+            "en": "The height of the cup",
+            "ar": "ارتفاع الإناء"
+          },
+          {
+            "en": "Fish and hippos among plants",
+            "ar": "أسماك وأفراس نهر بين النباتات"
+          },
+          {
+            "en": "The geometric shapes alone",
+            "ar": "الأشكال الهندسية وحدها"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Ask which clue tells you about where the animals lived.",
+          "ar": "ابحث عن الدليل الذي يخبرك أين عاشت الحيوانات."
+        },
+        "explanation": {
+          "en": "Those creatures and plants evoke life along the Nile. A pattern of lines alone tells us less about the setting.",
+          "ar": "تستحضر هذه الكائنات والنباتات الحياة على ضفاف النيل. أما نمط الخطوط وحده فمعلوماته عن المكان أقل."
+        }
+      },
+      {
+        "type": "mystery",
+        "level": "hard",
+        "question": {
+          "en": "The site also has Byzantine burials. Can that fact alone date this beaker to Byzantine times?",
+          "ar": "يضمّ الموقع مدافن بيزنطية أيضًا. هل يكفي ذلك وحده لنسب الإناء إلى العصر البيزنطي؟"
+        },
+        "options": [
+          {
+            "en": "No. The site spans many eras and this cup is Predynastic.",
+            "ar": "لا، تعاقبت عصور كثيرة على الموقع والإناء من عصر ما قبل الأسرات."
+          },
+          {
+            "en": "Yes. All objects at one site share a date.",
+            "ar": "نعم، لكل القطع في الموقع الواحد تاريخ واحد."
+          },
+          {
+            "en": "Yes. The newest burial dates all the pottery.",
+            "ar": "نعم، يحدّد أحدث مدفن عمر الفخار كله."
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Compare the earliest and latest uses of Naga el-Deir.",
+          "ar": "قارن بين أقدم استخدام لنجع الدير وأحدثه."
+        },
+        "explanation": {
+          "en": "The cemetery was in use across many periods. The beaker predates the first dynasties.",
+          "ar": "استُخدمت الجبانة في عصور متعددة، ويسبق الإناء قيام الأسرات الأولى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chair",
+    "name": {
+      "en": "Hetepheres’ Chair",
+      "ar": "محفّة حتب حرس"
+    },
+    "period": {
+      "en": "Old Kingdom · Dynasty 4",
+      "ar": "الدولة القديمة · الأسرة ٤"
+    },
+    "topics": [
+      "life",
+      "pharaohs",
+      "archaeology"
+    ],
+    "location": {
+      "en": "Main Galleries",
+      "ar": "قاعات العرض الرئيسة"
+    },
+    "directions": {
+      "en": "In the Main Galleries, look for the low carrying chair with two long poles among the belongings of Queen Hetepheres I. Look for GEM 6362.",
+      "ar": "في قاعات العرض الرئيسة، ابحث بين مقتنيات الملكة حتب حرس الأولى عن المحفّة المنخفضة ذات العمودين الطويلين. رقم الأثر ٦٣٦٢."
+    },
+    "story": {
+      "en": "Look beyond the seat of this wooden chair. The long poles let attendants carry Queen Hetepheres I on their shoulders. Gold and silver covered the poles, and an inscription on the back recorded her name and titles.",
+      "ar": "انظر إلى ما يمتدّ خارج المقعد الخشبي. بفضل العمودين الطويلين استطاع الخدم حمل الملكة حتب حرس الأولى على أكتافهم. غطّت العمودين رقائق من الذهب والفضة، وسُجّل اسم الملكة وألقابها على ظهر المحفّة."
+    },
+    "detail": {
+      "en": "Hetepheres I was Khufu’s mother. Her burial furniture came to light in 1925 in a tomb beside the Great Pyramid at Giza. The wooden chair you see today has been restored.",
+      "ar": "كانت حتب حرس الأولى أمّ الملك خوفو. عُثر على أثاثها الجنائزي عام ١٩٢٥ داخل مقبرة بجوار الهرم الأكبر بالجيزة. وقد خضع خشب المحفّة التي تراها اليوم للترميم."
+    },
+    "kids": {
+      "en": "Can a chair travel without wheels? Two long poles helped people lift this one onto their shoulders and carry the queen.",
+      "ar": "هل ينتقل مقعد من دون عجلات؟ ساعد عمودان طويلان الناس على رفع هذا المقعد فوق أكتافهم وحمل الملكة."
+    },
+    "clue": {
+      "en": "A seat carried on shoulders",
+      "ar": "مقعد يُحمل على الأكتاف"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Hetepheres’ Chair",
+        "url": "https://gem.eg/en/collection/artefacts/carrying-chair-of-queen-hetepheres-i"
+      },
+      {
+        "title": "المتحف المصري الكبير · محفّة حتب حرس",
+        "url": "https://gem.eg/ar/collection/artefacts/carrying-chair-of-queen-hetepheres-i"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "level": "easy",
+        "question": {
+          "en": "Which part helped attendants lift the chair?",
+          "ar": "أيّ جزء ساعد الخدم على رفع المحفّة؟"
+        },
+        "options": [
+          {
+            "en": "The long poles",
+            "ar": "العمودان الطويلان"
+          },
+          {
+            "en": "The inscription",
+            "ar": "النقش"
+          },
+          {
+            "en": "The seat back",
+            "ar": "ظهر المقعد"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Look for a pair of pieces extending beyond the seat.",
+          "ar": "ابحث عن قطعتين تمتدّان خارج المقعد."
+        },
+        "explanation": {
+          "en": "The poles rested on the shoulders of the people carrying the queen.",
+          "ar": "استقرّ العمودان على أكتاف من يحملون الملكة."
+        }
+      },
+      {
+        "type": "mystery",
+        "level": "medium",
+        "question": {
+          "en": "Which feature identifies the owner most directly?",
+          "ar": "أيّ تفصيل يدلّ مباشرة على هوية صاحبة المحفّة؟"
+        },
+        "options": [
+          {
+            "en": "Two precious metals on the poles",
+            "ar": "معدنان ثمينان على العمودين"
+          },
+          {
+            "en": "A tomb near a pyramid",
+            "ar": "مقبرة بجوار هرم"
+          },
+          {
+            "en": "An inscription on the back",
+            "ar": "نقش على الظهر"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Precious metals suggest wealth. Which clue gives a name?",
+          "ar": "تشير المعادن الثمينة إلى الثراء. فأيّ دليل يكشف الاسم؟"
+        },
+        "explanation": {
+          "en": "The inscription gives the name and titles of Hetepheres I.",
+          "ar": "يذكر النقش اسم حتب حرس الأولى وألقابها."
+        }
+      },
+      {
+        "type": "match",
+        "level": "hard",
+        "question": {
+          "en": "Which family relationship connects the chair to Khufu?",
+          "ar": "ما صلة القرابة التي تربط صاحبة المحفّة بخوفو؟"
+        },
+        "options": [
+          {
+            "en": "Hetepheres I was his daughter.",
+            "ar": "كانت حتب حرس الأولى ابنته."
+          },
+          {
+            "en": "Hetepheres I was his mother.",
+            "ar": "كانت حتب حرس الأولى أمّه."
+          },
+          {
+            "en": "Hetepheres I was his sister.",
+            "ar": "كانت حتب حرس الأولى أخته."
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "The queen belonged to the generation before Khufu.",
+          "ar": "كانت الملكة من الجيل السابق لخوفو."
+        },
+        "explanation": {
+          "en": "The chair belonged to Khufu’s mother, whose furniture was found near the Great Pyramid.",
+          "ar": "كانت المحفّة لأمّ خوفو التي عُثر على أثاثها قرب الهرم الأكبر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mitri",
+    "name": {
+      "en": "Mitri the Scribe",
+      "ar": "الكاتب متري"
+    },
+    "period": {
+      "en": "Old Kingdom · Dynasty 5",
+      "ar": "الدولة القديمة · الأسرة ٥"
+    },
+    "topics": [
+      "life",
+      "symbols"
+    ],
+    "location": {
+      "en": "Main Galleries",
+      "ar": "قاعات العرض الرئيسة"
+    },
+    "directions": {
+      "en": "In the Main Galleries, look for the painted wooden scribe seated cross-legged with a papyrus roll. Look for GEM 1128.",
+      "ar": "في قاعات العرض الرئيسة، ابحث عن تمثال خشبي ملوّن لكاتب يجلس متربّعًا وفي حجره لفة بردي. رقم الأثر ١١٢٨."
+    },
+    "story": {
+      "en": "Mitri sits cross-legged with a partly unrolled papyrus on his lap. His body is carved from painted wood, but the artist set pieces of stone into his eyes. Look at how they catch the light.",
+      "ar": "يجلس متري متربّعًا وفي حجره لفة بردي مفتوحة جزئيًا. نحت الفنان جسم التمثال من الخشب ولوّنه، ثم طعّم العينين بالأحجار. لاحظ كيف تلتقطان الضوء."
+    },
+    "detail": {
+      "en": "The papyrus suggests Mitri’s profession. For a fuller account, turn to the writing on the statue’s base. It names him as an overseer of scribes and records another responsibility, serving as a priest of Maat.",
+      "ar": "تلمّح البردية إلى مهنة متري. ولمعرفة المزيد تأمّل الكتابة على قاعدة التمثال. فهي تذكر أنه أشرف على الكتبة، وتسجّل له دورًا آخر إذ كان كاهنًا للمعبودة ماعت."
+    },
+    "kids": {
+      "en": "Mitri is ready to write. Can you spot the papyrus roll lying across his lap?",
+      "ar": "متري مستعد للكتابة. هل ترى لفة البردي الممدودة في حجره؟"
+    },
+    "clue": {
+      "en": "Papyrus across crossed legs",
+      "ar": "بردية في حِجر كاتب متربّع"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Mitri the Scribe",
+        "url": "https://gem.eg/en/collection/artefacts/statue-of-the-scribe-mitri"
+      },
+      {
+        "title": "المتحف المصري الكبير · الكاتب متري",
+        "url": "https://gem.eg/ar/collection/artefacts/statue-of-the-scribe-mitri"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "level": "easy",
+        "question": {
+          "en": "What is the scribe holding on his lap?",
+          "ar": "ماذا يضع الكاتب في حجره؟"
+        },
+        "options": [
+          {
+            "en": "A necklace",
+            "ar": "قلادة"
+          },
+          {
+            "en": "A papyrus roll",
+            "ar": "لفة بردي"
+          },
+          {
+            "en": "A basket",
+            "ar": "سلة"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "It can be unrolled and written on.",
+          "ar": "يمكن بسطها والكتابة عليها."
+        },
+        "explanation": {
+          "en": "The open papyrus is a clue to Mitri’s work as a scribe.",
+          "ar": "تدلّ البردية المفتوحة على عمل متري كاتبًا."
+        }
+      },
+      {
+        "type": "match",
+        "level": "medium",
+        "question": {
+          "en": "Which materials did the artist combine in this statue?",
+          "ar": "ما المادتان اللتان جمعهما الفنان في هذا التمثال؟"
+        },
+        "options": [
+          {
+            "en": "A painted wooden body and stone inlays in the eyes",
+            "ar": "جسم من الخشب الملوّن وعينان مطعّمتان بالأحجار"
+          },
+          {
+            "en": "A granite body and wooden eyes",
+            "ar": "جسم من الجرانيت وعينان خشبيتان"
+          },
+          {
+            "en": "A bronze body and glass eyes",
+            "ar": "جسم من البرونز وعينان زجاجيتان"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "The eyes reflect light differently from the painted surface.",
+          "ar": "تعكس العينان الضوء بطريقة تختلف عن السطح الملوّن."
+        },
+        "explanation": {
+          "en": "The artist fitted stones into the eyes of a painted wooden figure.",
+          "ar": "طعّم الفنان عيني التمثال الخشبي الملوّن بالأحجار."
+        }
+      },
+      {
+        "type": "mystery",
+        "level": "hard",
+        "question": {
+          "en": "Without the writing on the base, which claim would be hardest to support from the pose alone?",
+          "ar": "إذا غابت الكتابة على القاعدة، فأيّ معلومة يصعب إثباتها من وضعية الجلوس وحدها؟"
+        },
+        "options": [
+          {
+            "en": "Mitri is sitting cross-legged.",
+            "ar": "يجلس متري متربّعًا."
+          },
+          {
+            "en": "A roll lies partly open in his lap.",
+            "ar": "في حجره لفة مفتوحة جزئيًا."
+          },
+          {
+            "en": "Mitri supervised other scribes.",
+            "ar": "أشرف متري على كتبة آخرين."
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Which detail describes his rank rather than his appearance?",
+          "ar": "أيّ معلومة تتعلق بمنصبه؟"
+        },
+        "explanation": {
+          "en": "The roll indicates a scribe. The inscription adds his rank as overseer of scribes.",
+          "ar": "تدلّ اللفّة على أنه كاتب، ويكشف النقش عن منصبه مشرفًا على الكتبة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lapis",
+    "name": {
+      "en": "Tod Lapis Necklace",
+      "ar": "قلادة لازورد الطود"
+    },
+    "period": {
+      "en": "Middle Kingdom · Dynasty 12",
+      "ar": "الدولة الوسطى · الأسرة ١٢"
+    },
+    "topics": [
+      "life",
+      "archaeology"
+    ],
+    "location": {
+      "en": "Main Galleries",
+      "ar": "قاعات العرض الرئيسة"
+    },
+    "directions": {
+      "en": "In the Main Galleries, find the Tod Treasure and look for a blue necklace with a single strand. Look for GEM 65830.",
+      "ar": "في قاعات العرض الرئيسة، ابحث ضمن كنز الطود عن قلادة زرقاء من خيط واحد. رقم الأثر ٦٥٨٣٠."
+    },
+    "story": {
+      "en": "Follow the blue beads along a single strand. Some are round, others resemble tiny barrels. Both shapes are made of lapis lazuli, a stone prized in ancient Egypt for its rich blue colour.",
+      "ar": "تتبّع الخرز الأزرق على خيط واحد. بعض حبّاته كروية وبعضها يشبه البراميل الصغيرة. صُنعت الحبّات كلّها من اللازورد، وهو حجر أحبه المصريون القدماء للونه الأزرق العميق."
+    },
+    "detail": {
+      "en": "This necklace measures 67 centimetres. It was among objects placed together for a ritual at Tod in Upper Egypt. The group, known as the Tod Treasure, was discovered in 1936.",
+      "ar": "يبلغ طول القلادة ٦٧ سنتيمترًا. وكانت بين قطع جُمعت لأغراض طقسية في الطود بصعيد مصر. وعُثر على هذه المجموعة المعروفة بكنز الطود عام ١٩٣٦."
+    },
+    "kids": {
+      "en": "Look along the blue string of beads. Can you find a round one and another shaped like a little barrel?",
+      "ar": "تأمّل صف الخرز الأزرق. هل تجد حبّة كروية وأخرى تشبه برميلًا صغيرًا؟"
+    },
+    "clue": {
+      "en": "Two bead shapes on one strand",
+      "ar": "شكلان من الخرز على خيط واحد"
+    },
+    "symbol": null,
+    "sources": [
+      {
+        "title": "GEM · Tod Lapis Necklace",
+        "url": "https://gem.eg/en/collection/artefacts/necklace-treasure-of-tod"
+      },
+      {
+        "title": "المتحف المصري الكبير · قلادة لازورد الطود",
+        "url": "https://gem.eg/ar/collection/artefacts/necklace-treasure-of-tod"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "level": "easy",
+        "question": {
+          "en": "Which two shapes can you find among the blue beads?",
+          "ar": "أيّ شكلين تجدهما بين حبّات الخرز الأزرق؟"
+        },
+        "options": [
+          {
+            "en": "Stars and crescents",
+            "ar": "نجوم وأهلّة"
+          },
+          {
+            "en": "Squares and triangles",
+            "ar": "مربّعات ومثلثات"
+          },
+          {
+            "en": "Balls and small barrels",
+            "ar": "كرات وبراميل صغيرة"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "One shape is round all over. The other bulges gently in the middle.",
+          "ar": "أحد الشكلين مستدير من كل جهة، والآخر ينتفخ قليلًا عند المنتصف."
+        },
+        "explanation": {
+          "en": "The jeweller strung round and barrel-shaped beads together.",
+          "ar": "جمع الصائغ بين حبّات كروية وأخرى تشبه البراميل."
+        }
+      },
+      {
+        "type": "boolean",
+        "level": "medium",
+        "question": {
+          "en": "The two shapes of beads are made from two different gemstones.",
+          "ar": "صُنع الشكلان من نوعين مختلفين من الأحجار."
+        },
+        "options": [
+          {
+            "en": "True",
+            "ar": "صح"
+          },
+          {
+            "en": "False",
+            "ar": "خطأ"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Look for the name of the stone the two shapes share.",
+          "ar": "ابحث عن اسم الحجر المشترك بين الشكلين."
+        },
+        "explanation": {
+          "en": "The shapes differ, but all these beads are lapis lazuli.",
+          "ar": "تختلف الأشكال، لكن الحبّات كلّها من اللازورد."
+        }
+      },
+      {
+        "type": "choice",
+        "level": "hard",
+        "question": {
+          "en": "Which evidence connects this necklace to a ritual?",
+          "ar": "ما الدليل الذي يربط هذه القلادة بطقس ديني؟"
+        },
+        "options": [
+          {
+            "en": "It was part of a group deposited for that purpose at Tod.",
+            "ar": "كانت ضمن مجموعة أُودعت لهذا الغرض في الطود."
+          },
+          {
+            "en": "Its length is exactly 67 centimetres.",
+            "ar": "يبلغ طولها ٦٧ سنتيمترًا بالضبط."
+          },
+          {
+            "en": "Its beads are blue.",
+            "ar": "حبّاتها زرقاء."
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Consider what the archaeologists found together in 1936.",
+          "ar": "فكّر في مجموعة القطع التي عُثر عليها معًا سنة ١٩٣٦."
+        },
+        "explanation": {
+          "en": "The discovery context links the necklace to a ritual deposit. Its colour and length alone would not tell us that.",
+          "ar": "يربط سياق الاكتشاف القلادة بمجموعة طقسية، وهو ما لا يكشفه اللون والطول وحدهما."
+        }
+      }
+    ]
+  },
+  {
+    "id": "wedjat",
+    "topics": [
+      "symbols",
+      "mythology"
+    ],
+    "name": {
+      "en": "Eye of Horus",
+      "ar": "عين حورس"
+    },
+    "period": {
+      "en": "Ptolemaic amulet",
+      "ar": "تميمة من العصر البطلمي"
+    },
+    "location": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "directions": {
+      "en": "Scan the Eye of Horus demo card or open this virtual lesson. Trace the curled line below the eye on screen.",
+      "ar": "امسح رمز بطاقة «عين حورس» أو افتح الدرس الافتراضي. تتبّع الخط المنحني أسفل العين على الشاشة."
+    },
+    "story": {
+      "en": "Look below the eye. A straight mark and a curling stroke recall the face of a falcon. In an Egyptian myth, Thoth healed the injured eye of Horus. The restored eye is called the wedjat.",
+      "ar": "انظر أسفل العين. يذكّرنا الخط المستقيم والخط الملتف بعلامات على وجه الصقر. في إحدى الأساطير المصرية، شفى تحوت عين حورس بعد إصابتها. وتُعرف العين بعد شفائها باسم «وجات»."
+    },
+    "detail": {
+      "en": "A gold amulet in the Metropolitan Museum shows how artists combined a human eye with falcon markings. People wore this sign in the hope of protection and recovery. They also placed it in burials.",
+      "ar": "تُظهر تميمة ذهبية بمتحف المتروبوليتان كيف جمع الفنانون بين عين بشرية وعلامات وجه الصقر. ارتدى الناس هذه التميمة طلبًا للحماية والشفاء، ووضعوها أيضًا في المدافن."
+    },
+    "kids": {
+      "en": "Can you spot the little curl? It comes from the markings on a falcon’s face. In a story, Thoth healed the eye of Horus.",
+      "ar": "هل ترى الخط الملتف الصغير؟ يشبه علامة على وجه الصقر. تحكي الأسطورة أن تحوت شفى عين حورس."
+    },
+    "clue": {
+      "en": "A falcon’s curl below the eye",
+      "ar": "خطّ الصقر الملتف تحت العين"
+    },
+    "symbol": "𓂀",
+    "sources": [
+      {
+        "title": "The Met · Wedjat Eye Amulet",
+        "url": "https://www.metmuseum.org/art/collection/search/547767"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "Which bird inspired the markings below the eye?",
+          "ar": "أي طائر استُلهمت منه الخطوط أسفل العين؟"
+        },
+        "options": [
+          {
+            "en": "An ibis",
+            "ar": "أبو منجل"
+          },
+          {
+            "en": "A falcon",
+            "ar": "الصقر"
+          },
+          {
+            "en": "A goose",
+            "ar": "الإوزة"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of the bird associated with Horus.",
+          "ar": "فكّر في الطائر الذي ارتبط بحورس."
+        },
+        "explanation": {
+          "en": "The two lines beneath the eye recall a falcon’s face.",
+          "ar": "يشبه الخطّان أسفل العين علامتين على وجه الصقر."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "In the story, whose eye did Thoth heal?",
+          "ar": "في الأسطورة، عين مَن شفى تحوت؟"
+        },
+        "options": [
+          {
+            "en": "Horus",
+            "ar": "حورس"
+          },
+          {
+            "en": "Osiris",
+            "ar": "أوزير"
+          },
+          {
+            "en": "Anubis",
+            "ar": "أنوبيس"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Read the title of the card again.",
+          "ar": "ارجع إلى اسم البطاقة."
+        },
+        "explanation": {
+          "en": "The wedjat represents the eye of Horus after it healed.",
+          "ar": "تمثّل «وجات» عين حورس بعد شفائها."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "Why might someone recovering from illness have chosen a wedjat amulet?",
+          "ar": "لماذا قد يختار شخص يتعافى من المرض تميمة «وجات»؟"
+        },
+        "options": [
+          {
+            "en": "To record a royal name",
+            "ar": "لتسجيل اسم ملك"
+          },
+          {
+            "en": "To mark a season",
+            "ar": "لتحديد فصل من السنة"
+          },
+          {
+            "en": "To recall the healing of Horus",
+            "ar": "للتذكير بشفاء حورس"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Consider what happened to the eye after its injury.",
+          "ar": "تذكّر ما حدث للعين بعد إصابتها."
+        },
+        "explanation": {
+          "en": "People connected the restored eye with their own hopes of recovery.",
+          "ar": "ربط الناس بين شفاء العين وأملهم في التعافي."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "djed",
+    "topics": [
+      "symbols",
+      "mythology"
+    ],
+    "name": {
+      "en": "Djed Pillar",
+      "ar": "عمود دجد"
+    },
+    "period": {
+      "en": "Late to Ptolemaic amulet",
+      "ar": "تميمة من العصر المتأخر إلى البطلمي"
+    },
+    "location": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "directions": {
+      "en": "Open the Djed Pillar virtual card. Count the horizontal bars near the top of the sign.",
+      "ar": "افتح بطاقة «عمود دجد» الافتراضية وعدّ العوارض الأفقية قرب قمة العلامة."
+    },
+    "story": {
+      "en": "Four short bars cross the top of a tall pillar. This is the djed, a sign of stability and endurance. Egyptians later associated it with the backbone of Osiris.",
+      "ar": "تقطع أربع عوارض قصيرة قمة عمود طويل. هذا هو «دجد»، رمز الثبات والدوام. وربطه المصريون لاحقًا بالعمود الفقري لأوزير."
+    },
+    "detail": {
+      "en": "A faience djed in the Metropolitan Museum wears a white crown above the four bars. It may have been a burial amulet expressing the hope of enduring life through Osiris.",
+      "ar": "تعلو العوارض الأربع في تميمة «دجد» من الفيانس بمتحف المتروبوليتان صورة التاج الأبيض. وربما وُضعت التميمة مع المتوفى تعبيرًا عن أمل في دوام الحياة من خلال أوزير."
+    },
+    "kids": {
+      "en": "Count the bars at the top. There are four. Imagine how firmly this pillar stands. It means stability.",
+      "ar": "عُدّ العوارض في الأعلى. عددها أربع. تخيّل كيف يقف العمود راسخًا، فهو يرمز إلى الثبات."
+    },
+    "clue": {
+      "en": "Four bars for stability",
+      "ar": "أربع عوارض للثبات"
+    },
+    "symbol": "𓊽",
+    "sources": [
+      {
+        "title": "The Met · Djed Pillar Amulet",
+        "url": "https://www.metmuseum.org/art/collection/search/329788"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "How many horizontal bars cross the top of a djed?",
+          "ar": "كم عارضة أفقية عند قمة «دجد»؟"
+        },
+        "options": [
+          {
+            "en": "Two",
+            "ar": "اثنتان"
+          },
+          {
+            "en": "Three",
+            "ar": "ثلاث"
+          },
+          {
+            "en": "Four",
+            "ar": "أربع"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Count each short crosspiece once, starting at the top.",
+          "ar": "ابدأ من القمة وعدّ كل عارضة مرة واحدة."
+        },
+        "explanation": {
+          "en": "Four bars at the top help identify the djed.",
+          "ar": "تُميّز العوارض الأربع أعلى العمود علامة «دجد»."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "symbol",
+        "question": {
+          "en": "What wish does a djed express?",
+          "ar": "عن أي أمنية تعبّر علامة «دجد»؟"
+        },
+        "options": [
+          {
+            "en": "Lasting stability",
+            "ar": "ثبات يدوم"
+          },
+          {
+            "en": "A good harvest",
+            "ar": "محصول وفير"
+          },
+          {
+            "en": "A safe boat journey",
+            "ar": "رحلة آمنة بالمركب"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Imagine a pillar that never wobbles.",
+          "ar": "تخيّل عمودًا لا يتزعزع."
+        },
+        "explanation": {
+          "en": "The pillar stands for stability and endurance.",
+          "ar": "يرمز العمود إلى الثبات والدوام."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Which pair links the djed to a god and part of his body?",
+          "ar": "أي اختيار يربط «دجد» بمعبود وجزء من جسده؟"
+        },
+        "options": [
+          {
+            "en": "Horus and his eye",
+            "ar": "حورس وعينه"
+          },
+          {
+            "en": "Osiris and his backbone",
+            "ar": "أوزير وعموده الفقري"
+          },
+          {
+            "en": "Thoth and his hand",
+            "ar": "تحوت ويده"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "What supports the body as a pillar supports a building?",
+          "ar": "ما الذي يسند الجسم مثلما يسند العمود مبنى؟"
+        },
+        "explanation": {
+          "en": "Later tradition identified the djed with the backbone of Osiris.",
+          "ar": "ربط المصريون في فترات لاحقة بين «دجد» والعمود الفقري لأوزير."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "tyet",
+    "topics": [
+      "symbols",
+      "mythology"
+    ],
+    "name": {
+      "en": "Knot of Isis",
+      "ar": "عقدة إيزيس"
+    },
+    "period": {
+      "en": "New Kingdom amulet",
+      "ar": "تميمة من الدولة الحديثة"
+    },
+    "location": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "directions": {
+      "en": "Open the virtual Knot of Isis card and look at both sides of the loop. Follow the two ends as they turn down.",
+      "ar": "افتح بطاقة «عقدة إيزيس» الافتراضية. تأمّل جانبي الحلقة وتتبّع الطرفين المنسدلين."
+    },
+    "story": {
+      "en": "A loop rises above two drooping ends. The tyet resembles a knotted cloth. By the New Kingdom, Egyptians associated it with Isis and believed it offered her protection in the afterlife.",
+      "ar": "ترتفع حلقة فوق طرفين منسدلين. تشبه علامة «تيت» قطعة قماش معقودة. وفي الدولة الحديثة ارتبطت بإيزيس، واعتقد المصريون أنها تمنح المتوفى حمايتها في العالم الآخر."
+    },
+    "detail": {
+      "en": "Spell 156 of the Book of the Dead calls for a red jasper knot at the neck. A later example in the Metropolitan Museum keeps the red colour but uses glass instead of stone.",
+      "ar": "توصي التعويذة ١٥٦ من كتاب الموتى بوضع عقدة من اليشب الأحمر عند العنق. وفي مثال أحدث بمتحف المتروبوليتان احتفظ الصانع باللون الأحمر واستخدم الزجاج بدلًا من الحجر."
+    },
+    "kids": {
+      "en": "Find a loop with two ends that hang down like ribbons. Egyptians called this the knot of Isis and believed she would protect them.",
+      "ar": "ابحث عن حلقة يتدلّى منها طرفان كشريطين. ربط المصريون هذه العقدة بإيزيس واعتقدوا أنها تحميهم."
+    },
+    "clue": {
+      "en": "Two hanging ends of a knot",
+      "ar": "طرفان يتدلّيان من عقدة"
+    },
+    "symbol": "𓎬",
+    "sources": [
+      {
+        "title": "The Met · Tit amulet",
+        "url": "https://www.metmuseum.org/art/collection/search/548207"
+      },
+      {
+        "title": "The Met · Tit (Isis knot) amulet",
+        "url": "https://www.metmuseum.org/art/collection/search/570311"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "question": {
+          "en": "Who was associated with this knotted cloth?",
+          "ar": "بمن ارتبطت قطعة القماش المعقودة؟"
+        },
+        "options": [
+          {
+            "en": "Isis",
+            "ar": "إيزيس"
+          },
+          {
+            "en": "Nut",
+            "ar": "نوت"
+          },
+          {
+            "en": "Maat",
+            "ar": "ماعت"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "The goddess’s name is part of the card title.",
+          "ar": "اسم المعبودة جزء من اسم البطاقة."
+        },
+        "explanation": {
+          "en": "The tyet became a sign of the protection of Isis.",
+          "ar": "أصبحت عقدة «تيت» رمزًا لحماية إيزيس."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "Where did the Book of the Dead say to place the amulet?",
+          "ar": "أين أوصى كتاب الموتى بوضع التميمة؟"
+        },
+        "options": [
+          {
+            "en": "At the feet",
+            "ar": "عند القدمين"
+          },
+          {
+            "en": "At the neck",
+            "ar": "عند العنق"
+          },
+          {
+            "en": "At the wrist",
+            "ar": "عند المعصم"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of where a necklace rests.",
+          "ar": "فكّر في الموضع الذي تستقر عنده القلادة."
+        },
+        "explanation": {
+          "en": "Spell 156 specifies the neck.",
+          "ar": "تحدّد التعويذة ١٥٦ موضع التميمة عند العنق."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "A glass knot is compared with the red jasper knot in the spell. Which feature did the maker preserve?",
+          "ar": "قارن العقدة الزجاجية بعقدة اليشب الأحمر في التعويذة. ما الصفة التي احتفظ بها الصانع؟"
+        },
+        "options": [
+          {
+            "en": "The stone itself",
+            "ar": "نوع الحجر"
+          },
+          {
+            "en": "The exact date",
+            "ar": "تاريخ الصنع"
+          },
+          {
+            "en": "The red colour",
+            "ar": "اللون الأحمر"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Jasper and glass are different materials.",
+          "ar": "اليشب والزجاج مادتان مختلفتان."
+        },
+        "explanation": {
+          "en": "The later glass example reproduces the red of the prescribed stone.",
+          "ar": "يحاكي المثال الزجاجي الأحدث لون الحجر الأحمر المذكور في التعويذة."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "shen",
+    "topics": [
+      "symbols",
+      "mythology"
+    ],
+    "name": {
+      "en": "Shen Ring",
+      "ar": "حلقة شن"
+    },
+    "period": {
+      "en": "Third Intermediate Period · Dynasty 21",
+      "ar": "عصر الانتقال الثالث · الأسرة ٢١"
+    },
+    "location": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "directions": {
+      "en": "Use the Shen Ring demo card. Trace its round loop on screen and find the short line beneath it.",
+      "ar": "استخدم بطاقة «حلقة شن» التجريبية. تتبّع الدائرة على الشاشة وحدّد الخط القصير أسفلها."
+    },
+    "story": {
+      "en": "Can you find the end of a circle? The shen ring evokes eternity. On a metal chest ornament from Deir el-Bahri, a falcon holds these rings in its claws. They recall the sun’s endless journey.",
+      "ar": "هل تجد نهاية للدائرة؟ توحي حلقة «شن» بالأبدية. في صدرية معدنية من الدير البحري، يمسك صقر بهذه الحلقات في مخالبه، فتذكّرنا برحلة الشمس التي لا تنتهي."
+    },
+    "detail": {
+      "en": "The ornament lay above a heart scarab. The falcon may represent Horus, though several Egyptian gods could take the shape of a falcon. The rings tell us about the sun more clearly than the bird tells us its name.",
+      "ar": "كانت الصدرية فوق جعران القلب. قد يمثّل الصقر حورس، لكن أكثر من معبود مصري اتخذ هيئة الصقر. دلالة الحلقتين على الشمس أوضح من دلالة الطائر على اسم المعبود."
+    },
+    "kids": {
+      "en": "Follow the circle with your finger. You can go round and round forever. The shen ring makes us think of eternity.",
+      "ar": "تتبّع الدائرة بإصبعك. يمكنك الدوران مرارًا بلا نهاية. لهذا تذكّرنا حلقة «شن» بالأبدية."
+    },
+    "clue": {
+      "en": "A circle for the sun’s endless journey",
+      "ar": "دائرة لرحلة الشمس الأبدية"
+    },
+    "symbol": "𓍶",
+    "sources": [
+      {
+        "title": "The Met · Falcon Pectoral",
+        "url": "https://www.metmuseum.org/art/collection/search/548249"
+      },
+      {
+        "title": "GEM · Sarcophagus of Djehutymose",
+        "url": "https://gem.eg/en/collection/artefacts/sarcophagus-of-djehutymose"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "symbol",
+        "question": {
+          "en": "What does the shen ring suggest?",
+          "ar": "بماذا توحي حلقة «شن»؟"
+        },
+        "options": [
+          {
+            "en": "Sleep",
+            "ar": "النوم"
+          },
+          {
+            "en": "Eternity",
+            "ar": "الأبدية"
+          },
+          {
+            "en": "Rain",
+            "ar": "المطر"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Keep following the circle. Where would you have to stop?",
+          "ar": "تتبّع الدائرة. أين ستضطر إلى التوقّف؟"
+        },
+        "explanation": {
+          "en": "The unbroken loop suggests something without end.",
+          "ar": "توحي الحلقة المتصلة بشيء لا نهاية له."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "observe",
+        "question": {
+          "en": "What does the falcon on the chest ornament grasp?",
+          "ar": "ماذا يمسك الصقر على الصدرية؟"
+        },
+        "options": [
+          {
+            "en": "Lotus flowers",
+            "ar": "زهور لوتس"
+          },
+          {
+            "en": "Papyrus stems",
+            "ar": "سيقان بردي"
+          },
+          {
+            "en": "Shen rings",
+            "ar": "حلقات شن"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Look for the round shape in the title of the lesson.",
+          "ar": "ابحث عن الشكل المستدير الوارد في اسم الدرس."
+        },
+        "explanation": {
+          "en": "The rings held in its claws recall the cycle of the sun.",
+          "ar": "تذكّرنا الحلقات في مخالبه بدورة الشمس."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "Why would a museum label say the falcon “may represent Horus”?",
+          "ar": "لماذا قد يذكر وصف القطعة أن الصقر «ربما يمثّل حورس»؟"
+        },
+        "options": [
+          {
+            "en": "Several gods could appear as falcons",
+            "ar": "ظهر أكثر من معبود في هيئة صقر"
+          },
+          {
+            "en": "The falcon has no wings",
+            "ar": "الصقر بلا جناحين"
+          },
+          {
+            "en": "The rings identify a human king",
+            "ar": "الحلقات تحدّد اسم ملك بشري"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Consider whether only one deity used this animal form.",
+          "ar": "فكّر فيما إذا كانت هذه الهيئة مقصورة على معبود واحد."
+        },
+        "explanation": {
+          "en": "A falcon is consistent with Horus, but the shape alone cannot confirm his identity.",
+          "ar": "هيئة الصقر تناسب حورس، لكنها وحدها لا تكفي لتأكيد هويته."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "cartouche",
+    "topics": [
+      "symbols",
+      "pharaohs"
+    ],
+    "name": {
+      "en": "Royal Cartouche",
+      "ar": "الخرطوش الملكي"
+    },
+    "period": {
+      "en": "Third Intermediate Period · Dynasty 21",
+      "ar": "عصر الانتقال الثالث · الأسرة ٢١"
+    },
+    "location": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "directions": {
+      "en": "Open the virtual Royal Cartouche card. Follow its oval outline and imagine fitting a name inside.",
+      "ar": "افتح بطاقة «الخرطوش الملكي» الافتراضية. تتبّع الإطار البيضاوي وتخيّل كتابة اسم داخله."
+    },
+    "story": {
+      "en": "Stretch a round shen ring into an oval and you have room for a royal name. This frame is called a cartouche. On two plaques of Psusennes I, the ovals hold different names for the same king.",
+      "ar": "إذا استطالت حلقة «شن» لتصبح بيضاوية اتّسعت لاسم ملكي. يُسمّى هذا الإطار خرطوشًا. وعلى لوحتين لبسوسنس الأول، نقرأ داخل الخرطوشين اسمين مختلفين لملك واحد."
+    },
+    "detail": {
+      "en": "One plaque carries the king’s birth name. Its partner carries the throne name he received at his coronation. Archaeologists think both plaques may have been buried to mark the founding of a temple.",
+      "ar": "تحمل إحدى اللوحتين اسم الملك عند ميلاده، والأخرى اسم العرش الذي تلقّاه عند تتويجه. ويرجّح الأثريون أن اللوحتين دُفنتا عند تأسيس معبد."
+    },
+    "kids": {
+      "en": "Imagine drawing an oval around your name. Ancient Egyptian scribes used a special oval called a cartouche around a king’s name.",
+      "ar": "تخيّل أنك ترسم إطارًا بيضاويًا حول اسمك. كان الكتبة يضعون اسم الملك داخل إطار بيضاوي يُسمّى خرطوشًا."
+    },
+    "clue": {
+      "en": "An oval around a king’s name",
+      "ar": "إطار بيضاوي يحيط باسم ملك"
+    },
+    "symbol": "𓍷",
+    "sources": [
+      {
+        "title": "The Met · Psusennes I · Birth name plaque",
+        "url": "https://www.metmuseum.org/art/collection/search/555107"
+      },
+      {
+        "title": "The Met · Psusennes I · Throne name plaque",
+        "url": "https://www.metmuseum.org/art/collection/search/555106"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "question": {
+          "en": "What might you read inside a cartouche?",
+          "ar": "ماذا قد تقرأ داخل الخرطوش؟"
+        },
+        "options": [
+          {
+            "en": "A king’s name",
+            "ar": "اسم ملك"
+          },
+          {
+            "en": "A list of groceries",
+            "ar": "قائمة طعام"
+          },
+          {
+            "en": "A map of the Nile",
+            "ar": "خريطة للنيل"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Think of the person who wore the crown.",
+          "ar": "فكّر في الشخص الذي كان يلبس التاج."
+        },
+        "explanation": {
+          "en": "The oval helps a reader spot a royal name.",
+          "ar": "يساعد الإطار البيضاوي القارئ على تمييز الاسم الملكي."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "When did Psusennes I receive his throne name?",
+          "ar": "متى تلقّى بسوسنس الأول اسم العرش؟"
+        },
+        "options": [
+          {
+            "en": "At birth",
+            "ar": "عند الميلاد"
+          },
+          {
+            "en": "At his coronation",
+            "ar": "عند التتويج"
+          },
+          {
+            "en": "At the founding of a temple",
+            "ar": "عند تأسيس معبد"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Think of the moment he became king.",
+          "ar": "فكّر في اللحظة التي أصبح فيها ملكًا."
+        },
+        "explanation": {
+          "en": "The throne name marked his coronation. A second plaque records his birth name.",
+          "ar": "تلقّى اسم العرش عند تتويجه، وسُجّل اسم ميلاده على لوحة أخرى."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "Two plaques carry different royal names. How can both refer to Psusennes I?",
+          "ar": "تحمل لوحتان اسمين ملكيين مختلفين. كيف يشيران معًا إلى بسوسنس الأول؟"
+        },
+        "options": [
+          {
+            "en": "One plaque has no inscription",
+            "ar": "إحدى اللوحتين بلا نقش"
+          },
+          {
+            "en": "Both names refer to places",
+            "ar": "الاسمان لمكانين"
+          },
+          {
+            "en": "One is a birth name and one a throne name",
+            "ar": "أحدهما اسم الميلاد والآخر اسم العرش"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Which two events gave the king these names?",
+          "ar": "ما المناسبتان اللتان حصل فيهما الملك على هذين الاسمين؟"
+        },
+        "explanation": {
+          "en": "A king could use both names. The pair of plaques preserves one of each.",
+          "ar": "كان للملك الاسمان معًا، وتحفظ كل لوحة واحدًا منهما."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "lotus",
+    "topics": [
+      "symbols",
+      "life",
+      "mythology"
+    ],
+    "name": {
+      "en": "Lotus Blossom",
+      "ar": "زهرة اللوتس"
+    },
+    "period": {
+      "en": "Third Intermediate Period or later",
+      "ar": "عصر الانتقال الثالث أو بعده"
+    },
+    "location": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "directions": {
+      "en": "Open the virtual Lotus Blossom card. Imagine the petals opening above the curved stem at sunrise.",
+      "ar": "افتح بطاقة «زهرة اللوتس» الافتراضية. تخيّل البتلات وهي تتفتّح فوق الساق المنحنية عند الشروق."
+    },
+    "story": {
+      "en": "The Egyptian blue lotus is a water lily. Its flower closes at night and opens in the morning. Egyptians saw in that daily change an image of sunrise and rebirth.",
+      "ar": "اللوتس الأزرق المصري نوع من زنبق الماء. تُغلق الزهرة بتلاتها ليلًا وتفتحها في الصباح. رأى المصريون في هذا التغيّر اليومي صورة لشروق الشمس والبعث."
+    },
+    "detail": {
+      "en": "A turquoise cup fragment from Thebes shows lotus flowers alternating with papyrus. The lotus represented Upper Egypt and papyrus represented Lower Egypt. Artists sometimes intertwined the two plants to express the unity of the country.",
+      "ar": "على قطعة فيروزية اللون من كأس عُثر عليها في طيبة، تتعاقب أزهار اللوتس مع نبات البردي. رمز اللوتس إلى مصر العليا والبردي إلى مصر السفلى. وكان الفنانون أحيانًا يشبكون النباتين معًا للتعبير عن وحدة البلاد."
+    },
+    "kids": {
+      "en": "At night the blue lotus closes its petals. In the morning it opens again. Can you make a flower open with your hands?",
+      "ar": "تضمّ زهرة اللوتس الأزرق بتلاتها ليلًا وتتفتّح في الصباح. هل تستطيع تقليد زهرة تتفتّح بيديك؟"
+    },
+    "clue": {
+      "en": "Petals that open at dawn",
+      "ar": "بتلات تتفتّح عند الفجر"
+    },
+    "symbol": "𓆸",
+    "sources": [
+      {
+        "title": "The Met · Chalice fragment with water lilies and papyrus",
+        "url": "https://www.metmuseum.org/art/collection/search/553664"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "choice",
+        "question": {
+          "en": "When does the blue lotus open its petals?",
+          "ar": "متى يفتح اللوتس الأزرق بتلاته؟"
+        },
+        "options": [
+          {
+            "en": "At sunset",
+            "ar": "عند الغروب"
+          },
+          {
+            "en": "At midnight",
+            "ar": "منتصف الليل"
+          },
+          {
+            "en": "In the morning",
+            "ar": "في الصباح"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Think of the time when the sun returns.",
+          "ar": "تذكّر وقت ظهور الشمس من جديد."
+        },
+        "explanation": {
+          "en": "The flower opens in the morning after closing at night.",
+          "ar": "تتفتّح الزهرة في الصباح بعد أن تنغلق ليلًا."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "symbol",
+        "question": {
+          "en": "What made this flower a symbol of rebirth?",
+          "ar": "ما الذي جعل الزهرة رمزًا للبعث؟"
+        },
+        "options": [
+          {
+            "en": "Its daily reopening",
+            "ar": "تفتّحها من جديد كل يوم"
+          },
+          {
+            "en": "Its long stem",
+            "ar": "طول ساقها"
+          },
+          {
+            "en": "Its smooth leaves",
+            "ar": "نعومة أوراقها"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Compare what the flower does at night and at dawn.",
+          "ar": "قارن حال الزهرة ليلًا بحالها عند الفجر."
+        },
+        "explanation": {
+          "en": "Opening again each morning suggested the return of life.",
+          "ar": "أوحى تفتّحها كل صباح بعودة الحياة."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Which pairing explains why artists intertwined the two plants?",
+          "ar": "أي اختيار يفسّر لماذا شبك الفنانون النباتين معًا؟"
+        },
+        "options": [
+          {
+            "en": "Both plants stood for Lower Egypt",
+            "ar": "يرمز النباتان إلى مصر السفلى"
+          },
+          {
+            "en": "Lotus for Upper Egypt, papyrus for Lower Egypt",
+            "ar": "اللوتس لمصر العليا والبردي لمصر السفلى"
+          },
+          {
+            "en": "Lotus for Lower Egypt, papyrus for Upper Egypt",
+            "ar": "اللوتس لمصر السفلى والبردي لمصر العليا"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "The water lily stood for the south of Egypt.",
+          "ar": "كان زنبق الماء رمزًا لجنوب مصر."
+        },
+        "explanation": {
+          "en": "The plants represent Upper and Lower Egypt together, making them a sign of unity.",
+          "ar": "يمثّل النباتان مصر العليا والسفلى، ويعبّر اجتماعهما عن الوحدة."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "papyrus",
+    "topics": [
+      "symbols",
+      "life",
+      "archaeology"
+    ],
+    "name": {
+      "en": "Papyrus Stem",
+      "ar": "ساق البردي"
+    },
+    "period": {
+      "en": "Late Period amulet",
+      "ar": "تميمة من العصر المتأخر"
+    },
+    "location": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "directions": {
+      "en": "Open the Papyrus Stem demo card. Find the bud above the long stem on your screen.",
+      "ar": "افتح بطاقة «ساق البردي» التجريبية. ابحث على الشاشة عن البرعم أعلى الساق الطويلة."
+    },
+    "story": {
+      "en": "The papyrus sign shows a slender stem with a bud. Its Egyptian name, wadj, also suggests the colour green and the freshness of growing things. A tiny amulet could carry that wish for vitality.",
+      "ar": "تُظهر علامة البردي ساقًا رفيعة يعلوها برعم. ويرتبط اسم النبات بالمصرية القديمة، «واج»، باللون الأخضر ونضارة النبات. وهكذا عبّرت تميمة صغيرة عن أمنية بالحيوية."
+    },
+    "detail": {
+      "en": "In a Late Period example, a craftsperson chose blue-green faience to echo the colour of the plant. The shape of the stem, its name and the colour of the material all reinforce the same idea.",
+      "ar": "في تميمة من العصر المتأخر، اختار الصانع فيانسًا أخضر مائلًا إلى الأزرق ليحاكي لون النبات. وهكذا تعاون شكل الساق واسم النبات ولون المادة على إبراز المعنى نفسه."
+    },
+    "kids": {
+      "en": "Spot the bud on top of the long papyrus stem. Think of the fresh green colour of a new plant.",
+      "ar": "لاحظ البرعم أعلى ساق البردي الطويلة. تخيّل اللون الأخضر النضر لنبتة صغيرة."
+    },
+    "clue": {
+      "en": "A green stem for vitality",
+      "ar": "ساق خضراء ترمز للحيوية"
+    },
+    "symbol": "𓇅",
+    "sources": [
+      {
+        "title": "The Met · Papyrus column amulet",
+        "url": "https://www.metmuseum.org/art/collection/search/550964"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "observe",
+        "question": {
+          "en": "What grows at the top of the stem in this sign?",
+          "ar": "ماذا ينمو أعلى الساق في هذه العلامة؟"
+        },
+        "options": [
+          {
+            "en": "A feather",
+            "ar": "ريشة"
+          },
+          {
+            "en": "A bud",
+            "ar": "برعم"
+          },
+          {
+            "en": "A ring",
+            "ar": "حلقة"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Look for part of a plant that has yet to open.",
+          "ar": "ابحث عن جزء من النبات لم يتفتّح بعد."
+        },
+        "explanation": {
+          "en": "The papyrus sign shows a bud above a slender stem.",
+          "ar": "يعلو ساق البردي الرفيعة برعم في هذه العلامة."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "choice",
+        "question": {
+          "en": "Which ideas are linked to the Egyptian word wadj?",
+          "ar": "أي معنيين يرتبطان بالكلمة المصرية «واج»؟"
+        },
+        "options": [
+          {
+            "en": "Gold and wealth",
+            "ar": "الذهب والثروة"
+          },
+          {
+            "en": "Stone and strength",
+            "ar": "الحجر والقوة"
+          },
+          {
+            "en": "Green and fresh",
+            "ar": "الخضرة والنضارة"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Imagine a newly sprouted plant.",
+          "ar": "تخيّل نبتة ظهرت للتوّ."
+        },
+        "explanation": {
+          "en": "Wadj links the papyrus with greenness and freshness.",
+          "ar": "تربط «واج» نبات البردي بالخضرة والنضارة."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "puzzle",
+        "question": {
+          "en": "How did the maker strengthen the amulet’s message of vitality?",
+          "ar": "كيف أكّد الصانع معنى الحيوية في التميمة؟"
+        },
+        "options": [
+          {
+            "en": "By matching the faience colour to the plant",
+            "ar": "باختيار لون فيانس يشبه النبات"
+          },
+          {
+            "en": "By hiding the bud under a ring",
+            "ar": "بإخفاء البرعم تحت حلقة"
+          },
+          {
+            "en": "By replacing the stem with a crown",
+            "ar": "باستبدال الساق بتاج"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "Think of how the shape and colour work together.",
+          "ar": "فكّر في الصلة بين الشكل واللون."
+        },
+        "explanation": {
+          "en": "The blue-green material recalls fresh papyrus, echoing the meaning of wadj.",
+          "ar": "يشبه لون الفيانس البردي النضر، فيؤكّد معنى «واج»."
+        },
+        "level": "hard"
+      }
+    ]
+  },
+  {
+    "id": "feather",
+    "topics": [
+      "symbols",
+      "mythology"
+    ],
+    "name": {
+      "en": "Feather of Maat",
+      "ar": "ريشة ماعت"
+    },
+    "period": {
+      "en": "New Kingdom · Hunefer’s papyrus",
+      "ar": "الدولة الحديثة · بردية حونفر"
+    },
+    "location": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "directions": {
+      "en": "Use the Feather of Maat virtual card. Picture this sign in one pan of a balance and a heart in the other.",
+      "ar": "استخدم بطاقة «ريشة ماعت» الافتراضية. تخيّل العلامة في كفّة ميزان وقلبًا في الكفّة الأخرى."
+    },
+    "story": {
+      "en": "In a painted scene from Hunefer’s Book of the Dead, Anubis watches the scales. The heart of Hunefer is weighed against a feather representing Maat, the goddess of truth and order.",
+      "ar": "في مشهد مرسوم من كتاب الموتى لحونفر، يراقب أنوبيس الميزان. يُوزن قلب حونفر مقابل ريشة تمثّل ماعت، معبودة الحق والنظام."
+    },
+    "detail": {
+      "en": "On some scarabs, the ostrich feather on a seated goddess’s head helps identify Maat. A feather can also represent Shu, god of air and light. Look at the surrounding scene before deciding what a sign means.",
+      "ar": "على بعض الجعارين تساعد ريشة النعام فوق رأس معبودة جالسة على التعرّف إلى ماعت. وقد ترمز الريشة أيضًا إلى شو، معبود الهواء والضوء. تأمّل المشهد المحيط بالعلامة قبل تحديد معناها."
+    },
+    "kids": {
+      "en": "Imagine two pans of a balance. One holds a heart. The other holds a feather for Maat, goddess of truth.",
+      "ar": "تخيّل كفّتَي ميزان. في إحداهما قلب، وفي الأخرى ريشة ترمز إلى ماعت، معبودة الحق."
+    },
+    "clue": {
+      "en": "Truth in a balance pan",
+      "ar": "الحق في كفّة الميزان"
+    },
+    "symbol": "𓆄",
+    "sources": [
+      {
+        "title": "British Museum · Hunefer’s heart on the scales",
+        "url": "https://www.britishmuseum.org/sites/default/files/2023-10/What_is_mummification_notes_for_teachers.pdf#page=2"
+      },
+      {
+        "title": "The Met · Scarab with a Representation of Maat",
+        "url": "https://www.metmuseum.org/art/collection/search/557078"
+      },
+      {
+        "title": "The Met · Scarab with symbols for Amun, Re and Maat",
+        "url": "https://www.metmuseum.org/art/collection/search/560608"
+      }
+    ],
+    "challenges": [
+      {
+        "type": "identify",
+        "question": {
+          "en": "What lies opposite the feather on Hunefer’s scales?",
+          "ar": "ماذا يقابل الريشة في ميزان حونفر؟"
+        },
+        "options": [
+          {
+            "en": "A heart",
+            "ar": "قلب"
+          },
+          {
+            "en": "A flower",
+            "ar": "زهرة"
+          },
+          {
+            "en": "A crown",
+            "ar": "تاج"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "en": "You can feel it beating in your chest.",
+          "ar": "يمكنك أن تشعر بنبضه في صدرك."
+        },
+        "explanation": {
+          "en": "Hunefer’s heart is weighed against the feather of Maat.",
+          "ar": "يُوزن قلب حونفر مقابل ريشة ماعت."
+        },
+        "level": "easy"
+      },
+      {
+        "type": "match",
+        "question": {
+          "en": "Which roles fit the painted scene?",
+          "ar": "أي وصف يطابق المشهد المرسوم؟"
+        },
+        "options": [
+          {
+            "en": "Maat watches the scales and Anubis is the feather",
+            "ar": "ماعت تراقب الميزان والريشة تمثّل أنوبيس"
+          },
+          {
+            "en": "Anubis watches the scales and the feather stands for Maat",
+            "ar": "أنوبيس يراقب الميزان والريشة تمثّل ماعت"
+          },
+          {
+            "en": "Hunefer watches the scales and the feather stands for Horus",
+            "ar": "حونفر يراقب الميزان والريشة تمثّل حورس"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "en": "Which goddess represents truth and order?",
+          "ar": "مَن معبودة الحق والنظام؟"
+        },
+        "explanation": {
+          "en": "Anubis attends the weighing. The feather represents Maat.",
+          "ar": "يشرف أنوبيس على الوزن وتمثّل الريشة ماعت."
+        },
+        "level": "medium"
+      },
+      {
+        "type": "mystery",
+        "question": {
+          "en": "You find a feather sign on another object. What should you do before calling it Maat’s feather?",
+          "ar": "وجدت علامة ريشة على قطعة أخرى. ماذا تفعل قبل نسبتها إلى ماعت؟"
+        },
+        "options": [
+          {
+            "en": "Assume every feather names Maat",
+            "ar": "أفترض أن كل ريشة تعني ماعت"
+          },
+          {
+            "en": "Use only the colour of the object",
+            "ar": "أعتمد على لون القطعة فقط"
+          },
+          {
+            "en": "Study the figures and signs around it",
+            "ar": "أدرس الأشكال والعلامات المحيطة بها"
+          }
+        ],
+        "correct": 2,
+        "hint": {
+          "en": "Another deity could also be represented by a feather.",
+          "ar": "كان للريشة ارتباط بمعبود آخر أيضًا."
+        },
+        "explanation": {
+          "en": "Context matters because the same feather may also refer to Shu.",
+          "ar": "يساعد السياق على تحديد المعنى، فقد ترمز الريشة أيضًا إلى شو."
+        },
+        "level": "hard"
+      }
+    ]
+  }
+]

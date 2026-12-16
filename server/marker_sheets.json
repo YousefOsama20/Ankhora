@@ -1,0 +1,70 @@
+[
+  {
+    "title": {
+      "en": "Museum highlights",
+      "ar": "أبرز المقتنيات"
+    },
+    "topic": "pharaohs",
+    "ids": [
+      "obelisk",
+      "ramesses",
+      "ankh",
+      "mask",
+      "throne",
+      "anubis",
+      "scarab",
+      "boat"
+    ]
+  },
+  {
+    "title": {
+      "en": "Tutankhamun’s treasures",
+      "ar": "كنوز توت عنخ آمون"
+    },
+    "topic": "pharaohs",
+    "ids": [
+      "senet",
+      "cup",
+      "sandals",
+      "headrest",
+      "fan",
+      "canopic",
+      "coffin",
+      "bed"
+    ]
+  },
+  {
+    "title": {
+      "en": "Stairs & galleries",
+      "ar": "الدرج والقاعات"
+    },
+    "topic": "archaeology",
+    "ids": [
+      "hatshepsut",
+      "sphinx",
+      "doorway",
+      "sekhmet",
+      "beaker",
+      "chair",
+      "mitri",
+      "lapis"
+    ]
+  },
+  {
+    "title": {
+      "en": "Symbol studio",
+      "ar": "ركن الرموز"
+    },
+    "topic": "symbols",
+    "ids": [
+      "wedjat",
+      "djed",
+      "tyet",
+      "shen",
+      "cartouche",
+      "lotus",
+      "papyrus",
+      "feather"
+    ]
+  }
+]

@@ -1,0 +1,951 @@
+{
+  "sources": {
+    "tut": {
+      "title": "Harvard University · Tutankhamun",
+      "url": "https://giza.fas.harvard.edu/ancientpeople/1919/full/"
+    },
+    "tomb": {
+      "title": "Egyptian Ministry of Tourism and Antiquities · KV62",
+      "url": "https://egymonuments.gov.eg/monuments/tomb-of-tutankhamun/"
+    },
+    "death": {
+      "title": "Egyptian Ministry of Tourism and Antiquities · Tutankhamun’s coffins",
+      "url": "https://egymonuments.gov.eg/en/news/gilded-coffin-of-king-tutankhamun/"
+    },
+    "tutname": {
+      "title": "The Met · Head of Tutankhamun",
+      "url": "https://www.metmuseum.org/art/collection/search/544690"
+    },
+    "mask": {
+      "title": "Grand Egyptian Museum · Golden Burial Mask",
+      "url": "https://gem.eg/en/collection/artefacts/the-golden-burial-mask-of-tutankhamun"
+    },
+    "museum": {
+      "title": "Grand Egyptian Museum · Museum Story",
+      "url": "https://gem.eg/en/about/museum-story"
+    },
+    "pyramid": {
+      "title": "Egyptian Ministry of Tourism and Antiquities · Great Pyramid",
+      "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/"
+    },
+    "sphinx": {
+      "title": "Egyptian Ministry of Tourism and Antiquities · Great Sphinx",
+      "url": "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
+    },
+    "ramesses": {
+      "title": "Egyptian Ministry of Tourism and Antiquities · Abu Simbel",
+      "url": "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
+    },
+    "hatshepsut": {
+      "title": "Egyptian Ministry of Tourism and Antiquities · Deir el-Bahari",
+      "url": "https://egymonuments.gov.eg/monuments/hatshepsut-temple/"
+    },
+    "art": {
+      "title": "The Met · The Art of Ancient Egypt",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf"
+    },
+    "gods": {
+      "title": "Australian Museum · Religion and gods",
+      "url": "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+    },
+    "afterlife": {
+      "title": "Australian Museum · The underworld and the afterlife",
+      "url": "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/the-underworld-and-the-afterlife-in-ancient-egypt/"
+    },
+    "glossary": {
+      "title": "Australian Museum · Glossary of ancient Egyptian terms",
+      "url": "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/glossary-of-ancient-egyptian-terms/"
+    },
+    "divine": {
+      "title": "The Met · Divine Egypt",
+      "url": "https://www.metmuseum.org/exhibitions/divine-egypt/inside-the-exhibition"
+    },
+    "amulet": {
+      "title": "The Met · Ancient Egyptian Amulets",
+      "url": "https://www.metmuseum.org/essays/egyptian-amulets"
+    },
+    "rosetta": {
+      "title": "British Museum · Hieroglyphs, unlocking ancient Egypt",
+      "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf"
+    },
+    "mummy": {
+      "title": "Smithsonian · Eternal Life in Ancient Egypt",
+      "url": "https://naturalhistory.si.edu/exhibits/eternal-life-ancient-egypt"
+    },
+    "nile": {
+      "title": "Australian Museum · Along the Nile",
+      "url": "https://media.australian.museum/media/dd/documents/Ancient_Adventures_Learning_Booklet.c86c7bf.pdf#page=8"
+    },
+    "cleopatra": {
+      "title": "The Met · Egyptian Ptolemaic Art",
+      "url": "https://www.metmuseum.org/it/perspectives/egyptian-ptolemaic-art-installation"
+    },
+    "karnak": {
+      "title": "Egyptian Ministry of Tourism and Antiquities · Karnak",
+      "url": "https://egymonuments.gov.eg/en/archaeological-sites/karnak/"
+    },
+    "diadem": {
+      "title": "Grand Egyptian Museum · Royal Diadem",
+      "url": "https://gem.eg/en/collection/artefacts/royal-diadem"
+    },
+    "shabti": {
+      "title": "The Met · Shabti of Ramesses VI",
+      "url": "https://www.metmuseum.org/art/collection/search/545924"
+    },
+    "queen": {
+      "title": "Grand Egyptian Museum · Floral Hair Box",
+      "url": "https://gem.eg/en/collection/artefacts/floral-hair-box"
+    },
+    "timeline": {
+      "title": "Australian Museum · Ancient Egyptian Timeline",
+      "url": "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/ancient-egyptian-timeline/"
+    }
+  },
+  "topics": {
+    "museum": {
+      "source": "museum",
+      "aliases": [
+        "gem",
+        "grand egyptian museum",
+        "المتحف المصرى الكبير",
+        "جيم"
+      ],
+      "en": [
+        "The Grand Egyptian Museum (GEM) tells the story of Egypt near the pyramids at Giza. It officially opened on 1 November 2025.",
+        "The site was set aside in 1992. In 2003, Heneghan Peng, an Irish firm, won the international competition to design the museum."
+      ],
+      "ar": [
+        "يروي المتحف المصري الكبير قصة مصر بالقرب من أهرامات الجيزة. وافتُتح رسمياً في 1 نوفمبر 2025.",
+        "خُصِّصت الأرض للمتحف عام 1992. وفي عام 2003 فاز مكتب هينيغان بنغ الأيرلندي بالمسابقة الدولية لتصميمه."
+      ]
+    },
+    "tut": {
+      "source": "tut",
+      "aliases": [
+        "tutankhamun",
+        "tutankhamen",
+        "tutankhamon",
+        "tut",
+        "boy king",
+        "توت عنخ آمون",
+        "توت",
+        "الملك الصغير",
+        "الفرعون الذهبي"
+      ],
+      "en": [
+        "Tutankhamun became king of Egypt at about nine years old. He ruled for around nine years and died in his teens.",
+        "He belonged to the 18th Dynasty of the New Kingdom. In 1922, Howard Carter found his tomb in the Valley of the Kings."
+      ],
+      "ar": [
+        "أصبح توت عنخ آمون ملكاً على مصر وهو في نحو التاسعة من عمره. حكم قرابة تسع سنوات وتوفي في سن المراهقة.",
+        "ينتمي إلى الأسرة الثامنة عشرة في الدولة الحديثة. وفي عام 1922 اكتشف هوارد كارتر مقبرته في وادي الملوك."
+      ]
+    },
+    "tomb": {
+      "source": "tomb",
+      "aliases": [
+        "kv62",
+        "kv 62",
+        "valley of the kings",
+        "howard carter",
+        "carter",
+        "tutankhamun tomb",
+        "tutankhamun s tomb",
+        "مقبرة توت عنخ آمون",
+        "وادي الملوك",
+        "هوارد كارتر",
+        "كارتر",
+        "مقبرة توت",
+        "tut s tomb"
+      ],
+      "en": [
+        "In 1922 Howard Carter discovered Tutankhamun’s tomb in the Valley of the Kings. Many of its treasures were still there.",
+        "The tomb, called KV62, held about 5,000 objects. They included clothes, chairs and even toys, giving us a glimpse of everyday life at court."
+      ],
+      "ar": [
+        "اكتشف هوارد كارتر مقبرة توت عنخ آمون في وادي الملوك عام 1922، وكان لا يزال فيها الكثير من الكنوز.",
+        "ضمّت المقبرة رقم 62 نحو خمسة آلاف قطعة، منها ملابس وكراسٍ وألعاب تكشف لنا جانباً من الحياة اليومية في القصر."
+      ]
+    },
+    "death": {
+      "source": "death",
+      "aliases": [
+        "tutankhamun die",
+        "وفاة توت عنخ آمون",
+        "مات توت عنخ آمون"
+      ],
+      "en": [
+        "We still don’t know for sure how Tutankhamun died. What we do know is that he was very young.",
+        "The king was buried in three coffins, one inside another. The innermost was made of gold."
+      ],
+      "ar": [
+        "لا نعرف على وجه اليقين كيف مات توت عنخ آمون. لكننا نعرف أنه كان صغير السن عند وفاته.",
+        "دُفن الملك في ثلاثة توابيت، كل واحد داخل الآخر، وكان التابوت الداخلي مصنوعاً من الذهب."
+      ]
+    },
+    "tutname": {
+      "source": "tutname",
+      "aliases": [
+        "tutankhaten",
+        "akhenaten",
+        "aten",
+        "amun",
+        "آتون",
+        "توت عنخ آتون",
+        "إخناتون",
+        "آمون"
+      ],
+      "en": [
+        "Tutankhamun once had a different name, Tutankhaten. Its ending honoured Aten, the light of the sun disk.",
+        "By changing the ending to Amun, the young ruler signalled the renewed importance of that god. This followed Akhenaten’s focus on Aten."
+      ],
+      "ar": [
+        "كان اسم توت عنخ آمون في البداية توت عنخ آتون. وكان الجزء الأخير من اسمه يكرّم آتون، نور قرص الشمس.",
+        "أشار الملك الشاب بتغيير نهاية اسمه إلى آمون إلى عودة مكانة هذا الإله، بعدما ركّز إخناتون على عبادة آتون."
+      ]
+    },
+    "maskgold": {
+      "source": "mask",
+      "aliases": [
+        "golden burial mask",
+        "funerary mask",
+        "lapis lazuli",
+        "why is the mask gold",
+        "قناع الدفن",
+        "لازورد",
+        "لماذا القناع ذهبي"
+      ],
+      "en": [
+        "Tutankhamun’s mask is made of solid gold. Its colours recall the sun god Re, whom Egyptians imagined with a body of gold and hair of deep blue lapis lazuli.",
+        "The mask covered the king’s head and shoulders. A protective text on the back links different parts of his face to gods."
+      ],
+      "ar": [
+        "صُنع قناع توت عنخ آمون من الذهب الخالص. وتذكّرنا ألوانه بإله الشمس رع، الذي تخيّل المصريون أن جسده من الذهب وشعره من اللازورد الأزرق.",
+        "غطّى القناع رأس الملك وكتفيه. وعلى ظهره نص للحماية يربط أجزاء مختلفة من وجهه بالآلهة."
+      ]
+    },
+    "gold": {
+      "source": "art",
+      "aliases": [
+        "gold",
+        "why gold",
+        "precious metal",
+        "الذهب",
+        "ذهبا",
+        "دهب",
+        "ذهبي"
+      ],
+      "en": [
+        "Gold glows like the sun and keeps its shine. For ancient Egyptians that made it a sign of everlasting life.",
+        "Goldsmiths worked with metal mined in the Egyptian desert or brought from Nubia. They could shape sheets or pour melted metal into moulds."
+      ],
+      "ar": [
+        "يلمع الذهب مثل الشمس ويحتفظ ببريقه، لذلك رأى المصريون القدماء فيه رمزاً للحياة الأبدية.",
+        "استخدم الصاغة ذهباً استُخرج من صحراء مصر أو جُلب من النوبة. وشكّلوه من صفائح أو صبّوه مصهوراً في قوالب."
+      ]
+    },
+    "ramessesKing": {
+      "source": "ramesses",
+      "aliases": [
+        "abu simbel",
+        "ramesses the great",
+        "ramses the great",
+        "أبو سمبل",
+        "رمسيس العظيم"
+      ],
+      "en": [
+        "Ramesses II was a king of Egypt’s 19th Dynasty. He had the Great Temple at Abu Simbel carved into a cliff.",
+        "Four huge seated figures were cut into its front. Twice a year sunlight reaches the temple’s innermost statues."
+      ],
+      "ar": [
+        "رمسيس الثاني أحد ملوك الأسرة التاسعة عشرة في مصر. أمر بنحت المعبد الكبير في أبو سمبل داخل الصخر.",
+        "نُحتت أربعة تماثيل جالسة ضخمة في واجهة المعبد. وتصل أشعة الشمس إلى التماثيل في عمقه مرتين في السنة."
+      ]
+    },
+    "nefertari": {
+      "source": "ramesses",
+      "aliases": [
+        "nefertari",
+        "نفرتاري"
+      ],
+      "en": [
+        "Nefertari was a queen and the Great Royal Wife of Ramesses II. A temple at Abu Simbel honours her and the goddess Hathor.",
+        "On the front of that temple, Nefertari stands as tall as Ramesses. This was unusual in royal art."
+      ],
+      "ar": [
+        "كانت نفرتاري ملكة وزوجة ملكية كبرى لرمسيس الثاني. وخُصّص لها وللإلهة حتحور معبد في أبو سمبل.",
+        "في واجهة هذا المعبد تساوي تماثيل نفرتاري تماثيل رمسيس في الارتفاع، وهو أمر نادر في الفن الملكي."
+      ]
+    },
+    "pharaoh": {
+      "source": "rosetta",
+      "aliases": [
+        "pharaoh",
+        "pharaohs",
+        "فرعون",
+        "فراعنة",
+        "الفراعنة"
+      ],
+      "en": [
+        "A pharaoh was a ruler of ancient Egypt. The word comes from a name for the royal palace that meant “great house”.",
+        "During the New Kingdom, people began to use the Egyptian term per-aa for the person who ruled from the palace."
+      ],
+      "ar": [
+        "الفرعون حاكم مصر القديمة. وتعود الكلمة إلى اسم للقصر الملكي كان معناه «البيت العظيم».",
+        "في عصر الدولة الحديثة بدأ الناس يستخدمون التعبير المصري «بر عا» للإشارة إلى الحاكم الذي يدير شؤون البلاد من القصر."
+      ]
+    },
+    "hatshepsut": {
+      "source": "hatshepsut",
+      "aliases": [
+        "hatshepsut",
+        "female pharaoh",
+        "woman pharaoh",
+        "women pharaohs",
+        "حتشبسوت",
+        "امرأة فرعون"
+      ],
+      "en": [
+        "Hatshepsut was a queen who became pharaoh. Her temple at Deir el-Bahari near Luxor rises in three terraces.",
+        "Scenes there show a trading expedition to Punt. Other scenes make her claim to the throne clear to visitors."
+      ],
+      "ar": [
+        "كانت حتشبسوت ملكة ثم أصبحت فرعوناً لمصر. يرتفع معبدها في الدير البحري قرب الأقصر على ثلاث مصاطب.",
+        "تصوّر بعض مناظر المعبد رحلة إلى بلاد بونت، وتُبرز مناظر أخرى أحقيتها في حكم مصر."
+      ]
+    },
+    "cleopatra": {
+      "source": "cleopatra",
+      "aliases": [
+        "cleopatra",
+        "ptolemy",
+        "ptolemies",
+        "ptolemaic",
+        "كليوباترا",
+        "البطالمة",
+        "بطليموس"
+      ],
+      "en": [
+        "Cleopatra VII ruled Egypt at the end of the Ptolemaic period. When she died in 30 BCE, Rome took control of Egypt.",
+        "The Ptolemies ruled from Alexandria. They combined Greek court traditions with an Egyptian king’s role in the temples."
+      ],
+      "ar": [
+        "حكمت كليوباترا السابعة مصر في نهاية عصر البطالمة. وعندما توفيت عام 30 قبل الميلاد سيطرت روما على مصر.",
+        "حكم البطالمة من الإسكندرية. وجمعوا بين تقاليد البلاط اليوناني ودور الملك المصري في المعابد."
+      ]
+    },
+    "pyramid": {
+      "source": "pyramid",
+      "aliases": [
+        "khufu",
+        "cheops",
+        "great pyramid",
+        "pyramids",
+        "pyramid",
+        "خوفو",
+        "الهرم",
+        "هرم",
+        "أهرامات",
+        "أهرام"
+      ],
+      "en": [
+        "Khufu was the Egyptian king for whom the Great Pyramid at Giza was built as a tomb. It originally stood about 146.5 metres tall.",
+        "Builders brought fine limestone by boat from Tura to cover the outside. Exactly how they raised the pyramid is still debated."
+      ],
+      "ar": [
+        "خوفو هو الملك المصري الذي بُني الهرم الأكبر في الجيزة ليكون مقبرته. بلغ ارتفاعه الأصلي نحو 146.5 متراً.",
+        "نقل البناؤون حجراً جيرياً ناعماً بالمراكب من طرة لتكسية الهرم من الخارج. وما زالت طريقة رفع الهرم موضع نقاش."
+      ]
+    },
+    "sphinx": {
+      "source": "sphinx",
+      "aliases": [
+        "sphinx",
+        "khafre",
+        "khefren",
+        "أبو الهول",
+        "ابوالهول",
+        "خفرع"
+      ],
+      "en": [
+        "The Great Sphinx at Giza has a king’s head and a lion’s body. The lion was a way to show royal power.",
+        "Artists carved the figure from the natural rock. Its location near Khafre’s valley temple is one clue linking it to his reign."
+      ],
+      "ar": [
+        "لأبي الهول في الجيزة رأس ملك وجسم أسد. وكان الأسد يعبّر عن قوة الملك.",
+        "نحت الفنانون التمثال في الصخر الطبيعي. ومن الدلائل التي تربطه بعصر خفرع قربه من معبد الوادي الخاص به."
+      ]
+    },
+    "nile": {
+      "source": "nile",
+      "aliases": [
+        "nile",
+        "river nile",
+        "agriculture",
+        "farming",
+        "farms",
+        "crops",
+        "flood",
+        "نيل",
+        "النيل",
+        "الزراعة",
+        "الفيضان",
+        "المحاصيل"
+      ],
+      "en": [
+        "The Nile flooded each year in ancient Egypt. As the water went down, it left a layer of rich mud for growing crops.",
+        "This yearly cycle helped people farm along the river in a hot, dry landscape."
+      ],
+      "ar": [
+        "كان نهر النيل يفيض كل عام في مصر القديمة. وعندما ينحسر الماء يترك طبقة من الطمي الخصيب تساعد على نمو المحاصيل.",
+        "ساعدت هذه الدورة السنوية الناس على الزراعة على ضفاف النهر رغم المناخ الحار والجاف."
+      ]
+    },
+    "gods": {
+      "source": "divine",
+      "aliases": [
+        "gods",
+        "goddesses",
+        "mythology",
+        "religion",
+        "deities",
+        "egyptian gods",
+        "الآلهة",
+        "آلهة",
+        "الأساطير",
+        "الديانة",
+        "المعتقدات"
+      ],
+      "en": [
+        "Ancient Egyptians pictured their gods in many forms. Horus could appear as a falcon, while Osiris often looks like a wrapped mummy.",
+        "An artist could combine the body of a person with the head of an animal. These clues helped people recognise each god."
+      ],
+      "ar": [
+        "صوّر المصريون القدماء آلهتهم بأشكال مختلفة. فقد يظهر حورس على هيئة صقر، بينما يُصوَّر أوزيريس غالباً على هيئة مومياء ملفوفة.",
+        "قد يجمع الفنان بين جسم إنسان ورأس حيوان. وساعدت هذه العلامات الناس على تمييز كل إله."
+      ]
+    },
+    "ra": {
+      "source": "divine",
+      "aliases": [
+        "ra",
+        "re",
+        "sun god",
+        "رع",
+        "إله الشمس",
+        "معبود الشمس"
+      ],
+      "en": [
+        "Ra, also called Re, was a sun god. In Egyptian stories he crossed the sky each day and travelled through the underworld at night.",
+        "The sun’s return every morning stood for renewal. Egyptians connected this cycle to their hope for life after death."
+      ],
+      "ar": [
+        "رع هو إله الشمس. في القصص المصرية القديمة كان يعبر السماء كل يوم ويمر بالعالم السفلي ليلاً.",
+        "كانت عودة الشمس كل صباح رمزاً للتجدد. وربط المصريون هذه الدورة بأملهم في الحياة بعد الموت."
+      ]
+    },
+    "osiris": {
+      "source": "divine",
+      "aliases": [
+        "osiris",
+        "seth",
+        "أوزيريس",
+        "أوزوريس",
+        "أوزير"
+      ],
+      "en": [
+        "Osiris ruled the world of the dead in Egyptian stories. People saw his return to life as a sign of hope.",
+        "In one myth, his sisters Isis and Nephthys and the god Anubis helped restore him to life. He became the father of Horus."
+      ],
+      "ar": [
+        "في القصص المصرية القديمة حكم أوزيريس عالم الموتى. ورأى الناس في عودته إلى الحياة علامة أمل.",
+        "في إحدى الأساطير ساعدته أختاه إيزيس ونفتيس والإله أنوبيس على العودة للحياة. وأصبح أباً لحورس."
+      ]
+    },
+    "isis": {
+      "source": "gods",
+      "aliases": [
+        "isis",
+        "إيزيس",
+        "إيسه"
+      ],
+      "en": [
+        "Isis was a goddess of protection. In Egyptian myths she was the mother of Horus, the sky god.",
+        "Isis was also the wife of Osiris. Her sister Nephthys shared her role in protecting the dead."
+      ],
+      "ar": [
+        "إيزيس إلهة للحماية. وفي الأساطير المصرية كانت أم حورس، إله السماء.",
+        "كانت إيزيس أيضاً زوجة أوزيريس. وشاركتها أختها نفتيس دور حماية الموتى."
+      ]
+    },
+    "horus": {
+      "source": "gods",
+      "aliases": [
+        "horus",
+        "falcon",
+        "حورس",
+        "صقر",
+        "الصقر"
+      ],
+      "en": [
+        "Horus was a sky god often shown as a falcon or a man with a falcon’s head. He was the son of Isis and Osiris.",
+        "The king was seen as Horus on earth. Look for a falcon wearing the crowns of Upper and Lower Egypt."
+      ],
+      "ar": [
+        "حورس إله للسماء. كثيراً ما صوّره المصريون على هيئة صقر أو إنسان برأس صقر. وهو ابن إيزيس وأوزيريس.",
+        "اعتبر المصريون الملك ممثلاً لحورس على الأرض. ابحث عن صقر يرتدي تاجي مصر العليا والسفلى."
+      ]
+    },
+    "eye": {
+      "source": "amulet",
+      "aliases": [
+        "eye of horus",
+        "horus eye",
+        "wedjat",
+        "udjat",
+        "عين حورس",
+        "الوجات",
+        "ودجات"
+      ],
+      "en": [
+        "The Eye of Horus shows the god’s healed eye. People wore it as a charm, hoping it would protect them.",
+        "The design mixes a human eye with a falcon’s markings. The restored eye also suggested renewal."
+      ],
+      "ar": [
+        "تصوّر عين حورس عين الإله بعد شفائها. وارتداها الناس تميمةً أملاً في الحماية.",
+        "يجمع شكلها بين العين البشرية والعلامات حول عين الصقر. وكان شفاء العين يرمز أيضاً إلى التجدد."
+      ]
+    },
+    "anubisGod": {
+      "source": "gods",
+      "aliases": [
+        "jackal god",
+        "god of embalming",
+        "god of mummification",
+        "إله التحنيط"
+      ],
+      "en": [
+        "Anubis was a god who guarded the dead. Ancient Egyptians pictured him with the head of a jackal.",
+        "He watched over the people who prepared mummies and was believed to guide the dead through the underworld."
+      ],
+      "ar": [
+        "أنوبيس إله يحرس الموتى. وصوّره المصريون القدماء برأس ابن آوى.",
+        "كان راعياً للمحنطين، واعتقد المصريون أنه يرشد الموتى في رحلتهم عبر العالم السفلي."
+      ]
+    },
+    "bastet": {
+      "source": "gods",
+      "aliases": [
+        "cat",
+        "cats",
+        "bastet",
+        "bast",
+        "cat goddess",
+        "باستت",
+        "القطط",
+        "القطة",
+        "قطط"
+      ],
+      "en": [
+        "Bastet was a goddess often shown with a cat’s head. Ancient Egyptians believed she protected homes.",
+        "People also looked to Bastet to watch over pregnant women. The goddess was associated with the moon."
+      ],
+      "ar": [
+        "باستت إلهة تظهر غالباً برأس قطة. واعتقد المصريون القدماء أنها تحمي البيوت.",
+        "طلب الناس أيضاً منها حماية النساء الحوامل. وارتبطت هذه الإلهة بالقمر."
+      ]
+    },
+    "heart": {
+      "source": "afterlife",
+      "aliases": [
+        "weighing",
+        "weighing of the heart",
+        "feather",
+        "maat",
+        "ma at",
+        "heart",
+        "judgment",
+        "judgement",
+        "ماعت",
+        "القلب",
+        "وزن القلب",
+        "الريشة",
+        "ريشة",
+        "الحساب",
+        "الميزان"
+      ],
+      "en": [
+        "Ancient Egyptians believed a person’s heart was weighed against the feather of Ma’at, a sign of truth and justice.",
+        "If the scales balanced, Osiris welcomed the person to the afterlife. The heart was thought to carry a record of their actions."
+      ],
+      "ar": [
+        "اعتقد المصريون القدماء أن قلب الإنسان يُوزن مقابل ريشة ماعت، رمز الحق والعدل.",
+        "إذا تساوت كفتا الميزان استقبله أوزيريس في العالم الآخر. وكانوا يعتقدون أن القلب يحتفظ بسجل لأعمال صاحبه."
+      ]
+    },
+    "afterlife": {
+      "source": "afterlife",
+      "aliases": [
+        "afterlife",
+        "underworld",
+        "life after death",
+        "after death",
+        "العالم الآخر",
+        "العالم السفلي",
+        "البعث",
+        "الحياة بعد الموت",
+        "الآخرة"
+      ],
+      "en": [
+        "Some Egyptians imagined the afterlife as a land with blue skies, rivers, boats and fields. They called it the Field of Reeds.",
+        "Even there, people would have crops to tend. They placed small figures called shabtis in tombs to work for them."
+      ],
+      "ar": [
+        "تخيّل بعض المصريين الحياة الأخرى في أرض فيها سماء زرقاء وأنهار ومراكب وحقول، وسمّوها حقول القصب.",
+        "حتى هناك، كانت المزروعات تحتاج إلى رعاية. لذلك وضعوا تماثيل صغيرة تُسمّى الأوشابتي في المقابر لتعمل نيابة عنهم."
+      ]
+    },
+    "book": {
+      "source": "glossary",
+      "aliases": [
+        "book of the dead",
+        "كتاب الموتى"
+      ],
+      "en": [
+        "The Book of the Dead is our name for a collection of spells. Egyptians believed these spells could guide a person to the afterlife.",
+        "The ancient title described going out into the daylight. Around two hundred spells are known."
+      ],
+      "ar": [
+        "كتاب الموتى اسم نطلقه اليوم على مجموعة من التعاويذ التي اعتقد المصريون أنها ترشد الإنسان إلى الحياة الأخرى.",
+        "يشير الاسم المصري القديم إلى الخروج بالنهار. ونعرف اليوم نحو مئتي تعويذة منها."
+      ]
+    },
+    "mummy": {
+      "source": "mummy",
+      "aliases": [
+        "mummy",
+        "mummies",
+        "embalming",
+        "mummification",
+        "mummified",
+        "mummify",
+        "مومياء",
+        "مومياوات",
+        "تحنيط",
+        "يحنطون",
+        "حنطوا"
+      ],
+      "en": [
+        "Many ancient Egyptians believed in life after death. They preserved the bodies of people who died to prepare them for that next life.",
+        "Families placed useful things in tombs, along with offerings and protective charms. Some animals were also mummified."
+      ],
+      "ar": [
+        "آمن كثير من المصريين القدماء بالحياة بعد الموت. فحفظوا أجساد المتوفين بالتحنيط استعداداً لتلك الحياة.",
+        "وضعت الأسر في المقابر أشياء نافعة مع قرابين وتمائم للحماية. وحنّط المصريون بعض الحيوانات أيضاً."
+      ]
+    },
+    "amulet": {
+      "source": "amulet",
+      "aliases": [
+        "amulet",
+        "amulets",
+        "charm",
+        "charms",
+        "تميمة",
+        "تمائم"
+      ],
+      "en": [
+        "An amulet is an object people believed could protect them or bring them good things. The Eye of Horus is one example.",
+        "Both the living and the dead could wear amulets. Colour mattered too. Blue and green were linked to life and renewal."
+      ],
+      "ar": [
+        "التميمة شيء اعتقد الناس أنه يجلب لهم الخير أو يحميهم. ومن أمثلتها عين حورس.",
+        "كان الأحياء يرتدون التمائم، وتوضع أيضاً مع الموتى. وللون دلالة، فقد ارتبط الأزرق والأخضر بالحياة والتجدد."
+      ]
+    },
+    "scarabHeart": {
+      "source": "amulet",
+      "aliases": [
+        "heart scarab",
+        "heart scarabs",
+        "جعران القلب"
+      ],
+      "en": [
+        "A heart scarab is a beetle-shaped amulet. Egyptians hoped it would help the person pass the test of the heart after death.",
+        "Writing on the underside links this special scarab to the weighing of the heart against Ma’at, the principle of truth and justice."
+      ],
+      "ar": [
+        "جعران القلب تميمة على هيئة خنفساء. أمِل المصريون أن تساعد صاحبها على اجتياز اختبار القلب بعد الموت.",
+        "يربط نقش على أسفل الجعران هذه التميمة بوزن القلب مقابل ماعت، مبدأ الحق والعدل."
+      ]
+    },
+    "writing": {
+      "source": "art",
+      "aliases": [
+        "hieroglyphs",
+        "hieroglyphics",
+        "hieroglyph",
+        "hieroglyphic",
+        "writing",
+        "script",
+        "كتابة",
+        "هيروغليفية",
+        "هيروغليفي",
+        "هيروغليفيه",
+        "هيروغليف",
+        "هيلوغليفية"
+      ],
+      "en": [
+        "Egyptian hieroglyphs were pictures used for writing. A sign could stand for a sound or a whole word.",
+        "One sign might show something you can see, like a duck, yet give the sound of an entirely different word. Other signs helped clarify the meaning."
+      ],
+      "ar": [
+        "الهيروغليفية كتابة مصرية تستخدم الصور. وقد تعبّر العلامة عن صوت أو عن كلمة كاملة.",
+        "قد تصوّر العلامة شيئاً نراه، مثل بطة، لكنها تعطي صوت كلمة مختلفة تماماً. وتساعد علامات أخرى على توضيح المعنى."
+      ]
+    },
+    "rosetta": {
+      "source": "rosetta",
+      "aliases": [
+        "rosetta",
+        "rosetta stone",
+        "champollion",
+        "decipher",
+        "deciphered",
+        "حجر رشيد",
+        "شامبليون",
+        "فك رموز"
+      ],
+      "en": [
+        "The Rosetta Stone carries a decree in three scripts. Scholars used the Greek text to help read the Egyptian hieroglyphs and Demotic writing.",
+        "Royal names gave scholars useful clues. Jean-François Champollion showed that hieroglyphs could record both sounds and words."
+      ],
+      "ar": [
+        "يحمل حجر رشيد مرسوماً بثلاثة خطوط. استعان العلماء بالنص اليوناني لقراءة الهيروغليفية والديموطيقية المصريتين.",
+        "أعطت أسماء الملوك العلماء مفاتيح مهمة. وبيّن جان فرانسوا شامبليون أن علامات الهيروغليفية يمكن أن تسجّل الأصوات والكلمات."
+      ]
+    },
+    "cartouche": {
+      "source": "glossary",
+      "aliases": [
+        "cartouche",
+        "cartouches",
+        "oval",
+        "خرطوش",
+        "خراطيش",
+        "خرطوشة",
+        "بيضاوي"
+      ],
+      "en": [
+        "A cartouche is an oval band around a name. It can help you spot the name of a ruler or a god in an inscription.",
+        "The oval also stood for continuity. Try tracing its outline in the air before you look at the signs inside."
+      ],
+      "ar": [
+        "الخرطوش إطار بيضاوي يحيط بالاسم. ويساعدك على تمييز اسم ملك أو إله في النقوش.",
+        "رمز الإطار البيضاوي أيضاً إلى الاستمرار. جرّب رسم حدوده في الهواء قبل النظر إلى العلامات بداخله."
+      ]
+    },
+    "papyrus": {
+      "source": "glossary",
+      "aliases": [
+        "papyrus",
+        "papyri",
+        "البردي",
+        "بردية",
+        "ورق البردي"
+      ],
+      "en": [
+        "Papyrus is a plant that Egyptian scribes used to make sheets for writing.",
+        "The part they used was the soft inner core of the plant’s stalk."
+      ],
+      "ar": [
+        "البردي نبات استخدمه الكتبة المصريون لصنع صحائف يكتبون عليها.",
+        "كانوا يأخذون الجزء الداخلي الليّن من ساق النبات لصنع تلك الصحائف."
+      ]
+    },
+    "karnak": {
+      "source": "karnak",
+      "aliases": [
+        "karnak",
+        "sety i",
+        "seti i",
+        "الكرنك",
+        "سيتي الأول"
+      ],
+      "en": [
+        "Ramesses II ruled from about 1279 to 1213 BCE. His father, Sety I, was king before him.",
+        "Both rulers helped build the Great Hypostyle Hall at Karnak. The hall contains 134 columns, some as tall as 21 metres."
+      ],
+      "ar": [
+        "حكم رمسيس الثاني من نحو 1279 إلى 1213 قبل الميلاد. وكان أبوه سيتي الأول ملكاً قبله.",
+        "شارك الملكان في تشييد صالة الأعمدة الكبرى في الكرنك. وتضم الصالة 134 عموداً يصل ارتفاع بعضها إلى 21 متراً."
+      ]
+    },
+    "diadem": {
+      "source": "diadem",
+      "aliases": [
+        "cobra",
+        "vulture",
+        "uraeus",
+        "diadem",
+        "التاج",
+        "العقاب",
+        "النسر",
+        "الكوبرا",
+        "الحية",
+        "الصل"
+      ],
+      "en": [
+        "The cobra and vulture were signs of rule over Upper and Lower Egypt. Both appear on Tutankhamun’s royal headband.",
+        "The headband was beneath his golden mask. Archaeologists found its two animal emblems detached and resting on the king’s thighs."
+      ],
+      "ar": [
+        "رمزت الكوبرا والنسر إلى حكم مصر العليا والسفلى. وتظهر العلامتان على عصابة رأس توت عنخ آمون الملكية.",
+        "كانت عصابة الرأس تحت القناع الذهبي. ووجد الأثريون الرمزين منفصلين عنها وموضوعين على فخذي الملك."
+      ]
+    },
+    "shabti": {
+      "source": "shabti",
+      "aliases": [
+        "shabti",
+        "ushabti",
+        "shabtis",
+        "ushabtis",
+        "أوشابتي",
+        "شابتي",
+        "أوشابتى"
+      ],
+      "en": [
+        "Shabtis were little figures placed in tombs. People believed the figures could do chores for them in the afterlife.",
+        "Some shabtis carry a basket and farming tools. Even a king like Ramesses VI had figures ready to take his place in the fields."
+      ],
+      "ar": [
+        "الأوشابتي تماثيل صغيرة وُضعت في المقابر. واعتقد الناس أنها تستطيع أداء الأعمال بدلاً منهم في الحياة الأخرى.",
+        "تحمل بعض تماثيل الأوشابتي سلة وأدوات زراعية. حتى ملك مثل رمسيس السادس كانت له تماثيل للعمل بدلاً منه في الحقول."
+      ]
+    },
+    "queen": {
+      "source": "queen",
+      "aliases": [
+        "ankhesenamun",
+        "ankhesenamen",
+        "عنخ إس إن آمون",
+        "عنخ اس ان امون",
+        "عنخ اسن امون"
+      ],
+      "en": [
+        "Ankhesenamun was Tutankhamun’s wife. A small painted box in his tomb may preserve a clue about the pair.",
+        "Inside, Howard Carter found two balls of hair wrapped in fabric. The hair may have belonged to the king and queen, but this is only a possibility."
+      ],
+      "ar": [
+        "كانت عنخ إس إن آمون زوجة توت عنخ آمون. وقد تحمل علبة صغيرة مزخرفة من مقبرته دليلاً عن الزوجين.",
+        "وجد هوارد كارتر في العلبة كرتين من الشعر الملفوف بالقماش. وربما كان الشعر يخص الملك والملكة، لكن ذلك مجرد احتمال."
+      ]
+    },
+    "jars": {
+      "source": "glossary",
+      "aliases": [
+        "canopic jar",
+        "canopic jars",
+        "كانوبية",
+        "الأواني الكانوبية"
+      ],
+      "en": [
+        "Canopic jars held organs removed when a body was prepared for burial.",
+        "A set had four jars, one each for the stomach, lungs, liver and intestines."
+      ],
+      "ar": [
+        "الأواني الكانوبية أوعية حُفظت فيها أعضاء أُخرجت من الجسد عند تجهيزه للدفن.",
+        "تألفت المجموعة من أربعة أوعية خُصّصت للمعدة والرئتين والكبد والأمعاء."
+      ]
+    },
+    "ka": {
+      "source": "glossary",
+      "aliases": [
+        "ka",
+        "كا",
+        "الكا"
+      ],
+      "en": [
+        "Ancient Egyptians used the word ka for a person’s life force. They believed it continued to exist after death.",
+        "Look for two arms reaching up. They form the sign for ka."
+      ],
+      "ar": [
+        "استخدم المصريون القدماء كلمة «كا» للدلالة على قوة الحياة لدى الإنسان. واعتقدوا أنها تستمر بعد الموت.",
+        "ابحث عن ذراعين مرفوعتين، فهما تشكّلان علامة «كا»."
+      ]
+    },
+    "ba": {
+      "source": "glossary",
+      "aliases": [
+        "ba",
+        "با",
+        "البا"
+      ],
+      "en": [
+        "The ba was a part of a person’s spirit. Ancient Egyptians believed it could leave the tomb and move around.",
+        "Artists pictured it as a bird with a human head."
+      ],
+      "ar": [
+        "البا جزء من روح الإنسان. واعتقد المصريون القدماء أنها تستطيع مغادرة المقبرة والتجول.",
+        "صوّرها الفنانون على هيئة طائر برأس إنسان."
+      ]
+    },
+    "faience": {
+      "source": "glossary",
+      "aliases": [
+        "faience",
+        "فاينس",
+        "القيشاني"
+      ],
+      "en": [
+        "Egyptian faience was made from a paste of ground quartz. It often looks blue-green.",
+        "Craftspeople shaped it by hand or with a mould, then heated it to make it hard."
+      ],
+      "ar": [
+        "الفاينس المصري مادة تُصنع من عجينة الكوارتز المطحون. وغالباً ما يبدو لونه أزرق مائلاً إلى الأخضر.",
+        "شكّله الحرفيون باليد أو باستخدام قالب، ثم سخّنوه حتى أصبح صلباً."
+      ]
+    },
+    "diademMask": {
+      "source": "shabti",
+      "aliases": [
+        "nemes",
+        "headcloth",
+        "نمس",
+        "غطاء الرأس"
+      ],
+      "en": [
+        "At the top of Tutankhamun’s mask, a cobra called a uraeus sits next to a vulture. The striped royal headcloth is called a nemes.",
+        "That pair of emblems became a feature of royal headwear in the New Kingdom. You can also see them on a small figure of Ramesses VI."
+      ],
+      "ar": [
+        "في أعلى قناع توت عنخ آمون تظهر حية كوبرا تُسمّى الصلّ الملكي بجوار نسر. ويُعرف غطاء الرأس الملكي المخطّط باسم النمس.",
+        "ظهر هذا الجمع بين الرمزين على أغطية الرأس الملكية في الدولة الحديثة. ويمكن رؤيته أيضاً على تمثال صغير لرمسيس السادس."
+      ]
+    },
+    "timeline": {
+      "source": "timeline",
+      "aliases": [
+        "timeline",
+        "old kingdom",
+        "middle kingdom",
+        "new kingdom",
+        "egyptian history",
+        "الدولة القديمة",
+        "الدولة الوسطى",
+        "الدولة الحديثة",
+        "تاريخ مصر",
+        "تسلسل زمني"
+      ],
+      "en": [
+        "Egypt’s story spans thousands of years. Upper and Lower Egypt became one kingdom around 3100 BCE. Historians call three later periods the Old, Middle and New Kingdoms.",
+        "The great pyramids at Giza date to the Old Kingdom. By the time Tutankhamun and Ramesses II ruled in the New Kingdom, the pyramids were already over a thousand years old."
+      ],
+      "ar": [
+        "يمتد تاريخ مصر آلاف السنين. اتحدت مصر العليا والسفلى في مملكة واحدة نحو عام 3100 قبل الميلاد. ويسمّي المؤرخون ثلاث فترات لاحقة الدولة القديمة والوسطى والحديثة.",
+        "بُنيت أهرامات الجيزة الكبرى في عصر الدولة القديمة. وعندما حكم توت عنخ آمون ورمسيس الثاني في الدولة الحديثة كان قد مرّ على بناء الأهرامات أكثر من ألف سنة."
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+**
+!environment.yml
+!requirements.txt
+!server/
+!server/*.py
+!server/*.json
+!web/
+!web/dist/
+!web/dist/**
+**/__pycache__/
+**/.env
+**/*.db*
