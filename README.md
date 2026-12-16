@@ -19,17 +19,6 @@ Ankhora, called **GEM Quest** in the app, is a bilingual museum adventure inspir
 - **Play 120 challenges.** Earn XP and badges as you answer questions and complete quests.
 - **Ask the guide.** Get answers with historical sources in either language. OpenRouter can assist with replies when configured.
 
-## تشغيل سريع على ويندوز
-
-1. فكّ ضغط الملف كاملًا لو بتبدأ من نسخة ZIP، وافتح **Start GEM Quest.cmd**. لازم يكون Conda موجود. أول تشغيل على جهاز جديد بيحتاج إنترنت لتنزيل المكتبات.
-2. افتح العنوان اللي بيظهر في النافذة، عادةً [127.0.0.1:8787](http://127.0.0.1:8787/). اضغط على علامة الكرة الأرضية لاختيار العربية.
-3. اختار **تخصيص**، حدّد الموضوع والوقت والصعوبة، وبعدها **تخطيط ذكي** لمعاينة المحطات أو **ابدأ المغامرة** للدخول مباشرة.
-4. اختار **استكشف بدون كاميرا** أو امسح رمز المحطة من [ورقة التجربة](web/public/markers.pdf). الرموز دي خاصة بالتجربة. اتّبع تعليمات التصوير في المتحف.
-5. استخدم **المرشد الذكي** للأسئلة، و**مغامراتي** لمتابعة النقاط والمكافآت. لإنهاء السيرفر اللي شغلته في نافذة الأوامر اضغط Ctrl+C.
-
-في **رموز التجربة** من **استكشف** أو **مسح** هتلاقي ٤ مجموعات، كل واحدة فيها ٨ بطاقات. اختار المجموعة واضغط **العب هذه الصفحة** ثم **ابدأ الصفحة** للمشي بترتيب الورقة. في مغامرة شغالة، استخدم **امسح أي رمز** لو حابب تستكشف بطاقة خارج الترتيب. تقدر تفتح [عارض الرموز](web/public/markers.html) على جهاز تاني وتدور بالاسم أو برقم البطاقة، مثلًا ٢٥ لعين حورس.
-
-لو بتستخدم نسخة ZIP، انسخ `.env.example` لملف اسمه `.env` داخل مجلد المشروع وحط مفتاح OpenRouter في `GEM_LLM_KEY`. لو سيبته فاضي، هتقدر تستخدم التخطيط والإجابات المحلية. متشاركش ملف المفتاح ولا مجلد البيانات مع حد.
 
 ## Windows quick start
 
@@ -42,7 +31,7 @@ The packaged build needs no Node install. The first setup needs internet access 
 - **Discover → Customize** lets you choose one of five themes, 15–120 minutes, and three starting difficulties. **Plan with AI** shows an editable route preview. **Start quest** also works directly with the local planner.
 - **Profile** sets the display name, age group, interests, default duration and difficulty. Use the globe to switch between Arabic and English, including during a mission.
 - **Scan marker** reads a code from [the 32 demo cards](web/public/markers.pdf). Print them or open the [standalone viewer](web/public/markers.html) on another screen. Search by name or number in either language. The default quest starts at the mask, card 04. Tap Story, Details or Clue on the camera overlay. **Explore without camera** opens the same educational content. A manual check-in is recorded separately from a scan.
-- **Discover or Scan → Demo markers** has four sheets of eight cards each. Select **Play this sheet** to follow the printed order. Cards 01–08 keep their original codes. Cards 09–16 cover Tutankhamun’s treasures, 17–24 the stairs and galleries, and 25–32 virtual symbol lessons. During a quest, use **Scan any marker** to explore another card without changing your route.
+- **Discover or Scan → Demo markers** has four sheets of eight cards each. Select **Play this sheet**, then **Start sheet**, to follow the printed order. Cards 01–08 keep their original codes. Cards 09–16 cover Tutankhamun’s treasures, 17–24 the stairs and galleries, and 25–32 virtual symbol lessons. During a quest, use **Scan any marker** to explore another card without changing your route.
 - **AI guide** accepts English and Arabic. Try “Who was Tutankhamun?” and then “Who found his tomb?” Expand Sources to check the answer. The Listen control uses browser speech synthesis when a suitable voice is available.
 - **My quests** shows your XP, level, seven possible badges, visited objects and completed routes. A correct answer earns 25 XP plus 5 for a first attempt. Finishing adds 20 XP or 25 for a daily challenge. Daily challenges use Cairo time. Starting one pauses an ordinary quest. Choose Resume to return. A new ordinary quest replaces any unfinished route, preserving earned XP.
 - **Discover → View all → Saved** lists bookmarks on this browser. The guest history and profile live on the server. Guest cookies expire after 30 days.
