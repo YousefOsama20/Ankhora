@@ -1,6 +1,23 @@
+<p align="center">
+  <img src="web/public/icon-192.png" alt="Ankhora's gold pyramid app logo" width="96" height="96">
+</p>
+
 # Ankhora
 
-Ankhora (in-app name **GEM Quest**) is an independent, bilingual museum adventure for the Grand Egyptian Museum. This hackathon MVP runs in a mobile or desktop browser. A FastAPI server serves the compiled React app and stores visitor progress.
+Ankhora, called **GEM Quest** in the app, is a bilingual museum adventure inspired by the Grand Egyptian Museum. Plan a route, scan QR markers to uncover exhibit stories, and solve challenges in Arabic or English.
+
+[Windows quick start](#windows-quick-start) · [Demo marker PDF](web/public/markers.pdf) · [Development](#development)
+
+## App preview
+
+![The Discover screen showing the Treasures of Tutankhamun quest and four themed adventures](docs/screenshots/discover.webp)
+
+## What you can do
+
+- **Plan a visit.** Choose a theme, duration, and difficulty to build an exhibit route.
+- **Explore 32 demo markers.** Scan printed cards, display them on a second screen, or open the exhibit stories without a camera.
+- **Play 120 challenges.** Earn XP and badges as you answer questions and complete quests.
+- **Ask the guide.** Get answers with historical sources in either language. OpenRouter can assist with replies when configured.
 
 ## تشغيل سريع على ويندوز
 
