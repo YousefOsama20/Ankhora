@@ -1,4 +1,4 @@
-"""Local launcher. Use Start GEM Quest.cmd or run inside Conda's gem-quest environment."""
+"""Local launcher. Use Start Ankhora.cmd or run inside Conda's gem-quest environment."""
 
 import argparse
 import errno
@@ -43,8 +43,8 @@ def check_runtime():
     packages = ("fastapi", "uvicorn", "pydantic", "sqlalchemy", "dotenv", "httpx", "tzdata", "psycopg")
     if any(importlib.util.find_spec(pkg) is None for pkg in packages):
         if Path(sys.prefix).name.lower() != ENV or not (Path(sys.prefix) / "conda-meta").is_dir():
-            raise SystemExit("Run Start GEM Quest.cmd to install the dependencies in Conda.")
-        print("Installing GEM Quest dependencies...", flush=True)
+            raise SystemExit("Run Start Ankhora.cmd to install the dependencies in Conda.")
+        print("Installing Ankhora dependencies...", flush=True)
         subprocess.run([sys.executable, "-Es", "-m", "pip", "install", "-r", "requirements.txt"], check=True)
 
 
@@ -84,7 +84,7 @@ def launch(browser):
                     raise
                 if not same_app(port):
                     continue
-                print(f"GEM Quest is already running at {url}", flush=True)
+                print(f"Ankhora is already running at {url}", flush=True)
                 if browser:
                     webbrowser.open(url)
                 return
@@ -94,7 +94,7 @@ def launch(browser):
             class LocalServer(uvicorn.Server):
                 async def startup(self, sockets=None):
                     await super().startup(sockets=sockets)
-                    print(f"Open {url}  |  Press Ctrl+C here to stop GEM Quest.", flush=True)
+                    print(f"Open {url}  |  Press Ctrl+C here to stop Ankhora.", flush=True)
                     if browser:
                         threading.Thread(target=webbrowser.open, args=(url,), daemon=True).start()
 
@@ -106,7 +106,7 @@ def launch(browser):
 
 if __name__ == "__main__":
     os.chdir(ROOT)
-    parser = argparse.ArgumentParser(description="Start the local GEM Quest app.")
+    parser = argparse.ArgumentParser(description="Start the local Ankhora app.")
     parser.add_argument("--no-browser", action="store_true", help="Print the address without opening a browser.")
     parser.add_argument("--ensure-env", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()

@@ -1,3 +1,4 @@
+import { personalKey } from './router'
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import {
   ArrowRight,
@@ -76,9 +77,9 @@ export const meta: Record<
     level: 'easy',
   },
 }
-export const photos = (id: string) => '/images/' + id + '.webp'
+export const photos = (id: string) => './images/' + id + '.webp'
 export const cardNumber = (number: number) => String(number).padStart(2, '0')
-export const viewer = (lang: Lang, key?: string) => '/markers.html?lang=' + lang + (key ? '#' + key : '')
+export const viewer = (lang: Lang, key?: string) => './markers.html?lang=' + lang + (key ? '#' + key : '')
 export const mapUrl = 'https://www.gem-pulse.com/gemdc/GEM_Visitor_Guide_English.pdf#page=10'
 export const missionCount = (minutes: number) => Math.min(8, 1 + minutes / 15)
 export const active = (s: State) => (s.quest?.completedAt ? null : s.quest)
@@ -107,12 +108,18 @@ export type Controls = {
 export const Context = createContext<Controls>(null!)
 export const useApp = () => useContext(Context)
 export async function api<T>(path: string, data: unknown = {}): Promise<T> {
+  if (import.meta.env.MODE === 'pages') {
+    const { visitorRequest } = await import('./visitor')
+    return visitorRequest(path, data) as T
+  }
   const controller = new AbortController()
   const timer = setTimeout(() => controller.abort(), ['guide', 'ai-plan'].includes(path) ? 45000 : 15000)
   try {
     const res = await fetch('/api/' + path, {
       method: 'POST',
       headers: {
+        ...(window.isSecureContext && personalKey() && ['guide', 'ai-plan'].includes(path)
+          ? { 'X-OpenRouter-Key': personalKey() } : {}),
         'Content-Type': 'application/json',
         'Accept-Language': document.documentElement.lang || 'en',
       },

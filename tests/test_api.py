@@ -270,3 +270,28 @@ def test_all_printed_cards_unlock_their_own_challenges(client):
     post(client, "quests", 422, **PLAN, sheet=5)
     post(client, "quests", 422, **PLAN, sheet=1, route=["mask"])
     post(client, "quests", 422, **{**PLAN, "daily": True}, sheet=1)
+
+
+def test_openrouter_key_is_scoped_to_one_request(client, monkeypatch):
+    import httpx
+
+    calls = []
+    def mock_provider(url, **kwargs):
+        calls.append(kwargs["headers"]["Authorization"])
+        return httpx.Response(200, request=httpx.Request("POST", url),
+                              json={"choices": [{"message": {"content": '{"order":[0]}'}}]})
+
+    monkeypatch.delenv("GEM_LLM_URL", raising=False)
+    monkeypatch.delenv("GEM_LLM_MODEL", raising=False)
+    monkeypatch.setenv("OPENROUTER_API_KEY", "sk-or-v1-" + "e" * 64)
+    monkeypatch.setenv("GEM_LLM_KEY", "sk-or-v1-" + "f" * 64)
+    monkeypatch.setattr(httpx, "post", mock_provider)
+    post(client, "session")
+    for suffix in ("a", "b"):
+        key = "sk-or-v1-" + suffix * 64
+        response = client.post("/api/guide", headers={"X-OpenRouter-Key": key},
+                               json={"question": "Who was Tutankhamun?"})
+        assert response.json()["mode"] == "llm"
+        assert key not in response.text
+        assert post(client, "guide", question="Who was Tutankhamun?")["mode"] == "local"
+    assert calls == ["Bearer sk-or-v1-" + digit * 64 for digit in ("a", "b")]

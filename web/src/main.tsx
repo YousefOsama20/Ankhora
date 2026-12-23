@@ -1,3 +1,4 @@
+import { setPersonalKey } from './router'
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { createRoot } from 'react-dom/client'
@@ -43,7 +44,7 @@ function Brand() {
         </g>
       </svg>
       <span>
-        GEM <em>Quest</em>
+        Ankh<em>ora</em>
       </span>
     </span>
   )
@@ -60,7 +61,7 @@ function Header() {
   return (
     <header>
       <div className="shell bar">
-        <button aria-label="GEM Quest" className="home" onClick={() => go('discover')}>
+        <button aria-label="Ankhora" className="home" onClick={() => go('discover')}>
           <Brand />
         </button>
         <nav>
@@ -168,9 +169,11 @@ function Main({ initial }: { initial: State }) {
       }
       if (['login', 'logout', 'register'].includes(path)) {
         try {
+          setPersonalKey('')
           localStorage.removeItem('gem.saved.guest')
         } catch {}
       }
+      if (state.profile.age === "child") setPersonalKey("")
       assign(state)
       return state
     } catch (error) {
@@ -223,11 +226,11 @@ function Main({ initial }: { initial: State }) {
             {t('Museum map', 'خريطة المتحف')}
           </a>
           <i />
-          <a href={'/markers.html?lang=' + lang} target="_blank" rel="noreferrer">
+          <a href={'./markers.html?lang=' + lang} target="_blank" rel="noreferrer">
             {t('Demo markers', 'رموز التجربة')}
           </a>
           <i />
-          <a href="/markers.pdf" target="_blank" rel="noreferrer">
+          <a href="./markers.pdf" target="_blank" rel="noreferrer">
             {t('Print PDF', 'طباعة PDF')}
           </a>
         </div>

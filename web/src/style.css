@@ -2358,3 +2358,8 @@ html[dir='rtl'] {
     padding: 8px 10px;
   }
 }
+
+.router-setup { border: 1px solid #efc67c42; }
+.router-setup b { color: #f4d29a; }
+.router-setup input { width: 100%; margin: 10px 0 16px; }
+.router-setup p { max-width: 70ch; }

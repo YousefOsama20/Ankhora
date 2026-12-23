@@ -4,9 +4,9 @@
 
 # Ankhora
 
-Ankhora, called **GEM Quest** in the app, is a bilingual museum adventure inspired by the Grand Egyptian Museum. Plan a route, scan QR markers to uncover exhibit stories, and solve challenges in Arabic or English.
+Ankhora is a bilingual museum adventure inspired by the Grand Egyptian Museum. Plan a route, scan QR markers to uncover exhibit stories, and solve challenges in Arabic or English.
 
-[Windows quick start](#windows-quick-start) · [Demo marker PDF](web/public/markers.pdf) · [Development](#development)
+[**Launch Ankhora**](https://yousefosama20.github.io/Ankhora/) · [Windows quick start](#windows-quick-start) · [Demo marker PDF](web/public/markers.pdf) · [Development](#development)
 
 ## App preview
 
@@ -20,15 +20,21 @@ Ankhora, called **GEM Quest** in the app, is a bilingual museum adventure inspir
 - **Ask the guide.** Get answers with historical sources in either language. OpenRouter can assist with replies when configured.
 
 
+## Play in your browser
+
+Open [Ankhora](https://yousefosama20.github.io/Ankhora/) on a phone or computer and choose **Start quest**. Use **Explore without camera**, scan a [demo card](https://yousefosama20.github.io/Ankhora/markers.html?lang=en) displayed on another screen, or choose **Read QR from a photo** to open a saved card. Card 04 unlocks Tutankhamun’s mask.
+
+The public edition stores progress in this browser on this device. Choose the local server edition below for visitor accounts, database persistence and the full Python planner and guide.
+
 ## Windows quick start
 
-Double-click **Start GEM Quest.cmd** in the extracted project. It finds Conda, creates the `gem-quest` environment on first use if missing, and starts the site on [localhost](http://127.0.0.1:8787/). Use the actual address printed if port 8787 is busy. The launcher reuses a matching running server. Keep its console open while playing. Press Ctrl+C in that console to stop it. Reload the page after web changes. Stop and restart the server after Python, content or configuration changes.
+Double-click **Start Ankhora.cmd** in the extracted project. It finds Conda, creates the `gem-quest` environment on first use if missing, and starts the site on [localhost](http://127.0.0.1:8787/). Use the actual address printed if port 8787 is busy. The launcher reuses a matching running server. Keep its console open while playing. Press Ctrl+C in that console to stop it. Reload the page after web changes. Stop and restart the server after Python, content or configuration changes.
 
 The packaged build needs no Node install. The first setup needs internet access to install dependencies. The core visit and the local guide work without internet while the server is running. Closing the browser does not erase progress. Keep the same site address and browser profile for guest access. Register before clearing cookies to retain access to a guest journey. Signing in to an existing account replaces the guest session.
 
 ## A short demo
 
-- **Discover → Customize** lets you choose one of five themes, 15–120 minutes, and three starting difficulties. **Plan with AI** shows an editable route preview. **Start quest** also works directly with the local planner.
+- **Discover → Customize** lets you choose one of five themes, 15–120 minutes, and three starting difficulties. **Preview route** (or **Plan with AI** with a personal key) shows an editable route preview. **Start quest** also works directly with the local planner.
 - **Profile** sets the display name, age group, interests, default duration and difficulty. Use the globe to switch between Arabic and English, including during a mission.
 - **Scan marker** reads a code from [the 32 demo cards](web/public/markers.pdf). Print them or open the [standalone viewer](web/public/markers.html) on another screen. Search by name or number in either language. The default quest starts at the mask, card 04. Tap Story, Details or Clue on the camera overlay. **Explore without camera** opens the same educational content. A manual check-in is recorded separately from a scan.
 - **Discover or Scan → Demo markers** has four sheets of eight cards each. Select **Play this sheet**, then **Start sheet**, to follow the printed order. Cards 01–08 keep their original codes. Cards 09–16 cover Tutankhamun’s treasures, 17–24 the stairs and galleries, and 25–32 virtual symbol lessons. During a quest, use **Scan any marker** to explore another card without changing your route.
@@ -38,9 +44,11 @@ The packaged build needs no Node install. The first setup needs internet access 
 
 ## Optional OpenRouter connection
 
-Use the private `.env` next to this README. The ZIP contains only the blank template. To set up a separate installation, copy `.env.example` once, set `GEM_LLM_KEY` to your own [OpenRouter key](https://openrouter.ai/settings/keys) and restart. Keep keys out of client code and Git. The preset uses [Meta Muse Ember 1.1 Free](https://openrouter.ai/meta/muse-ember-1.1:free). Only explicit `:free` models are accepted at the OpenRouter endpoint. The server sets zero price ceilings, disables paid fallback, and returns local results on provider errors or rate limits.
+During first use, select **Add my API key**, paste your own [OpenRouter key](https://openrouter.ai/settings/keys) and choose **Use in this tab**. Select **Skip** to use the local guide. The same controls are in **Profile**. Reloading the page, closing the tab or choosing **Remove key** clears the key. Signing in or out also clears the key.
 
-The local planner ranks 32 curated stops by theme, duration, interests, age and previous answers. For optional AI planning it proposes up to three valid routes, then sends their public descriptions, theme, interest categories, difficulty and minutes for selection. No visitor name, email or past answers are sent. Children and routes with a single possible selection stay local. The backend validates the route again before starting.
+The public edition sends eligible requests directly to OpenRouter. The installed edition passes the key to the local server for each guide or planner request. Each visitor supplies their own key. The default model is [INTELLECT-4 Free](https://openrouter.ai/prime-intellect/intellect-4:free) with zero price ceilings and local fallback.
+
+The server planner ranks 32 curated stops by theme, duration, interests, age and previous answers. For optional AI planning it proposes up to three valid routes, then sends their public descriptions, theme, interest categories, difficulty and minutes for selection. No visitor name, email or past answers are sent. Children and routes with a single possible selection stay local. The backend validates the route again before starting.
 
 The guide retrieves passages from 32 exhibit entries and 43 additional topics. The model can select approved passages to answer eligible questions. The server rejects invalid choices. The app labels local and model-assisted results. See [guide behavior and data handling](docs/guide.md). The server does not store chat history. Avoid entering personal information into questions.
 
@@ -50,7 +58,7 @@ The guide retrieves passages from 32 exhibit entries and 43 additional topics. T
 - The codes are project markers. The camera decodes them on the device, then positions an annotation over the feed. It does not identify arbitrary objects or translate arbitrary inscriptions. Ten signs have lessons, including the ankh, the scarab and the eight cards in the virtual Symbol studio.
 - The artwork includes AI-generated illustrations and typeset hieroglyphs. Use the linked historical sources for evidence. Gallery directions and the [visitor map](https://www.gem-pulse.com/gemdc/GEM_Visitor_Guide_English.pdf#page=10) provide orientation. Check [museum rules](https://tickets.gem.eg/?hl=en-US) and posted signs before using a camera. Duration is a target, not a walk-time guarantee.
 - Group quests, live indoor positioning, a public leaderboard, and cloud synchronization across separate server installations are outside this build. Installing a home-screen shortcut still requires access to the server.
-- Use the Windows launcher for this PC. A phone needs the app hosted on a reachable HTTPS origin, or a localhost tunnel for development. A phone’s own 127.0.0.1 points to the phone. Use HTTPS for shared installations. Do not expose the development server directly to the internet.
+- For a self-hosted server, a phone needs the app hosted on a reachable HTTPS origin, or a localhost tunnel for development. A phone’s own 127.0.0.1 points to the phone. Use HTTPS for shared installations. Do not expose the development server directly to the internet.
 
 ## Development
 
@@ -82,6 +90,8 @@ Rebuild after frontend edits with Node 24 and npm. Vite proxies local API reques
 cd web
 npm ci
 npm run build
+# Public visitor edition in web/pages
+npm run build:pages
 # Optional live client development
 npm run dev
 ```
@@ -94,4 +104,4 @@ npm install --prefix tools --no-save --no-package-lock playwright-core@1.66.0
 node tools/smoke.mjs
 ```
 
-To regenerate the QR PDF and its standalone on-screen viewer, install the optional dependencies with `python -m pip install -r tools/requirements.txt`, run `python tools/markers.py` and rebuild the frontend. The included Dockerfile uses the compiled client and a Conda environment. Persist the container's `/app/data` volume and pass secrets at runtime only. The optional GitHub workflow builds and tests on push or pull request. It does not deploy or publish anything.
+To regenerate the QR PDF and its standalone on-screen viewer, install the optional dependencies with `python -m pip install -r tools/requirements.txt`, run `python tools/markers.py` and rebuild the frontend. The included Dockerfile uses the compiled client and a Conda environment. Persist the container's `/app/data` volume and configure the database at runtime. The optional GitHub workflow builds and tests on push or pull request. It does not deploy or publish anything.

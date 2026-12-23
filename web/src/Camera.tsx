@@ -125,7 +125,7 @@ export function Camera({
               <span>
                 {status === 'starting'
                   ? t('Opening camera…', 'جارٍ تشغيل الكاميرا…')
-                  : t('Center a GEM Quest QR code', 'وجّه الكاميرا لرمز المغامرة')}
+                  : t('Center an Ankhora QR code', 'وجّه الكاميرا لرمز المغامرة')}
               </span>
             </div>
           ) : (

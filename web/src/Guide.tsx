@@ -1,3 +1,4 @@
+import { personalKey } from './router'
 import { useEffect, useRef, useState } from 'react'
 import { ArrowUp, BookOpen, MapPin, MessageCirclePlus, Sparkles } from 'lucide-react'
 import { active, api, Back, current, Listen, photos, Sources, useApp } from './shared'
@@ -150,9 +151,9 @@ export function Guide({ focus }: { focus?: string }) {
             </button>
           </form>
           <small>
-            {t(
-              'With a provider configured, eligible questions and reference excerpts may be sent to it. Avoid personal details.',
-              'عند إعداد مزوّد خارجي قد يتم إرسال السؤال ومقتطفات من المصادر إليه. تجنّب البيانات الشخصية.',
+            {personalKey() ? t('Personal key enabled. Avoid sharing personal details.', 'مفتاحك مفعّل. تجنب مشاركة المعلومات الشخصية.') : t(
+              'Add your own OpenRouter key in Profile for AI assistance. Avoid personal details.',
+              'للمساعدة الذكية أضف مفتاح OpenRouter الخاص بك من ملفك الشخصي. تجنب البيانات الشخصية.',
             )}
           </small>
         </div>

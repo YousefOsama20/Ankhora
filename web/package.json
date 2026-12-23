@@ -4,6 +4,7 @@
   "description": "",
   "scripts": {
     "build": "tsc --noEmit && vite build",
+    "build:pages": "tsc --noEmit && vite build --mode pages --base ./ --outDir pages",
     "dev": "vite"
   },
   "type": "module",

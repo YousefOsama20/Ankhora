@@ -1,0 +1,153 @@
+{
+  "themes": {
+    "pharaohs": [
+      "mask",
+      "throne",
+      "anubis",
+      "scarab"
+    ],
+    "mythology": [
+      "anubis",
+      "scarab",
+      "ankh",
+      "mask"
+    ],
+    "archaeology": [
+      "boat",
+      "obelisk",
+      "ramesses",
+      "throne"
+    ],
+    "symbols": [
+      "ankh",
+      "scarab",
+      "obelisk",
+      "anubis"
+    ],
+    "life": [
+      "throne",
+      "boat",
+      "ankh",
+      "ramesses"
+    ]
+  },
+  "labels": {
+    "mask": "mask|burial mask|golden mask|death mask|blue stripes|قناع|قناع ذهبي",
+    "throne": "throne|chair|backrest|seat|عرش|كرسي|مسند",
+    "ramesses": "ramesses|ramses|rameses|ramsis|ramesses ii|ramses ii|colossus|giant statue|statue|memphis|ptah|khaemwaset|bintanath|منف|بتاح|خع إم واست|بنت عنات|تمثال رمسيس|رمسيس|رعمسيس|تمثال ضخم",
+    "ankh": "ankh|symbol of life|key of life|رمز الحياة|djehutymose|عنخ|مفتاح الحياة|علامة الحياة|جحوتي مس",
+    "anubis": "anubis|anubis shrine|jackal|jackal god|shrine|انوبيس|انوبس|ابن اوى|مقصورة",
+    "obelisk": "obelisk|hanging obelisk|tanis|مسلة|مسلة معلقة|صان الحجر|تانيس",
+    "boat": "boat|boats|ship|solar barque|solar bark|مركب|مراكب|سفينة|قارب",
+    "scarab": "scarab|scarabs|beetle|khepri|kheper|جعران|جعارين|خنفساء|خبري|خبر",
+    "senet": "senet|senet game|سينت|السنت|لعبة سنت",
+    "cup": "lotus chalice|tutankhamun’s cup|كأس توت عنخ آمون",
+    "sandals": "sandals|gold shoes|صندل|صندلين|صندلان|نعلين",
+    "headrest": "headrest|head rest|مسند الرأس|مسند رأس",
+    "fan": "fan|مروحة",
+    "canopic": "canopic shrine|canopic chest|المقصورة الكانوبية",
+    "coffin": "outer coffin|coffin|التابوت",
+    "bed": "funerary bed|model bed|سرير جنائزي|سرير",
+    "hatshepsut": "statue of hatshepsut|تمثال حتشبسوت",
+    "sphinx": "sphinx of amenemhat|amenemhat iii|أبو الهول لأمنمحات|أمنمحات الثالث",
+    "doorway": "doorway|amenemhat i|بوابة|أمنمحات الأول",
+    "sekhmet": "sekhmet|sakhmet|سخمت",
+    "beaker": "beaker|إناء نيلي|الكأس الفخاري",
+    "chair": "hetepheres|sedan chair|carrying chair|حتب حرس|محفة",
+    "mitri": "mitri|متري",
+    "lapis": "lapis necklace|blue beads|قلادة لازورد|قلادة الطود",
+    "wedjat": "wedjat|udjat|wadjet eye|وجات|أوجات",
+    "djed": "djed|djed column|دجد|جد",
+    "tyet": "tyet|tit knot|tjet|عقدة إيزيس|تيت",
+    "shen": "shen|shen circle|شن",
+    "lotus": "water lily|lotus|لوتس|زنبق الماء",
+    "papyrus": "papyrus sign|wadj|رمز البردي|علامة البردي",
+    "feather": "maat’s feather|feather|ريشة"
+  },
+  "badges": [
+    {
+      "id": "explorer",
+      "name": {
+        "en": "Museum Adventurer",
+        "ar": "مغامر المتحف"
+      },
+      "description": {
+        "en": "Complete your first quest.",
+        "ar": "أكمل رحلتك الأولى."
+      },
+      "earnedAt": null
+    },
+    {
+      "id": "pharaoh",
+      "name": {
+        "en": "Pharaoh Explorer",
+        "ar": "مستكشف الفراعنة"
+      },
+      "description": {
+        "en": "Solve the mask and throne challenges.",
+        "ar": "حلّ تحدّيَي القناع والعرش."
+      },
+      "earnedAt": null
+    },
+    {
+      "id": "glyph",
+      "name": {
+        "en": "Hieroglyphic Detective",
+        "ar": "محقق الهيروغليفية"
+      },
+      "description": {
+        "en": "Solve the ankh and scarab challenges.",
+        "ar": "حلّ تحدّيَي العنخ والجعران."
+      },
+      "earnedAt": null
+    },
+    {
+      "id": "scholar",
+      "name": {
+        "en": "Keen Observer",
+        "ar": "دقيق الملاحظة"
+      },
+      "description": {
+        "en": "Get three answers right on your first try.",
+        "ar": "أجب عن ثلاثة أسئلة من أول محاولة."
+      },
+      "earnedAt": null
+    },
+    {
+      "id": "archaeologist",
+      "name": {
+        "en": "Master Archaeologist",
+        "ar": "عالم آثار متمرس"
+      },
+      "description": {
+        "en": "Solve all eight original stops.",
+        "ar": "حلّ تحديات المحطات الثماني الأصلية."
+      },
+      "earnedAt": null
+    },
+    {
+      "id": "collector",
+      "name": {
+        "en": "Keeper of the Collection",
+        "ar": "أمين المجموعة"
+      },
+      "description": {
+        "en": "Solve every stop on all four sheets.",
+        "ar": "حلّ تحديات كل المحطات في الصفحات الأربع."
+      },
+      "earnedAt": null
+    },
+    {
+      "id": "daily",
+      "name": {
+        "en": "Daily Discoverer",
+        "ar": "مستكشف اليوم"
+      },
+      "description": {
+        "en": "Complete a daily discovery.",
+        "ar": "أكمل اكتشاف اليوم."
+      },
+      "earnedAt": null
+    }
+  ]
+}

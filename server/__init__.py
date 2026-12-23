@@ -1,1 +1,1 @@
-"""GEM Quest visitor API."""
+"""Ankhora visitor API."""

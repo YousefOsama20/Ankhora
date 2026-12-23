@@ -1,4 +1,4 @@
-name: Verify GEM Quest
+name: Verify Ankhora
 on: [push, pull_request]
 permissions:
   contents: read

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0a121c">
-<title>GEM Quest · رموز التجربة</title>
+<title>Ankhora · رموز التجربة</title>
 <style>
 *{box-sizing:border-box}body{background:#09111b;color:#fcf8f0;font:16px/1.6 "Segoe UI",Tahoma,Arial,sans-serif;margin:0}
 main{max-width:1020px;width:93%;margin:0 auto;padding:18px 0 26px}
@@ -56,7 +56,7 @@ input::placeholder{color:#a6b3c5}
 </style>
 </head>
 <body><main>
-<header><div class="brand" dir="ltr"><svg viewBox="0 0 62 46" width="44" height="38" aria-hidden="true"><circle cx="40" cy="8" r="4.4" fill="#efc378"/><path stroke="#efc378" stroke-width="2" stroke-linejoin="round" fill="none" d="M2 39 26 3 49 39H2ZM14 39 29 17 44 39M26 3 29 17M34 16 38 11 60 39H49M7 32H19M22 39 32 24 38 39M43 19 55 39"/></svg><div>GEM <span>Quest</span></div></div><button id="lang">English</button></header>
+<header><div class="brand" dir="ltr"><svg viewBox="0 0 62 46" width="44" height="38" aria-hidden="true"><circle cx="40" cy="8" r="4.4" fill="#efc378"/><path stroke="#efc378" stroke-width="2" stroke-linejoin="round" fill="none" d="M2 39 26 3 49 39H2ZM14 39 29 17 44 39M26 3 29 17M34 16 38 11 60 39H49M7 32H19M22 39 32 24 38 39M43 19 55 39"/></svg><div>Ankh<span>ora</span></div></div><button id="lang">English</button></header>
 <h1><span id="title"></span><em id="total"></em></h1>
 <nav id="pages"></nav>
 <div class="grid"><div>
@@ -118,7 +118,7 @@ function init(){
  el('search').placeholder=txt('بحث بالاسم أو رقم البطاقة','Search by name or card number')
  el('search').setAttribute('aria-label',el('search').placeholder)
  el('empty').textContent=txt('لم نجد بطاقة بهذا الاسم أو الرقم.','No matching cards.')
- el('help').textContent=txt('افتح الماسح في تطبيق GEM Quest على جهاز آخر وامسح الرمز.','Use Scan in GEM Quest on another device to read this code.')
+ el('help').textContent=txt('افتح الماسح في تطبيق Ankhora على جهاز آخر وامسح الرمز.','Use Scan in Ankhora on another device to read this code.')
  el('prev').textContent=txt('→ السابق','← Previous')
  el('next').textContent=txt('التالي ←','Next →')
  el('pages').replaceChildren()

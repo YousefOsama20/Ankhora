@@ -218,7 +218,7 @@ export function Plan({ plan, personal }: { plan: Topic; personal?: boolean }) {
               <Sparkles />
               {planning
                 ? t('Planning…', 'جارٍ التخطيط…')
-                : s.profile.age === 'child'
+                : !personalKey() || s.profile.age === 'child'
                   ? t('Preview route', 'عرض المسار')
                   : t('Plan with AI', 'تخطيط ذكي')}
             </button>
@@ -232,6 +232,9 @@ export function Plan({ plan, personal }: { plan: Topic; personal?: boolean }) {
     </Dialog>
   )
 }
+
+import { personalKey } from './router'
+import { KeySetup } from './KeySetup'
 
 export function ProfileForm() {
   const { s, lang, t, busy, update, open, toast, go } = useApp()
@@ -253,7 +256,9 @@ export function ProfileForm() {
           {s.guest ? t('Guest explorer', 'زائر') : s.email}
         </div>
         <h2>{t('Your profile', 'ملفك الشخصي')}</h2>
-        {s.guest && (
+        <KeySetup />
+        {import.meta.env.MODE === 'pages' && <p>{t('Progress is saved in this browser on this device.', 'تقدمك محفوظ في المتصفح على هذا الجهاز.')}</p>}
+        {import.meta.env.MODE !== 'pages' && s.guest && (
           <div className="account-callout">
             <p>
               {t(
@@ -337,7 +342,7 @@ export function Auth({ register }: { register: boolean }) {
           }
         }}
       >
-        <div className="eyebrow">GEM Quest</div>
+        <div className="eyebrow">Ankhora</div>
         <h2>{title}</h2>
         <p>
           {register

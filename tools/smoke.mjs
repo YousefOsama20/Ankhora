@@ -203,7 +203,7 @@ async function visit(page) {
   await click('15 د', dialog)
   await click('سهل', dialog)
   await layout('Arabic quest planner')
-  await click('تخطيط ذكي', dialog)
+  await click('عرض المسار', dialog)
   await visible('.preview')
   const preview = await dialog.locator('.preview li').allTextContents()
   assert.equal(preview.length, 2)

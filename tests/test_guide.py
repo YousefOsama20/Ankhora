@@ -104,8 +104,9 @@ TEST_KEY = "sk-or-v1-" + "0" * 64
 
 def configure(monkeypatch, host=ROUTER_HOST, key=TEST_KEY):
     monkeypatch.setenv("GEM_LLM_URL", host + "/v1/chat/completions")
-    monkeypatch.setenv("GEM_LLM_MODEL", "meta/muse-ember-1.1:free")
-    monkeypatch.setenv("GEM_LLM_KEY", key)
+    monkeypatch.setenv("GEM_LLM_MODEL", "prime-intellect/intellect-4:free")
+    from contextvars import ContextVar
+    monkeypatch.setattr(guide, "visitor_key", ContextVar("test_key", default=key))
 
 
 def model_response(content):
@@ -120,7 +121,7 @@ def test_remote_model_only_selects_curated_passages(monkeypatch):
         assert url == "https://openrouter.ai/api/v1/chat/completions"
         assert kwargs["headers"]["Authorization"] == "Bearer " + TEST_KEY
         body = kwargs["json"]
-        assert body["model"] == "meta/muse-ember-1.1:free"
+        assert body["model"] == "prime-intellect/intellect-4:free"
         assert "models" not in body
         assert body["provider"]["allow_fallbacks"] is False
         assert body["provider"]["max_price"] == {"prompt": 0, "completion": 0, "request": 0}
@@ -197,19 +198,10 @@ def test_router_refuses_paid_or_ambiguous_models(monkeypatch, model):
     assert ask("Who was Tutankhamun?")["mode"] == "local"
 
 
-def test_router_environment_key_order_and_confinement(monkeypatch):
-    configure(monkeypatch, key="sk-proj-fake")
+def test_server_secrets_never_used_for_visitors(monkeypatch):
+    monkeypatch.delenv("GEM_LLM_URL", raising=False)
+    monkeypatch.delenv("GEM_LLM_MODEL", raising=False)
     monkeypatch.setenv("OPENROUTER_API_KEY", TEST_KEY)
-
-    def fake(url, **kwargs):
-        assert url == guide._ROUTER
-        assert kwargs["headers"]["Authorization"] == "Bearer " + TEST_KEY
-        return model_response('{"order":[0]}')
-
-    monkeypatch.setattr(httpx, "post", fake)
-    assert ask("Who was Tutankhamun?")["mode"] == "llm"
-    configure(monkeypatch, "https://other.invalid", "")
-    assert ask("Who was Tutankhamun?")["mode"] == "local"
-    configure(monkeypatch)
-    monkeypatch.setenv("OPENROUTER_API_KEY", "sk-proj-fake")
+    monkeypatch.setenv("GEM_LLM_KEY", TEST_KEY)
+    monkeypatch.setattr(httpx, "post", lambda *args, **kw: pytest.fail("Shared key used"))
     assert ask("Who was Tutankhamun?")["mode"] == "local"

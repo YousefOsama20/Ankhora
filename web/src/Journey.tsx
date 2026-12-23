@@ -108,7 +108,7 @@ export function Journey() {
               {t('Correct', 'صحيحة')}
             </div>
           </div>
-          {s.guest && (
+          {import.meta.env.MODE !== 'pages' && s.guest && (
             <button className="link" onClick={() => open('register')}>
               {t('Save progress to an account', 'احفظ تقدّمك في حساب')} <ArrowRight />
             </button>

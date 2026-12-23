@@ -1,4 +1,4 @@
-"""GEM Quest API and the production web build. Run with uvicorn server.main:app."""
+"""Ankhora API and the production web build. Run with uvicorn server.main:app."""
 
 import json
 import time
@@ -6,7 +6,8 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated
 
-from dotenv import load_dotenv
+import os
+from dotenv import dotenv_values
 from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
@@ -21,7 +22,12 @@ from . import planner, schemas, security
 from .database import ROOT, BrowserSession, Visitor, database
 from .journey import Journey
 
-load_dotenv(ROOT / ".env")
+if not os.getenv("PYTHON_DOTENV_DISABLED"):
+    settings = dotenv_values(ROOT / ".env", interpolate=False)
+    for name in ("GEM_DATABASE_URL", "GEM_LLM_MODEL", "GEM_LLM_URL"):
+        if settings.get(name) is not None:
+            os.environ.setdefault(name, settings[name])
+    del settings
 
 
 def collection():
@@ -44,7 +50,7 @@ async def lifespan(app: FastAPI):
         app.state.engine.dispose()
 
 
-app = FastAPI(title="GEM Quest", lifespan=lifespan)
+app = FastAPI(title="Ankhora", lifespan=lifespan)
 
 ARABIC_ERRORS = {
     "Choose a valid route for this quest.": "اختر مسارًا صالحًا لهذه المغامرة.",
@@ -90,7 +96,21 @@ async def headers(request: Request, call_next):
         size = request.headers.get("content-length", "")
         if size.isdecimal() and int(size) > 128_000:
             return JSONResponse({"detail": "Request too large."}, 413)
-    response = await call_next(request)
+    from .guide import visitor_key
+
+    # Context follows this request into FastAPI's worker thread only.
+    key = ""
+    if request.url.path in ("/api/guide", "/api/ai-plan") and (
+        request.url.scheme == "https" or request.url.hostname in {"localhost", "127.0.0.1", "::1"}
+    ):
+        key = request.headers.get("x-openrouter-key", "")
+        if not key.startswith("sk-or-v1-") or len(key) != 73:
+            key = ""
+    token = visitor_key.set(key)
+    try:
+        response = await call_next(request)
+    finally:
+        visitor_key.reset(token)
     if is_api:
         response.headers["Cache-Control"] = "no-store"
     response.headers["X-Content-Type-Options"] = "nosniff"

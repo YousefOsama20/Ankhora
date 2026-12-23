@@ -6,6 +6,7 @@ import json
 import os
 import re
 import unicodedata
+from contextvars import ContextVar
 from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -18,8 +19,9 @@ _TOPICS = _LIBRARY["topics"]
 # such as the Great Sphinx at Giza and the sphinx of Amenemhat III.
 for _topic_id in ("sphinx", "hatshepsut", "cartouche", "papyrus"):
     _TOPICS[f"reference:{_topic_id}"] = _TOPICS.pop(_topic_id)
+visitor_key: ContextVar[str] = ContextVar("visitor_key", default="")
 _ROUTER = "https://openrouter.ai/api/v1/chat/completions"
-_MODEL = "meta/muse-ember-1.1:free"
+_MODEL = "prime-intellect/intellect-4:free"
 
 # Common labels supplement the catalogue names. Longer phrases win ties.
 _LABELS = {
@@ -265,18 +267,19 @@ def _select(question: str, passages: list[str], lang: str) -> str | None:
     """Only accept indices of curated text. Model-generated facts never reach the client."""
     url = os.getenv("GEM_LLM_URL", _ROUTER).strip()
     model = os.getenv("GEM_LLM_MODEL", _MODEL).strip()
+    if model == "meta/muse-ember-1.1:free":
+        model = _MODEL
     if not (url and model) or len(passages) < 2:
         return None
     try:
         endpoint = urlsplit(url)
-        key = os.getenv("GEM_LLM_KEY", "").strip()
+        key = visitor_key.get().strip()
         local = endpoint.hostname in {"localhost", "127.0.0.1", "::1"}
         if not endpoint.hostname or endpoint.username or endpoint.password:
             return None
         options = {}
         if endpoint.hostname.rstrip(".").endswith("openrouter.ai"):
             # Keep router credentials at the canonical endpoint. Never try a paid fallback.
-            key = os.getenv("OPENROUTER_API_KEY", "").strip() or key
             if url != _ROUTER or not re.fullmatch(r"sk-or-v1-[a-f0-9]{64}", key):
                 return None
             if not re.fullmatch(r"[\w.-]+/[\w.-]+:free", model):

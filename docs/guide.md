@@ -22,21 +22,15 @@ Coverage is limited to the curated material. A word match can pick the wrong top
 
 ## Optional free OpenRouter model
 
-The app works with a blank key. To enable model-assisted answers, put an [OpenRouter API key](https://openrouter.ai/settings/keys) in `GEM_LLM_KEY` in the project’s `.env` file and restart the server. Keep the file private. An existing `OPENROUTER_API_KEY` environment variable takes priority for the OpenRouter endpoint. Leave both keys blank or set `GEM_LLM_URL=` to keep the guide local.
+Choose **Add my API key** during first use or in **Profile**. Enter your own [OpenRouter key](https://openrouter.ai/settings/keys). The key stays in tab memory and clears when you refresh, close the tab or select **Remove key**. Account changes clear it too. Skip setup for local answers.
 
-```dotenv
-GEM_LLM_URL=https://openrouter.ai/api/v1/chat/completions
-GEM_LLM_MODEL=meta/muse-ember-1.1:free
-GEM_LLM_KEY=
-```
+The public edition uses a browser-based library search and calls OpenRouter directly for eligible questions. The server edition described below receives a personal key with each eligible request and confines it to that request. Neither edition uses a shared environment key.
 
-The preset requests [Meta Muse Ember 1.1 on OpenRouter](https://openrouter.ai/meta/muse-ember-1.1:free). The server checks [the API key format](https://openrouter.ai/docs/api_reference/authentication) and accepts only an explicit `provider/model:free` name at the canonical OpenRouter URL. It sets [price ceilings](https://openrouter.ai/docs/guides/routing/provider-selection) of zero for input, output and the request, and disables provider fallback. If the free endpoint is busy, unavailable or rate-limited, the app answers locally.
+The preset requests [INTELLECT-4 on OpenRouter](https://openrouter.ai/prime-intellect/intellect-4:free). The server checks [the API key format](https://openrouter.ai/docs/api_reference/authentication) and accepts only an explicit `provider/model:free` name at the canonical OpenRouter URL. It sets [price ceilings](https://openrouter.ai/docs/guides/routing/provider-selection) of zero for input, output and the request, and disables provider fallback. If the free endpoint is busy, unavailable or rate-limited, the app answers locally.
 
 When enabled, the guide sends the current question, language code and candidate passages to the model service for eligible questions. Avoid personal information in questions. Account details, past turns, images and quiz answer keys stay out of the model request. Child profiles, easy mode, unsupported questions and replies with only one passage use local answers.
 
 The model chooses how to assemble one or two approved passages. The server validates each selected index and builds the reply from local text and links. No model-written facts or URLs are displayed. A successful selection returns `mode="llm"`. A timeout, malformed JSON or invalid selection returns `mode="local"`. To exercise the model path, use an adult profile on medium difficulty and ask “Who was Tutankhamun?”
-
-An operator can point the adapter at a compatible local Chat Completions server by setting its full URL, such as `http://127.0.0.1:8081/v1/chat/completions`, and a locally installed model name. Clear the project key first. Loopback endpoints may run without authentication. Other remote providers require HTTPS and their own key. The zero-price policy applies to OpenRouter.
 
 ## Editing and tests
 

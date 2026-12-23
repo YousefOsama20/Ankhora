@@ -288,7 +288,7 @@ export function Collection({ visitedOnly = false }: { visitedOnly?: boolean }) {
               <QrCode />
               {t('Show codes', 'عرض الرموز')}
             </a>
-            <a className="link" href={'/markers.pdf#page=' + page} target="_blank" rel="noreferrer">
+            <a className="link" href={'./markers.pdf#page=' + page} target="_blank" rel="noreferrer">
               <Printer />
               {t('Print PDF', 'طباعة PDF')}
             </a>
@@ -353,6 +353,8 @@ export function Collection({ visitedOnly = false }: { visitedOnly?: boolean }) {
   )
 }
 
+import { KeySetup } from './KeySetup'
+
 export function Discover() {
   const { t, go, s, page, saved } = useApp()
   const [filter, set] = useState('all')
@@ -367,6 +369,7 @@ export function Discover() {
   return (
     <>
       {!library ? <Hero /> : <Back />}
+      {!library && <KeySetup welcome />}
       {s.suspended && (
         <div className="space">
           <Resume />

@@ -1,8 +1,8 @@
 @echo off
 setlocal EnableExtensions DisableDelayedExpansion
 pushd "%~dp0" || exit /b 1
-title GEM Quest
-echo Starting GEM Quest...
+title Ankhora
+echo Starting Ankhora...
 
 rem Locate Conda without requiring "conda init" or modifying shell settings.
 set "GQ_BASE="
@@ -37,7 +37,7 @@ popd
 exit /b 0
 
 :failed
-echo GEM Quest could not start. Review the message above.
+echo Ankhora could not start. Review the message above.
 popd
 if /i not "%~1"=="--no-browser" pause
 exit /b 1

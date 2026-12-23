@@ -33,6 +33,7 @@ import {
   useApp,
   viewer,
 } from './shared'
+import { CardImage } from './CardImage'
 import { Camera } from './Camera'
 import { Collection } from './Discover'
 
@@ -48,7 +49,7 @@ function PrintLink({ item }: { item?: Exhibit }) {
           : t('Show demo markers', 'عرض رموز التجربة')}
       </a>
       <i />
-      <a className="link" href={'/markers.pdf#page=' + sheet} target="_blank" rel="noreferrer">
+      <a className="link" href={'./markers.pdf#page=' + sheet} target="_blank" rel="noreferrer">
         {item ? t('PDF · page ', 'PDF · صفحة ') + sheet : t('Print PDF', 'طباعة PDF')}
       </a>
     </div>
@@ -113,7 +114,7 @@ export function Scan() {
   function read(raw: string) {
     const item = s.exhibits.find((e) => raw === 'GEMQUEST:1:' + e.id)
     if (!item) {
-      errorMsg(t('Use a code from the GEM Quest marker sheet.', 'استخدم رمزًا من ورقة رموز المغامرة.'))
+      errorMsg(t('Use a code from the Ankhora marker sheet.', 'استخدم رمزًا من ورقة رموز المغامرة.'))
       return
     }
     errorMsg('')
@@ -130,7 +131,7 @@ export function Scan() {
           <h1>{item ? item.name[lang] : t('Scan a marker', 'امسح الرمز')}</h1>
           <p>
             {t(
-              'Point your camera at a GEM Quest QR code to see its story. For a camera-free visit, select an exhibit below.',
+              'Point your camera at an Ankhora QR code to see its story. For a camera-free visit, select an exhibit below.',
               'وجّه الكاميرا إلى رمز المغامرة لقراءة قصته، أو اختر قطعة من الأسفل للاستكشاف بدون كاميرا.',
             )}
           </p>
@@ -155,6 +156,7 @@ export function Scan() {
               )
             )}
           </div>
+          {!item && !camera && <CardImage read={read} />}
           {error && <p role="alert">{error}</p>}
           <button className="link space" onClick={() => go(active(s) ? 'quest' : 'catalog')}>
             {active(s)
@@ -392,6 +394,7 @@ function MissionPanel({
             </div>
             <GuideNote />
             <PrintLink item={e} />
+            {!camera && <CardImage read={check} />}
           </>
         ) : (
           <>

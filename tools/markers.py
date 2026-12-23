@@ -102,7 +102,7 @@ def card(doc, item, index, number, matrix, accent):
     mid_y = CARD_H / 2
     qr(doc, 3, mid_y - 59, 118, matrix)
     mid_x = (CARD_W + 108) / 2
-    label(doc, f"G E M   Q U E S T    /    {number:02d}", mid_x, mid_y + 50,
+    label(doc, f"A N K H O R A    /    {number:02d}", mid_x, mid_y + 50,
           "Strong", 8.5, accent, align="center")
     for key, lang, offset, font, size, color in (
         ("name", "en", 23, "Heading", 14.0, NAVY),
@@ -122,7 +122,7 @@ def draw_page(doc, sheet, page, total, accent):
     doc.bookmarkPage(f"sheet-{page}")
     doc.addOutlineEntry(sheet["title"]["en"], f"sheet-{page}")
     doc.drawImage(str(PUBLIC / "icon-192.png"), MARGIN, PAGE_H - 68, 43, 43, mask="auto")
-    label(doc, "G E M    Q U E S T", MARGIN + 55, PAGE_H - 35, "Strong", 9, accent)
+    label(doc, "A N K H O R A", MARGIN + 55, PAGE_H - 35, "Strong", 9, accent)
     label(doc, "Demo markers", MARGIN + 54, PAGE_H - 63, "Heading", 23)
     label(doc, "رموز التجربة", right, PAGE_H - 61, "ArabicStrong", 20, align="right")
     label(doc, sheet["title"]["ar"], right, PAGE_H - 35, "ArabicStrong", 10, accent, 180, "right")
@@ -161,8 +161,8 @@ def build():
             or [key for sheet in sheets for key in sheet["ids"]] != list(items)):
         raise ValueError("Every exhibit needs one matching card, in catalogue order.")
     doc = Canvas(str(OUT), pagesize=A4, invariant=1, pageCompression=1)
-    doc.setTitle("GEM Quest | Demo markers")
-    doc.setAuthor("GEM Quest")
+    doc.setTitle("Ankhora | Demo markers")
+    doc.setAuthor("Ankhora")
     deck = []
     colors = [AMBER, "#915129", "#23566F", "#12685F"]
     for page, sheet in enumerate(sheets, 1):
